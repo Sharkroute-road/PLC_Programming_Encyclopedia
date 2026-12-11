@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<language name="IEC Structured Text" id="iecst" section="Sources" extensions="*.st" version="1" kateversion="5.0" casesensitive="0">
+  <highlighting>
+    <list name="keywords">
+      <item>IF</item><item>THEN</item><item>ELSE</item><item>ELSIF</item><item>END_IF</item>
+      <item>CASE</item><item>OF</item><item>END_CASE</item><item>FOR</item><item>TO</item>
+      <item>BY</item><item>DO</item><item>END_FOR</item><item>WHILE</item><item>END_WHILE</item>
+      <item>REPEAT</item><item>UNTIL</item><item>END_REPEAT</item><item>EXIT</item><item>RETURN</item>
+      <item>AND</item><item>OR</item><item>NOT</item><item>XOR</item><item>MOD</item>
+    </list>
+    <list name="types">
+      <item>BOOL</item><item>BYTE</item><item>WORD</item><item>DWORD</item><item>LWORD</item>
+      <item>INT</item><item>UINT</item><item>DINT</item><item>UDINT</item>
+      <item>LINT</item><item>ULINT</item><item>TIME</item><item>REAL</item><item>LREAL</item>
+    </list>
+    <contexts>
+      <context name="Code" attribute="Code" lineEndContext="#stay">
+        <Detect2Chars char="(" char1="*" attribute="Comment" context="BlockComment"/>
+        <Detect2Chars char="/" char1="/" attribute="Comment" context="LineComment"/>
+        <RegExpr String="(?:[A-Za-z]+#)?(?:2|8|16)#[0-9A-Fa-f_]+" attribute="Number" context="#stay"/>
+        <RegExpr String="\b(?:T|TIME)#\d+[A-Za-z0-9_]+" attribute="Number" context="#stay"/>
+        <WordDetect String="TRUE" insensitive="1" attribute="Number" context="#stay"/>
+        <WordDetect String="FALSE" insensitive="1" attribute="Number" context="#stay"/>
+        <keyword String="keywords" attribute="Keyword" context="#stay"/>
+        <keyword String="types" attribute="Type" context="#stay"/>
+        <Float attribute="Number" context="#stay"/><Int attribute="Number" context="#stay"/>
+      </context>
+      <context name="LineComment" attribute="Comment" lineEndContext="#pop"/>
+      <context name="BlockComment" attribute="Comment" lineEndContext="#stay">
+        <Detect2Chars char="*" char1=")" attribute="Comment" context="#pop"/>
+      </context>
+    </contexts>
+    <itemDatas>
+      <itemData name="Code" defStyleNum="dsNormal"/>
+      <itemData name="Comment" defStyleNum="dsComment"/>
+      <itemData name="Keyword" defStyleNum="dsKeyword"/>
+      <itemData name="Type" defStyleNum="dsDataType"/>
+      <itemData name="Number" defStyleNum="dsDecVal"/>
+    </itemDatas>
+  </highlighting>
+  <general><keywords casesensitive="0"/></general>
+</language>

@@ -1,54 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 325" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 383" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
   <title id="title">LD 019 · 래더 회로</title>
-  <rect x="1" y="1" width="758" height="323" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <rect x="1" y="1" width="758" height="381" rx="10" fill="#fff" stroke="#b8d3d0"/>
   <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 019 · 래더 회로</text>
-  <path d="M65 42 V312 M721 42 V312" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
-  <path d="M65 68H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="402" y="35" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="549" y="52" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
-  <text x="549" y="72" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">ErrAcc + Quota</text>
-  <text x="549" y="88" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Sum</text>
-  <text x="408" y="64" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="689" y="64" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M696 68H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="128" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="145" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
-  <path d="M65 145H302.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="302.5" y="133" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="344.5" y="150" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt;= Scale</text>
-  <text x="344.5" y="126" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Sum</text>
-  <path d="M386.5 145H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 145H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 134 Q630 145 645 156 M659 134 Q674 145 659 156" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 145H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="128" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">PulseSlot</text>
-  <path d="M680 145H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="179" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="196" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
-  <path d="M65 203H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M224.5 193V213 M242.5 193V213" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="233.5" y="186" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">PulseSlot</text>
-  <path d="M242.5 203H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="402" y="170" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="549" y="187" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">SUB</text>
-  <text x="549" y="207" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Sum − Scale</text>
-  <text x="549" y="223" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: ErrAcc</text>
-  <text x="408" y="199" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="689" y="199" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M696 203H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="263" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="280" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
-  <path d="M65 289H258.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M258.5 279V299 M276.5 279V299" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="267.5" y="272" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">PulseSlot</text>
-  <path d="M255.5 302L279.5 276" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M276.5 289H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="470" y="255" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="569" y="273" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
-  <text x="569" y="293" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Sum → ErrAcc</text>
-  <text x="476" y="286" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="662" y="286" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M668 289H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 42 V370 M721 42 V370" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 78H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="45" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="62" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
+  <text x="549" y="82" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">ErrAcc + Quota</text>
+  <text x="549" y="98" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Sum</text>
+  <text x="408" y="74" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="74" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 78H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="150" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="167" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 167H302.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="302.5" y="155" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="344.5" y="172" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt;= Scale</text>
+  <text x="344.5" y="148" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Sum</text>
+  <path d="M386.5 167H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 167H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 156 Q630 167 645 178 M659 156 Q674 167 659 178" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 167H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="148" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">PulseSlot</text>
+  <path d="M680 167H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="213" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="230" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 237H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224.5 227V247 M242.5 227V247" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233.5" y="218" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PulseSlot</text>
+  <path d="M242.5 237H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="204" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="221" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">SUB</text>
+  <text x="549" y="241" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Sum − Scale</text>
+  <text x="549" y="257" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: ErrAcc</text>
+  <text x="408" y="233" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="233" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 237H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="309" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="326" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
+  <path d="M65 335H258.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M258.5 325V345 M276.5 325V345" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267.5" y="316" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PulseSlot</text>
+  <path d="M255.5 348L279.5 322" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.5 335H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="470" y="301" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="569" y="319" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="569" y="339" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Sum → ErrAcc</text>
+  <text x="476" y="332" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="662" y="332" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M668 335H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>

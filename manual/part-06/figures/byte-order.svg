@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 162" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">프레임의 첫 BYTE를 상위로 옮기기</title>
+  <rect x="1" y="1" width="758" height="160" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">프레임의 첫 BYTE를 상위로 옮기기</text>
+  <text x="269.833" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">Byte0</text>
+  <text x="455.5" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">Byte1</text>
+  <text x="641.167" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">조립한 WORD</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">받은 값</text>
+  <rect x="178" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="268.833" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x12</text>
+  <rect x="363.667" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x34</text>
+  <rect x="549.333" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="640.167" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x1234</text>
+  <text x="20" y="148" text-anchor="start" fill="#415964" font-size="14" font-weight="500">빅엔디언 예제에서는 Byte0이 WORD의 비트 8–15에 들어간다.</text>
+  </svg>

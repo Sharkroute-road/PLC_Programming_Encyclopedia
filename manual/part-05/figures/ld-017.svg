@@ -1,80 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 398" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 468" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
   <title id="title">LD 017 · 래더 회로</title>
-  <rect x="1" y="1" width="758" height="396" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <rect x="1" y="1" width="758" height="466" rx="10" fill="#fff" stroke="#b8d3d0"/>
   <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 017 · 래더 회로</text>
-  <path d="M65 42 V385 M721 42 V385" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
-  <path d="M65 68H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="402" y="35" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="549" y="52" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">SUB</text>
-  <text x="549" y="72" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Target − 1</text>
-  <text x="549" y="88" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: LastIndex</text>
-  <text x="408" y="64" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="689" y="64" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M696 68H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="128" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="145" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
-  <path d="M65 145H195.75" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M195.75 135V155 M213.75 135V155" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="204.75" y="128" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Clear</text>
-  <path d="M192.75 158L216.75 132" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M213.75 145H335.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M335.5 135V155 M353.5 135V155" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="344.5" y="128" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Tick</text>
-  <path d="M353.5 145H442.25" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="442.25" y="133" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="484.25" y="150" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">= LastIndex</text>
-  <text x="484.25" y="126" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Count</text>
-  <path d="M526.25 145H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 145H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 134 Q630 145 645 156 M659 134 Q674 145 659 156" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 145H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="128" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">BatchDone</text>
-  <path d="M680 145H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="179" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="196" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
-  <path d="M65 205H233.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M233.5 195V215 M251.5 195V215" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="242.5" y="188" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Clear</text>
-  <path d="M251.5 205H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="420" y="171" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="559" y="189" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
-  <text x="559" y="209" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → Count</text>
-  <text x="426" y="202" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="692" y="202" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M698 205H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="252" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="269" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
-  <path d="M65 278H233.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M233.5 268V288 M251.5 268V288" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="242.5" y="261" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">BatchDone</text>
-  <path d="M251.5 278H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="420" y="244" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="559" y="262" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
-  <text x="559" y="282" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → Count</text>
-  <text x="426" y="275" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="692" y="275" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M698 278H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="325" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="342" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N5</text>
-  <path d="M65 349H140.25" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M140.25 339V359 M158.25 339V359" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="149.25" y="332" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Tick</text>
-  <path d="M158.25 349H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M224.5 339V359 M242.5 339V359" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="233.5" y="332" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Clear</text>
-  <path d="M221.5 362L245.5 336" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M242.5 349H308.75" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M308.75 339V359 M326.75 339V359" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="317.75" y="332" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">BatchDone</text>
-  <path d="M305.75 362L329.75 336" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M326.75 349H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="402" y="316" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="549" y="333" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
-  <text x="549" y="353" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Count + 1</text>
-  <text x="549" y="369" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Count</text>
-  <text x="408" y="345" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="689" y="345" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M696 349H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 42 V455 M721 42 V455" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 78H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="45" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="62" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">SUB</text>
+  <text x="549" y="82" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Target − 1</text>
+  <text x="549" y="98" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: LastIndex</text>
+  <text x="408" y="74" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="74" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 78H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="150" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="167" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 167H195.75" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M195.75 157V177 M213.75 157V177" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="204.75" y="148" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Clear</text>
+  <path d="M192.75 180L216.75 154" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M213.75 167H335.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M335.5 157V177 M353.5 157V177" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="344.5" y="148" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Tick</text>
+  <path d="M353.5 167H442.25" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="442.25" y="155" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="484.25" y="172" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">= LastIndex</text>
+  <text x="484.25" y="148" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Count</text>
+  <path d="M526.25 167H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 167H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 156 Q630 167 645 178 M659 156 Q674 167 659 178" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 167H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="148" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">BatchDone</text>
+  <path d="M680 167H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="213" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="230" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 239H233.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M233.5 229V249 M251.5 229V249" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="242.5" y="220" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Clear</text>
+  <path d="M251.5 239H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="420" y="205" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="559" y="223" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="559" y="243" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → Count</text>
+  <text x="426" y="236" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="692" y="236" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M698 239H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="298" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="315" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
+  <path d="M65 324H233.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M233.5 314V334 M251.5 314V334" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="242.5" y="307" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">BatchDone</text>
+  <path d="M251.5 324H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="420" y="290" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="559" y="308" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="559" y="328" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → Count</text>
+  <text x="426" y="321" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="692" y="321" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M698 324H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="383" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="400" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N5</text>
+  <path d="M65 407H140.25" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140.25 397V417 M158.25 397V417" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="149.25" y="388" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Tick</text>
+  <path d="M158.25 407H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224.5 397V417 M242.5 397V417" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233.5" y="388" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Clear</text>
+  <path d="M221.5 420L245.5 394" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.5 407H308.75" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M308.75 397V417 M326.75 397V417" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="317.75" y="390" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">BatchDone</text>
+  <path d="M305.75 420L329.75 394" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M326.75 407H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="374" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="391" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
+  <text x="549" y="411" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Count + 1</text>
+  <text x="549" y="427" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Count</text>
+  <text x="408" y="403" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="403" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 407H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>

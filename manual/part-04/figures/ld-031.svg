@@ -1,120 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 487" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 581" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
   <title id="title">LD 031 · 래더 회로</title>
-  <rect x="1" y="1" width="758" height="485" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <rect x="1" y="1" width="758" height="579" rx="10" fill="#fff" stroke="#b8d3d0"/>
   <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 031 · 래더 회로</text>
-  <path d="M65 42 V474 M721 42 V474" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
-  <path d="M65 61H302.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="302.5" y="49" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="344.5" y="66" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 0</text>
-  <text x="344.5" y="42" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Owner</text>
-  <path d="M386.5 61H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 61H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 50 Q630 61 645 72 M659 50 Q674 61 659 72" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 61H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="44" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Idle</text>
-  <path d="M680 61H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="95" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="112" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
-  <path d="M65 121H258.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M258.5 111V131 M276.5 111V131" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="267.5" y="104" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Release</text>
-  <path d="M276.5 121H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="470" y="87" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="569" y="105" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
-  <text x="569" y="125" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → Owner</text>
-  <text x="476" y="118" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="662" y="118" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M668 121H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="168" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="185" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
-  <path d="M65 194H157.25" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M157.25 184V204 M175.25 184V204" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="166.25" y="177" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Idle</text>
-  <path d="M175.25 194H258.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M258.5 184V204 M276.5 184V204" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="267.5" y="177" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Release</text>
-  <path d="M255.5 207L279.5 181" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M276.5 194H359.75" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M359.75 184V204 M377.75 184V204" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="368.75" y="177" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">ReqA</text>
-  <path d="M377.75 194H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="470" y="160" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="569" y="178" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
-  <text x="569" y="198" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">1 → Owner</text>
-  <text x="476" y="191" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="662" y="191" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M668 194H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="241" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="258" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
-  <path d="M65 267H137" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M137 257V277 M155 257V277" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="146" y="250" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Idle</text>
-  <path d="M155 267H218" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M218 257V277 M236 257V277" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="227" y="250" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Release</text>
-  <path d="M215 280L239 254" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M236 267H299" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M299 257V277 M317 257V277" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="308" y="250" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">ReqA</text>
-  <path d="M296 280L320 254" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M317 267H380" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M380 257V277 M398 257V277" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="389" y="250" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">ReqB</text>
-  <path d="M398 267H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="470" y="233" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="569" y="251" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
-  <text x="569" y="271" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">2 → Owner</text>
-  <text x="476" y="264" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
-  <text x="662" y="264" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
-  <path d="M668 267H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="314" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="331" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N5</text>
-  <path d="M65 337H188.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="188.5" y="325" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="230.5" y="342" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt;&gt; 0</text>
-  <text x="230.5" y="318" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Owner</text>
-  <path d="M272.5 337H396" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="396" y="305" width="198" height="59" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="495" y="321" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">TON · Shared</text>
-  <text x="402" y="343" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">IN</text>
-  <text x="587" y="343" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
-  <text x="495" y="357" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PT: T#500ms</text>
-  <path d="M594 337H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 337H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 326 Q630 337 645 348 M659 326 Q674 337 659 348" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 337H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="320" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">SharedDone</text>
-  <path d="M680 337H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="396" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="413" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N6</text>
-  <path d="M65 413H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M242.333 403V423 M260.333 403V423" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="251.333" y="396" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">SharedDone</text>
-  <path d="M260.333 413H395.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="395.667" y="401" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="437.667" y="418" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 1</text>
-  <text x="437.667" y="394" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Owner</text>
-  <path d="M479.667 413H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 413H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 402 Q630 413 645 424 M659 402 Q674 413 659 424" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 413H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="396" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">DoneA</text>
-  <path d="M680 413H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="447" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="464" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N7</text>
-  <path d="M65 464H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M242.333 454V474 M260.333 454V474" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="251.333" y="447" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">SharedDone</text>
-  <path d="M260.333 464H395.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="395.667" y="452" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="437.667" y="469" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 2</text>
-  <text x="437.667" y="445" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Owner</text>
-  <path d="M479.667 464H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 464H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 453 Q630 464 645 475 M659 453 Q674 464 659 475" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 464H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="447" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">DoneB</text>
-  <path d="M680 464H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 42 V568 M721 42 V568" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 71H302.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="302.5" y="59" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="344.5" y="76" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 0</text>
+  <text x="344.5" y="52" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Owner</text>
+  <path d="M386.5 71H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 71H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 60 Q630 71 645 82 M659 60 Q674 71 659 82" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 71H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="52" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Idle</text>
+  <path d="M680 71H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="117" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="134" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 143H258.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M258.5 133V153 M276.5 133V153" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267.5" y="124" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Release</text>
+  <path d="M276.5 143H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="470" y="109" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="569" y="127" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="569" y="147" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → Owner</text>
+  <text x="476" y="140" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="662" y="140" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M668 143H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="202" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="219" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 228H157.25" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M157.25 218V238 M175.25 218V238" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="166.25" y="209" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Idle</text>
+  <path d="M175.25 228H258.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M258.5 218V238 M276.5 218V238" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267.5" y="209" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Release</text>
+  <path d="M255.5 241L279.5 215" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.5 228H359.75" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M359.75 218V238 M377.75 218V238" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="368.75" y="209" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">ReqA</text>
+  <path d="M377.75 228H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="470" y="194" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="569" y="212" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="569" y="232" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">1 → Owner</text>
+  <text x="476" y="225" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="662" y="225" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M668 228H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="287" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="304" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
+  <path d="M65 313H137" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137 303V323 M155 303V323" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="146" y="294" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Idle</text>
+  <path d="M155 313H218" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M218 303V323 M236 303V323" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="227" y="294" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Release</text>
+  <path d="M215 326L239 300" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M236 313H299" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M299 303V323 M317 303V323" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="308" y="294" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">ReqA</text>
+  <path d="M296 326L320 300" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M317 313H380" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M380 303V323 M398 303V323" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="389" y="294" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">ReqB</text>
+  <path d="M398 313H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="470" y="279" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="569" y="297" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="569" y="317" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">2 → Owner</text>
+  <text x="476" y="310" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="662" y="310" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M668 313H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="372" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="389" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N5</text>
+  <path d="M65 395H188.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="188.5" y="383" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="230.5" y="400" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt;&gt; 0</text>
+  <text x="230.5" y="376" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Owner</text>
+  <path d="M272.5 395H396" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="396" y="363" width="198" height="59" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="495" y="379" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">TON · Shared</text>
+  <text x="402" y="401" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">IN</text>
+  <text x="587" y="401" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
+  <text x="495" y="415" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PT: T#500ms</text>
+  <path d="M594 395H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 395H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 384 Q630 395 645 406 M659 384 Q674 395 659 406" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 395H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="376" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">SharedDone</text>
+  <path d="M680 395H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="466" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="483" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N6</text>
+  <path d="M65 483H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.333 473V493 M260.333 473V493" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="251.333" y="464" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">SharedDone</text>
+  <path d="M260.333 483H395.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="395.667" y="471" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="437.667" y="488" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 1</text>
+  <text x="437.667" y="464" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Owner</text>
+  <path d="M479.667 483H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 483H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 472 Q630 483 645 494 M659 472 Q674 483 659 494" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 483H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="464" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">DoneA</text>
+  <path d="M680 483H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="529" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="546" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N7</text>
+  <path d="M65 546H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.333 536V556 M260.333 536V556" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="251.333" y="527" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">SharedDone</text>
+  <path d="M260.333 546H395.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="395.667" y="534" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="437.667" y="551" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 2</text>
+  <text x="437.667" y="527" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Owner</text>
+  <path d="M479.667 546H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 546H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 535 Q630 546 645 557 M659 535 Q674 546 659 557" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 546H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="527" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">DoneB</text>
+  <path d="M680 546H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>

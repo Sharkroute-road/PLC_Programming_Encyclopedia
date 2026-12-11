@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
   <title id="title">LD 019 · 래더 회로</title>
-  <rect x="1" y="1" width="758" height="198" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <rect x="1" y="1" width="758" height="234" rx="10" fill="#fff" stroke="#b8d3d0"/>
   <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 019 · 래더 회로</text>
-  <path d="M65 42 V187 M721 42 V187" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
-  <text x="224" y="60" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">DebouncedButton</text>
-  <path d="M158 70H312" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="312" y="36" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="411" y="55" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">R_TRIG · Press</text>
-  <text x="319" y="76" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">CLK</text>
-  <text x="503" y="76" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
-  <path d="M510 70H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 70H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 59 Q630 70 645 81 M659 59 Q674 70 659 81" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 70H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="53" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">PressPulse</text>
-  <path d="M680 70H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="117" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="134" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
-  <path d="M65 134H126" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M126 134V177 M548 134V177" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="126" cy="134" r="3.2" fill="#142c3a"/>
-  <circle cx="548" cy="134" r="3.2" fill="#142c3a"/>
-  <path d="M126 134H257.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M257.667 124V144 M275.667 124V144" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="266.667" y="117" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Lamp</text>
-  <path d="M275.667 134H398.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M398.333 124V144 M416.333 124V144" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="407.333" y="117" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">PressPulse</text>
-  <path d="M395.333 147L419.333 121" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M416.333 134H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M126 177H257.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M257.667 167V187 M275.667 167V187" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="266.667" y="160" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Lamp</text>
-  <path d="M254.667 190L278.667 164" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M275.667 177H398.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M398.333 167V187 M416.333 167V187" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="407.333" y="160" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">PressPulse</text>
-  <path d="M416.333 177H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M548 134H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 134H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 123 Q630 134 645 145 M659 123 Q674 134 659 145" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 134H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="117" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Lamp</text>
-  <path d="M680 134H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 42 V223 M721 42 V223" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <text x="224" y="70" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">DebouncedButton</text>
+  <path d="M158 80H312" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="312" y="46" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="411" y="65" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">R_TRIG · Press</text>
+  <text x="319" y="86" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">CLK</text>
+  <text x="503" y="86" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
+  <path d="M510 80H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 80H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 69 Q630 80 645 91 M659 69 Q674 80 659 91" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 80H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="61" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">PressPulse</text>
+  <path d="M680 80H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="139" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="156" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 156H126" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 156V201 M548 156V201" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="126" cy="156" r="3.2" fill="#142c3a"/>
+  <circle cx="548" cy="156" r="3.2" fill="#142c3a"/>
+  <path d="M126 156H257.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M257.667 146V166 M275.667 146V166" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="266.667" y="137" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Lamp</text>
+  <path d="M275.667 156H398.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M398.333 146V166 M416.333 146V166" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="407.333" y="137" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PressPulse</text>
+  <path d="M395.333 169L419.333 143" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M416.333 156H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 201H257.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M257.667 191V211 M275.667 191V211" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="266.667" y="182" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Lamp</text>
+  <path d="M254.667 214L278.667 188" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M275.667 201H398.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M398.333 191V211 M416.333 191V211" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="407.333" y="182" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PressPulse</text>
+  <path d="M416.333 201H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M548 156H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 156H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 145 Q630 156 645 167 M659 145 Q674 156 659 167" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 156H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="137" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Lamp</text>
+  <path d="M680 156H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>

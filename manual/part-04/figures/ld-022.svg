@@ -1,50 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 209" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 245" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
   <title id="title">LD 022 · 래더 회로</title>
-  <rect x="1" y="1" width="758" height="207" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <rect x="1" y="1" width="758" height="243" rx="10" fill="#fff" stroke="#b8d3d0"/>
   <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 022 · 래더 회로</text>
-  <path d="M65 42 V196 M721 42 V196" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
-  <path d="M65 67H221.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M221.5 57V77 M239.5 57V77" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="230.5" y="50" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">RunCmd</text>
-  <path d="M218.5 80L242.5 54" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M239.5 67H396" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="396" y="35" width="198" height="59" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="495" y="51" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">TON · OffHold</text>
-  <text x="402" y="73" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">IN</text>
-  <text x="587" y="73" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
-  <text x="495" y="87" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PT: T#500ms</text>
-  <path d="M594 67H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 67H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 56 Q630 67 645 78 M659 56 Q674 67 659 78" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 67H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="50" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">OffDone</text>
-  <path d="M680 67H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="18" y="126" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
-  <text x="33.5" y="143" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
-  <path d="M65 143H141.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M141.333 133V153 M159.333 133V153" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="150.333" y="126" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Permit</text>
-  <path d="M159.333 143H226.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M226.667 133V153 M244.667 133V153" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="235.667" y="126" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Request</text>
-  <path d="M244.667 143H321" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M321 143V186 M548 143V186" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="321" cy="143" r="3.2" fill="#142c3a"/>
-  <circle cx="548" cy="143" r="3.2" fill="#142c3a"/>
-  <path d="M321 143H425.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M425.5 133V153 M443.5 133V153" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="434.5" y="126" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">RunCmd</text>
-  <path d="M443.5 143H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M321 186H425.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M425.5 176V196 M443.5 176V196" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="434.5" y="169" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">OffDone</text>
-  <path d="M443.5 186H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M548 143H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M624 143H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M645 132 Q630 143 645 154 M659 132 Q674 143 659 154" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M667 143H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="652" y="126" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">RunCmd</text>
-  <path d="M680 143H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 42 V232 M721 42 V232" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 77H221.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M221.5 67V87 M239.5 67V87" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="230.5" y="58" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">RunCmd</text>
+  <path d="M218.5 90L242.5 64" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M239.5 77H396" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="396" y="45" width="198" height="59" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="495" y="61" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">TON · OffHold</text>
+  <text x="402" y="83" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">IN</text>
+  <text x="587" y="83" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
+  <text x="495" y="97" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PT: T#500ms</text>
+  <path d="M594 77H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 77H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 66 Q630 77 645 88 M659 66 Q674 77 659 88" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 77H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="58" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">OffDone</text>
+  <path d="M680 77H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="148" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="165" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 165H141.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M141.333 155V175 M159.333 155V175" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150.333" y="146" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Permit</text>
+  <path d="M159.333 165H226.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226.667 155V175 M244.667 155V175" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="235.667" y="146" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Request</text>
+  <path d="M244.667 165H321" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M321 165V210 M548 165V210" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="321" cy="165" r="3.2" fill="#142c3a"/>
+  <circle cx="548" cy="165" r="3.2" fill="#142c3a"/>
+  <path d="M321 165H425.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M425.5 155V175 M443.5 155V175" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="434.5" y="146" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">RunCmd</text>
+  <path d="M443.5 165H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M321 210H425.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M425.5 200V220 M443.5 200V220" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="434.5" y="191" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">OffDone</text>
+  <path d="M443.5 210H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M548 165H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 165H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 154 Q630 165 645 176 M659 154 Q674 165 659 176" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 165H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="146" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">RunCmd</text>
+  <path d="M680 165H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>

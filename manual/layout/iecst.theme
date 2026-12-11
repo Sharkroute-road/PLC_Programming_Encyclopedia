@@ -1,0 +1,43 @@
+{
+  "text-color": "#232823",
+  "background-color": "#F8F0E3",
+  "line-number-color": "#535A50",
+  "line-number-background-color": null,
+  "text-styles": {
+    "Comment": {
+      "text-color": "#4F6540",
+      "background-color": null,
+      "italic": true,
+      "bold": false,
+      "underline": false
+    },
+    "Keyword": {
+      "text-color": "#264E67",
+      "background-color": null,
+      "italic": false,
+      "bold": true,
+      "underline": false
+    },
+    "DataType": {
+      "text-color": "#694725",
+      "background-color": null,
+      "italic": false,
+      "bold": false,
+      "underline": false
+    },
+    "DecVal": {
+      "text-color": "#833A22",
+      "background-color": null,
+      "italic": false,
+      "bold": false,
+      "underline": false
+    },
+    "Normal": {
+      "text-color": "#232823",
+      "background-color": null,
+      "italic": false,
+      "bold": false,
+      "underline": false
+    }
+  }
+}

@@ -6,11 +6,12 @@
 \usepackage{tcolorbox}
 \usepackage{multicol}
 \usepackage{microtype}
-\definecolor{BookInk}{HTML}{142C3A}
-\definecolor{BookMuted}{HTML}{415964}
-\definecolor{BookTeal}{HTML}{00645D}
-\definecolor{BookPaper}{HTML}{EAF5F2}
-\definecolor{BookRule}{HTML}{B8D3D0}
+\definecolor{BookInk}{HTML}{292B28}
+\definecolor{BookMuted}{HTML}{535A50}
+\definecolor{BookTeal}{HTML}{315D50}
+\definecolor{BookPaper}{HTML}{F5ECD9}
+\definecolor{BookRule}{HTML}{D4C7AF}
+\definecolor{PageIvory}{HTML}{FFFCF6}
 \definecolor{CoverDark}{HTML}{102B36}
 \definecolor{CoverLight}{HTML}{B6E5DB}
 
@@ -18,7 +19,7 @@
 \XeTeXlinebreakskip=0pt plus 0.25pt
 \linespread{1.23}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{9pt}
+\setlength{\parskip}{6pt}
 \setlength{\emergencystretch}{18pt}
 \setlength{\headheight}{16pt}
 \setlength{\columnsep}{11mm}
@@ -27,7 +28,7 @@
 \setlength{\tabcolsep}{5pt}
 \renewcommand{\arraystretch}{1.21}
 \raggedbottom
-\AtBeginDocument{\color{BookInk}}
+\AtBeginDocument{\pagecolor{PageIvory}\color{BookInk}}
 \AtBeginDocument{\hypersetup{linkcolor=BookTeal,urlcolor=BookTeal,pdfdisplaydoctitle=true}}
 
 \fancypagestyle{bookbody}{%
@@ -50,23 +51,28 @@
   {\fontsize{13}{18}\selectfont\bfseries\color{BookTeal}#1\par}\nopagebreak%
 }
 \newcommand{\lessonheading}[4]{%
-  \clearpage\markboth{#4}{}%
+  \clearpage\markboth{#1\enspace #4}{}%
   \phantomsection\label{#1}\pdfbookmark[1]{#2}{bookmark-#1}%
-  \eyebrow{#4}\vspace{3mm}%
-  {\small\color{BookTeal}\texttt{#1}\par}\vspace{1mm}%
-  {\fontsize{27}{34}\selectfont\bfseries #2\par}\vspace{1mm}%
-  {\large\color{BookMuted}#3\par}%
-  {\color{BookRule}\rule{\linewidth}{1pt}}\par\vspace{2mm}%
+  \eyebrow{\texttt{#1}\enspace\textbar\enspace #4}%
+  {\fontsize{24}{29}\selectfont\bfseries #2\par}%
+  {\normalsize\color{BookMuted}#3\par}%
+  {\color{BookRule}\rule{\linewidth}{0.8pt}}\par%
 }
+\newcommand{\practiceheading}[1]{\Needspace{7\baselineskip}\lessonlabel{#1}}
 \newcommand{\carryheading}[2]{%
   \clearpage\eyebrow{#1}\vspace{2mm}%
   {\fontsize{25}{33}\selectfont\bfseries #2\par}%
   {\color{BookRule}\rule{\linewidth}{1pt}}\par\vspace{2mm}%
 }
+\newcommand{\circuitheading}[1]{%
+  \clearpage
+  {\large\bfseries #1\quad\textcolor{BookTeal}{LD 회로}\par}%
+  {\color{BookRule}\rule{\linewidth}{0.8pt}}\par%
+}
 
 \newtcolorbox{booknote}{%
   colback=BookPaper,colframe=BookTeal,boxrule=0pt,leftrule=1.2pt,arc=0mm,
-  left=3mm,right=3mm,top=2.2mm,bottom=2.2mm,before skip=9pt,after skip=4pt%
+  left=3mm,right=3mm,top=2mm,bottom=2mm,before skip=6pt,after skip=3pt%
 }
 \newcommand{\rememberpoint}[1]{\begin{booknote}\textbf{기억할 점}\quad #1\end{booknote}}
 \newcommand{\bookpanel}[3]{%

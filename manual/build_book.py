@@ -17,11 +17,11 @@ PART_META = {
     3: ("Edge Detection and Signal Processing", "에지 검출 → 펄스 처리 → 신호 진단", None),
     4: ("Timers and Time Control", "시간 측정 → 반복 파형 → 시간 감시", None),
     5: ("Counters and Numeric Processing", "사건 계수 → 숫자 표현 → 생산 집계", None),
+    6: ("Bitwise Operations and Bit Manipulation", "비트 마스크 → 상태 변화 → 데이터 변환", None),
 }
-PRACTICE_TITLES = {
-    "PLC-01-001": "LD·ST로 같은 동작 확인하기",
-    "PLC-01-010": "ST로 지연된 값 읽기",
-}
+PRACTICE_HEADING = re.compile(
+    r"^#### (LD·ST 실습|LD 회로|ST와 스캔 결과|LD·ST로 같은 동작 확인하기|ST로 지연된 값 읽기)$", re.M
+)
 
 
 @dataclass
@@ -75,16 +75,17 @@ def tex(text):
 
 
 def format_lesson(part, lesson_id, title, lesson):
-    practice_title = PRACTICE_TITLES.get(lesson_id)
-    if practice_title:
-        lesson = lesson.replace(
-            f"#### {practice_title}",
-            rf"\carryheading{{{lesson_id} \quad {tex(title)}}}{{{tex(practice_title)}}}",
-        )
+    def practice_heading(match):
+        heading = tex(match[1])
+        if match[0].startswith("<!--"):
+            if match[1] == "LD 회로":
+                return rf"\circuitheading{{{lesson_id}\quad {tex(title)}}}"
+            return rf"\carryheading{{{lesson_id} \quad {tex(title)}}}{{{heading}}}"
+        return rf"\practiceheading{{{heading}}}"
 
     lesson = re.sub(
-        r"^#### (LD·ST 실습|ST와 스캔 결과)$",
-        lambda m: rf"\carryheading{{{lesson_id} \quad {tex(title)}}}{{{tex(m[1])}}}",
+        r"^(?:<!-- 다음 페이지 -->\n)?" + PRACTICE_HEADING.pattern.removeprefix("^"),
+        practice_heading,
         lesson,
         flags=re.M,
     )
@@ -102,28 +103,46 @@ def format_lesson(part, lesson_id, title, lesson):
     return lesson.strip()
 
 
-def contents(part, combined):
-    counts = [len(lessons) for _, lessons in part.groups]
+def contents_page(part, groups, subtitle, ordinal, last):
+    counts = [len(lessons) for _, lessons in groups]
     cut = min(range(1, len(counts)), key=lambda i: abs(sum(counts[:i]) - sum(counts[i:])), default=1)
     rows = []
-    for index, (name, lessons) in enumerate(part.groups):
+    for index, (name, lessons) in enumerate(groups):
         if index == cut:
             rows.append(r"\columnbreak")
         rows.append(r"\tocgroup{" + tex(name) + "}")
         for lesson_id, title, *_ in lessons:
             rows.append(rf"\tocitem{{{lesson_id}}}{{{lesson_id[-3:]}}}{{{tex(title)}}}")
-    subtitle = f"목차 · PART {part.number}" if combined else "목차"
-    dense = sum(counts) > 32
+    dense = max(sum(counts[:cut]), sum(counts[cut:])) > 17
     return [
         r"\clearpage\pagestyle{empty}",
-        rf"\pdfbookmark[0]{{{subtitle}}}{{contents-{part.number}}}",
+        rf"\pdfbookmark[0]{{{subtitle}}}{{contents-{part.number}-{ordinal}}}",
         rf"\frontheading{{PART {part.number}}}{{{subtitle}}}",
         "\\begin{multicols}{2}\n\\raggedcolumns\\setlength{\\parskip}{"
         + ("2pt}\\setlength{\\tocrowspace}{1.1mm}" if dense else "5pt}") + "\n"
         + "\n".join(rows) + "\n\\end{multicols}",
-        rf"\noindent\hyperref[{part.reference_id}]{{제조사 문서 및 참고자료}}"
-        rf"\hfill\pageref*{{{part.reference_id}}}",
+        *([rf"\noindent\hyperref[{part.reference_id}]{{제조사 문서 및 참고자료}}"
+           rf"\hfill\pageref*{{{part.reference_id}}}"] if last else []),
     ]
+
+
+def contents(part, combined):
+    chunks = []
+    current = []
+    count = 0
+    for name, lessons in part.groups:
+        if current and count + len(lessons) > 40:
+            chunks.append(current)
+            current, count = [], 0
+        current.append((name, lessons))
+        count += len(lessons)
+    chunks.append(current)
+    title = f"목차 · PART {part.number}" if combined else "목차"
+    pages = []
+    for index, groups in enumerate(chunks, 1):
+        subtitle = f"{title} ({index}/{len(chunks)})" if len(chunks) > 1 else title
+        pages.extend(contents_page(part, groups, subtitle, index, index == len(chunks)))
+    return pages
 
 
 def manuscript(parts):
@@ -196,6 +215,8 @@ def build(parts, output):
         subprocess.run(
             [
                 "pandoc", "manuscript.md", "--from=markdown-implicit_figures",
+                f"--syntax-definition={MANUAL / 'layout/iecst.xml'}",
+                f"--highlight-style={MANUAL / 'layout/iecst.theme'}",
                 "--pdf-engine=xelatex", f"--include-in-header={MANUAL / 'layout/book.tex'}",
                 "-V", "papersize=a4", "-V", "fontsize=11pt",
                 "-V", "geometry:margin=22mm", "-V", "geometry:top=23mm", "-V", "geometry:bottom=21mm",

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">WORD의 왼쪽 이동과 회전</title>
+  <rect x="1" y="1" width="758" height="198" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">WORD의 왼쪽 이동과 회전</text>
+  <text x="269.833" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">원본</text>
+  <text x="455.5" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">SHL 1</text>
+  <text x="641.167" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">ROL 1</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">16진 값</text>
+  <rect x="178" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="268.833" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x8001</text>
+  <rect x="363.667" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x0002</text>
+  <rect x="549.333" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="640.167" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x0003</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">원래 비트 15</text>
+  <rect x="178" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="268.833" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="363.667" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="454.5" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">제거</text>
+  <rect x="549.333" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="640.167" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">비트 0</text>
+  <text x="20" y="186" text-anchor="start" fill="#415964" font-size="14" font-weight="500">회전에서만 최상위 비트가 하위로 돌아온다.</text>
+  </svg>

@@ -205,67 +205,69 @@
 
 ### PART 6. 비트 연산 및 비트 조작
 
-- [ ] `PLC-06-001` AND
-- [ ] `PLC-06-002` OR
-- [ ] `PLC-06-003` XOR
-- [ ] `PLC-06-004` NOT
-- [ ] `PLC-06-005` NAND
-- [ ] `PLC-06-006` NOR
-- [ ] `PLC-06-007` XNOR
-- [ ] `PLC-06-008` Bit Masking
-- [ ] `PLC-06-009` Bit Set
-- [ ] `PLC-06-010` Bit Clear
-- [ ] `PLC-06-011` Bit Toggle
-- [ ] `PLC-06-012` Bit Test
-- [ ] `PLC-06-013` Bit Field Extraction
-- [ ] `PLC-06-014` Bit Field Insertion
-- [ ] `PLC-06-015` Bit Packing
-- [ ] `PLC-06-016` Bit Unpacking
-- [ ] `PLC-06-017` BOOL Array to WORD
-- [ ] `PLC-06-018` WORD to BOOL Array
-- [ ] `PLC-06-019` BYTE / WORD / DWORD / LWORD 처리
-- [ ] `PLC-06-020` SHL
-- [ ] `PLC-06-021` SHR
-- [ ] `PLC-06-022` ROL
-- [ ] `PLC-06-023` ROR
-- [ ] `PLC-06-024` Arithmetic Shift
-- [ ] `PLC-06-025` Logical Shift
-- [ ] `PLC-06-026` Bit Rotation
-- [ ] `PLC-06-027` Bit Reversal
-- [ ] `PLC-06-028` Byte Swapping
-- [ ] `PLC-06-029` Word Swapping
-- [ ] `PLC-06-030` Endianness Conversion
-- [ ] `PLC-06-031` Population Count
-- [ ] `PLC-06-032` Hamming Weight
-- [ ] `PLC-06-033` Hamming Distance
-- [ ] `PLC-06-034` Brian Kernighan's Bit Counting Algorithm
-- [ ] `PLC-06-035` Find First Set Bit
-- [ ] `PLC-06-036` Find Last Set Bit
-- [ ] `PLC-06-037` Least Significant Bit Isolation
-- [ ] `PLC-06-038` Most Significant Bit Detection
-- [ ] `PLC-06-039` Lowest Set Bit Clearing
-- [ ] `PLC-06-040` Power of Two Detection
-- [ ] `PLC-06-041` Bit Scan Forward
-- [ ] `PLC-06-042` Bit Scan Reverse
-- [ ] `PLC-06-043` Bitwise Change Detection
-- [ ] `PLC-06-044` 다중 신호 일괄 상승 에지 검출
-- [ ] `PLC-06-045` 다중 신호 일괄 하강 에지 검출
-- [ ] `PLC-06-046` 다중 신호 일괄 상태 변경 검출
-- [ ] `PLC-06-047` Missing Bit Detection
-- [ ] `PLC-06-048` Required Bit Mask
-- [ ] `PLC-06-049` Forbidden Bit Mask
-- [ ] `PLC-06-050` Dynamic Interlock Mask
-- [ ] `PLC-06-051` Status Word Decoding
-- [ ] `PLC-06-052` Control Word Encoding
-- [ ] `PLC-06-053` Alarm Word Management
-- [ ] `PLC-06-054` Bit Flag Management
-- [ ] `PLC-06-055` Bitset
-- [ ] `PLC-06-056` Signed / Unsigned Conversion
-- [ ] `PLC-06-057` Two's Complement
-- [ ] `PLC-06-058` Sign Extension
-- [ ] `PLC-06-059` Zero Extension
-- [ ] `PLC-06-060` Gray Code Encoding / Decoding
-- [ ] `PLC-06-061` BCD Encoding / Decoding
+[LD·ST 본문 및 그림](manual/part-06/README.md) · [A4 PDF](manual/part-06/part-06.pdf) · [통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
+
+- [x] `PLC-06-001` AND
+- [x] `PLC-06-002` OR
+- [x] `PLC-06-003` XOR
+- [x] `PLC-06-004` NOT
+- [x] `PLC-06-005` NAND
+- [x] `PLC-06-006` NOR
+- [x] `PLC-06-007` XNOR
+- [x] `PLC-06-008` Bit Masking
+- [x] `PLC-06-009` Bit Set
+- [x] `PLC-06-010` Bit Clear
+- [x] `PLC-06-011` Bit Toggle
+- [x] `PLC-06-012` Bit Test
+- [x] `PLC-06-013` Bit Field Extraction
+- [x] `PLC-06-014` Bit Field Insertion
+- [x] `PLC-06-015` Bit Packing
+- [x] `PLC-06-016` Bit Unpacking
+- [x] `PLC-06-017` BOOL Array to WORD
+- [x] `PLC-06-018` WORD to BOOL Array
+- [x] `PLC-06-019` BYTE / WORD / DWORD / LWORD 처리
+- [x] `PLC-06-020` SHL
+- [x] `PLC-06-021` SHR
+- [x] `PLC-06-022` ROL
+- [x] `PLC-06-023` ROR
+- [x] `PLC-06-024` Arithmetic Shift
+- [x] `PLC-06-025` Logical Shift
+- [x] `PLC-06-026` Bit Rotation
+- [x] `PLC-06-027` Bit Reversal
+- [x] `PLC-06-028` Byte Swapping
+- [x] `PLC-06-029` Word Swapping
+- [x] `PLC-06-030` Endianness Conversion
+- [x] `PLC-06-031` Population Count
+- [x] `PLC-06-032` Hamming Weight
+- [x] `PLC-06-033` Hamming Distance
+- [x] `PLC-06-034` Brian Kernighan's Bit Counting Algorithm
+- [x] `PLC-06-035` Find First Set Bit
+- [x] `PLC-06-036` Find Last Set Bit
+- [x] `PLC-06-037` Least Significant Bit Isolation
+- [x] `PLC-06-038` Most Significant Bit Detection
+- [x] `PLC-06-039` Lowest Set Bit Clearing
+- [x] `PLC-06-040` Power of Two Detection
+- [x] `PLC-06-041` Bit Scan Forward
+- [x] `PLC-06-042` Bit Scan Reverse
+- [x] `PLC-06-043` Bitwise Change Detection
+- [x] `PLC-06-044` 다중 신호 일괄 상승 에지 검출
+- [x] `PLC-06-045` 다중 신호 일괄 하강 에지 검출
+- [x] `PLC-06-046` 다중 신호 일괄 상태 변경 검출
+- [x] `PLC-06-047` Missing Bit Detection
+- [x] `PLC-06-048` Required Bit Mask
+- [x] `PLC-06-049` Forbidden Bit Mask
+- [x] `PLC-06-050` Dynamic Interlock Mask
+- [x] `PLC-06-051` Status Word Decoding
+- [x] `PLC-06-052` Control Word Encoding
+- [x] `PLC-06-053` Alarm Word Management
+- [x] `PLC-06-054` Bit Flag Management
+- [x] `PLC-06-055` Bitset
+- [x] `PLC-06-056` Signed / Unsigned Conversion
+- [x] `PLC-06-057` Two's Complement
+- [x] `PLC-06-058` Sign Extension
+- [x] `PLC-06-059` Zero Extension
+- [x] `PLC-06-060` Gray Code Encoding / Decoding
+- [x] `PLC-06-061` BCD Encoding / Decoding
 
 ### PART 7. 수학 및 데이터 연산 최적화
 
