@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 241" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 027 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="239" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 027 · 래더 회로</text>
+  <path d="M65 42 V228 M721 42 V228" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 61H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.333 51V71 M260.333 51V71" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="251.333" y="44" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">SameClock</text>
+  <path d="M260.333 61H395.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="395.667" y="49" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="437.667" y="66" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt;= StartMs</text>
+  <text x="437.667" y="42" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">EndMs</text>
+  <path d="M479.667 61H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 61H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 50 Q630 61 645 72 M659 50 Q674 61 659 72" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 61H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="44" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Valid</text>
+  <path d="M680 61H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="95" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="112" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 119H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224.5 109V129 M242.5 109V129" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233.5" y="102" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Valid</text>
+  <path d="M242.5 119H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="86" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="103" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">SUB</text>
+  <text x="549" y="123" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">EndMs − StartMs</text>
+  <text x="549" y="139" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: DiffMs</text>
+  <text x="408" y="115" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="115" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 119H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="179" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="196" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 205H258.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M258.5 195V215 M276.5 195V215" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267.5" y="188" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Valid</text>
+  <path d="M255.5 218L279.5 192" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.5 205H470" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="470" y="171" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="569" y="189" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="569" y="209" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → DiffMs</text>
+  <text x="476" y="202" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="662" y="202" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M668 205H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 149" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">펄스 밀도 변조 · 10슬롯에 3슬롯 ON</title>
+  <rect x="1" y="1" width="758" height="147" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">펄스 밀도 변조 · 10슬롯에 3슬롯 ON</text>
+  <path d="M170 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="197.9" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">1</text>
+  <path d="M225.8 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="253.7" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">2</text>
+  <path d="M281.6 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="309.5" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">3</text>
+  <path d="M337.4 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="365.3" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">4</text>
+  <path d="M393.2 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="421.1" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">5</text>
+  <path d="M449 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="476.9" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">6</text>
+  <path d="M504.8 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="532.7" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">7</text>
+  <path d="M560.6 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="588.5" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">8</text>
+  <path d="M616.4 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="644.3" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">9</text>
+  <path d="M672.2 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="700.1" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">10</text>
+  <path d="M728 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">PulseSlot</text>
+  <path d="M170 93H225.8H281.6H337.4V71H393.2V93H449H504.8V71H560.6V93H616.4H672.2V71H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="135" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">Scale=10, Quota=3, 초기 ErrAcc=0. 기준을 넘는 슬롯만 ON이다.</text>
+  </svg>

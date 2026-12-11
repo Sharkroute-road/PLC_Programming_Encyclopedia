@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 291" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 013 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="289" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 013 · 래더 회로</text>
+  <path d="M65 42 V278 M721 42 V278" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 67H166.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M166.333 57V77 M184.333 57V77" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="175.333" y="50" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Run</text>
+  <path d="M184.333 67H276.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.667 57V77 M294.667 57V77" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="285.667" y="50" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Lamp</text>
+  <path d="M273.667 80L297.667 54" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M294.667 67H396" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="396" y="35" width="198" height="59" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="495" y="51" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">TON · OffWait</text>
+  <text x="402" y="73" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">IN</text>
+  <text x="587" y="73" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
+  <text x="495" y="87" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PT: T#500ms</text>
+  <path d="M594 67H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 67H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 56 Q630 67 645 78 M659 56 Q674 67 659 78" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 67H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="50" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">OffDone</text>
+  <path d="M680 67H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="126" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="143" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 149H166.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M166.333 139V159 M184.333 139V159" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="175.333" y="132" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Run</text>
+  <path d="M184.333 149H276.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.667 139V159 M294.667 139V159" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="285.667" y="132" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Lamp</text>
+  <path d="M294.667 149H396" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="396" y="117" width="198" height="59" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="495" y="133" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">TON · OnWait</text>
+  <text x="402" y="155" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">IN</text>
+  <text x="587" y="155" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
+  <text x="495" y="169" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PT: T#500ms</text>
+  <path d="M594 149H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 149H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 138 Q630 149 645 160 M659 138 Q674 149 659 160" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 149H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="132" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">OnDone</text>
+  <path d="M680 149H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="208" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="225" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 225H141.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M141.333 215V235 M159.333 215V235" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150.333" y="208" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Run</text>
+  <path d="M159.333 225H226.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226.667 215V235 M244.667 215V235" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="235.667" y="208" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">OnDone</text>
+  <path d="M223.667 238L247.667 212" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M244.667 225H321" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M321 225V268 M548 225V268" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="321" cy="225" r="3.2" fill="#142c3a"/>
+  <circle cx="548" cy="225" r="3.2" fill="#142c3a"/>
+  <path d="M321 225H425.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M425.5 215V235 M443.5 215V235" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="434.5" y="208" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Lamp</text>
+  <path d="M443.5 225H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M321 268H425.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M425.5 258V278 M443.5 258V278" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="434.5" y="251" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">OffDone</text>
+  <path d="M443.5 268H548" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M548 225H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 225H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 214 Q630 225 645 236 M659 214 Q674 225 659 236" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 225H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="208" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Lamp</text>
+  <path d="M680 225H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 195" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">TP · 입력 폭에 관계없는 설정 펄스</title>
+  <rect x="1" y="1" width="758" height="193" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">TP · 입력 폭에 관계없는 설정 펄스</text>
+  <path d="M170 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="204.875" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">0</text>
+  <path d="M239.75 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="274.625" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">100</text>
+  <path d="M309.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="344.375" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">200</text>
+  <path d="M379.25 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="414.125" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">300</text>
+  <path d="M449 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="483.875" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">400</text>
+  <path d="M518.75 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="553.625" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">500</text>
+  <path d="M588.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="623.375" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">600</text>
+  <path d="M658.25 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="693.125" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">700</text>
+  <path d="M728 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Trigger</text>
+  <path d="M170 93H239.75V71H309.5V93H379.25H449H518.75H588.5H658.25H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">PulseOut</text>
+  <path d="M170 139H239.75V117H309.5H379.25H449V139H518.75H588.5H658.25H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="181" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">100 ms마다 샘플링한다. 100 ms에 들어온 상승이 300 ms 폭의 출력을 시작한다.</text>
+  </svg>

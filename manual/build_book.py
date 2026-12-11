@@ -15,6 +15,7 @@ PART_META = {
     1: ("PLC Scan and Execution", "입력 읽기 → 로직 계산 → 출력 전달", None),
     2: ("Ladder Logic and Contact Patterns", "상태 유지 → 접점 조합 → 논리 최적화", "래더 논리회로 및"),
     3: ("Edge Detection and Signal Processing", "에지 검출 → 펄스 처리 → 신호 진단", None),
+    4: ("Timers and Time Control", "시간 측정 → 반복 파형 → 시간 감시", None),
 }
 PRACTICE_TITLES = {
     "PLC-01-001": "LD·ST로 같은 동작 확인하기",
@@ -111,7 +112,7 @@ def contents(part, combined):
         for lesson_id, title, *_ in lessons:
             rows.append(rf"\tocitem{{{lesson_id}}}{{{lesson_id[-3:]}}}{{{tex(title)}}}")
     subtitle = f"목차 · PART {part.number}" if combined else "목차"
-    dense = sum(counts) > 35
+    dense = sum(counts) > 32
     return [
         r"\clearpage\pagestyle{empty}",
         rf"\pdfbookmark[0]{{{subtitle}}}{{contents-{part.number}}}",

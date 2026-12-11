@@ -34,8 +34,9 @@ IEC 61131-3의 LD(Ladder Diagram)와 ST(Structured Text)를 중심으로 다룹�
 - **PART 1. PLC 스캔 및 실행 구조** · [본문](manual/part-01/README.md) · [PDF](manual/part-01/part-01.pdf)
 - **PART 2. 래더 논리회로 및 접점 조합 테크닉** · [본문](manual/part-02/README.md) · [PDF](manual/part-02/part-02.pdf)
 - **PART 3. 에지 검출 및 신호 처리** · [본문](manual/part-03/README.md) · [PDF](manual/part-03/part-03.pdf)
-- [PART 1–3 통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
+- **PART 4. 타이머 및 시간 제어 테크닉** · [본문](manual/part-04/README.md) · [PDF](manual/part-04/part-04.pdf)
+- [PART 1–4 통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
 - [Runbook](Runbook.md)에서 기술별 작성 진행 상황을 확인할 수 있습니다.
 - [사전 기획 문서](Pre_Planning.md)에는 전체 수록 범위와 항목별 작성 양식이 있습니다.
 
-PDF 빌드에는 Python, Pandoc, Inkscape, XeLaTeX, Noto Sans CJK KR 및 Noto Sans Mono CJK KR 글꼴이 필요합니다. 저장소 루트에서 `python3 manual/build_book.py --part 3`으로 PART 3 단독 PDF를 만듭니다. 이후 `python3 manual/build_book.py --combined`를 실행하면 원고와 단독 PDF가 준비된 파트로 통합 편집본을 갱신합니다.
+PDF 빌드에는 Python, Pandoc, Inkscape, XeLaTeX, Noto Sans CJK KR 및 Noto Sans Mono CJK KR 글꼴이 필요합니다. 저장소 루트에서 `python3 manual/build_book.py --part 4`로 PART 4 단독 PDF를 만듭니다. 이후 `python3 manual/build_book.py --combined`를 실행하면 원고와 단독 PDF가 준비된 파트로 통합 편집본을 갱신합니다.

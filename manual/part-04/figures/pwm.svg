@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 195" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">PWM · 다음 주기 경계에서 새 명령 반영</title>
+  <rect x="1" y="1" width="758" height="193" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">PWM · 다음 주기 경계에서 새 명령 반영</text>
+  <path d="M170 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="183.95" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">0</text>
+  <path d="M197.9 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="211.85" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M225.8 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="239.75" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">20</text>
+  <path d="M253.7 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267.65" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M281.6 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="295.55" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">40</text>
+  <path d="M309.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="323.45" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M337.4 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="351.35" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">60</text>
+  <path d="M365.3 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="379.25" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M393.2 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="407.15" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">80</text>
+  <path d="M421.1 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="435.05" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M449 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="462.95" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">100</text>
+  <path d="M476.9 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="490.85" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M504.8 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="518.75" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">120</text>
+  <path d="M532.7 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="546.65" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M560.6 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="574.55" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">140</text>
+  <path d="M588.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="602.45" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M616.4 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="630.35" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">160</text>
+  <path d="M644.3 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="658.25" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M672.2 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="686.15" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">180</text>
+  <path d="M700.1 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="714.05" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500"></text>
+  <path d="M728 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">명령 70 ms</text>
+  <path d="M170 93H197.9H225.8H253.7H281.6H309.5V71H337.4H365.3H393.2H421.1H449H476.9H504.8H532.7H560.6H588.5H616.4H644.3H672.2H700.1H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">PwmOut</text>
+  <path d="M170 117H197.9H225.8V139H253.7H281.6H309.5H337.4H365.3H393.2H421.1H449V117H476.9H504.8H532.7H560.6H588.5H616.4H644.3V139H672.2H700.1H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="181" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">주기 100 ms. 첫 주기는 기존 20 ms, 둘째 주기는 새 70 ms를 적용한다.</text>
+  </svg>

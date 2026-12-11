@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 241" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">지연 완료 상태와 한 번의 펄스</title>
+  <rect x="1" y="1" width="758" height="239" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">지연 완료 상태와 한 번의 펄스</text>
+  <path d="M170 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="201" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">0</text>
+  <path d="M232 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="263" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">100</text>
+  <path d="M294 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="325" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">200</text>
+  <path d="M356 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="387" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">300</text>
+  <path d="M418 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="449" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">400</text>
+  <path d="M480 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="511" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">500</text>
+  <path d="M542 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="573" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">600</text>
+  <path d="M604 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="635" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">700</text>
+  <path d="M666 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="697" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">800</text>
+  <path d="M728 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Sensor</text>
+  <path d="M170 93H232V71H294H356H418H480H542H604V93H666H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Ready</text>
+  <path d="M170 139H232H294H356H418H480V117H542H604V139H666H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="177" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Fire</text>
+  <path d="M170 185H232H294H356H418H480V163H542V185H604H666H728" fill="none" stroke="#ad4e16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="227" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">입력이 400 ms 연속으로 켜지면 Ready가 켜지고, Fire는 그 첫 호출에만 1이다.</text>
+  </svg>
