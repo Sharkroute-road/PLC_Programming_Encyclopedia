@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 153" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">공통 A접점을 분기 밖으로 이동</title>
+  <rect x="1" y="1" width="758" height="151" rx="7" fill="#ffffff" stroke="#b8d3d0"/>
+  <text x="380" y="32" fill="#00645d" font-size="22" text-anchor="middle" font-weight="700">공통 A접점을 분기 밖으로 이동</text>
+  <rect x="29" y="53" width="334" height="70" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <rect x="397" y="53" width="334" height="70" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <text x="196" y="79" fill="#00645d" font-size="17" text-anchor="middle" font-weight="700">정리 전 · 접점 4개</text>
+  <text x="564" y="79" fill="#00645d" font-size="17" text-anchor="middle" font-weight="700">정리 후 · 접점 3개</text>
+  <text x="196" y="106" fill="#142c3a" font-size="17" text-anchor="middle" font-weight="400">(A AND B) OR (A AND C)</text>
+  <text x="564" y="106" fill="#142c3a" font-size="17" text-anchor="middle" font-weight="400">A AND (B OR C)</text>
+  </svg>

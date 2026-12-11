@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 179" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">기동 시 상태 검증</title><desc id="desc">검증에 실패하면 운전 허가를 보류하고 원인을 기록한다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#40596b"/></marker></defs>
+  <rect x="1" y="1" width="758" height="177" rx="8" fill="#fff" stroke="#c5d4de"/>
+  <text x="380" y="36" font-size="23" fill="#102638" text-anchor="middle" font-weight="700">기동 시 상태 검증</text>
+  <rect x="27" y="59" width="150" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="102.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">기동 진입</text>
+  <text x="102.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">시작 유형 식별</text>
+  <line x1="180" y1="92" x2="208" y2="92" stroke="#40596b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="212" y="59" width="150" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="287.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">초기화</text>
+  <text x="287.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">보존 값 확인</text>
+  <line x1="365" y1="92" x2="393" y2="92" stroke="#40596b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="397" y="59" width="150" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="472.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">외부 상태 검증</text>
+  <text x="472.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">입력·장치 확인</text>
+  <line x1="550" y1="92" x2="578" y2="92" stroke="#40596b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="582" y="59" width="150" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="657.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">운전 판단</text>
+  <text x="657.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">조건 충족 시 허가</text>
+  <text x="380" y="157" font-size="17" fill="#40596b" text-anchor="middle">검증에 실패하면 운전 허가를 보류하고 원인을 기록한다.</text>
+</svg>

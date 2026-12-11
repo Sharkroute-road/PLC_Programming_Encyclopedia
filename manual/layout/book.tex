@@ -1,0 +1,132 @@
+% Shared PDF typography and page treatments for the PLC manual.
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+\usepackage{tcolorbox}
+\usepackage{multicol}
+\usepackage{microtype}
+\definecolor{BookInk}{HTML}{142C3A}
+\definecolor{BookMuted}{HTML}{415964}
+\definecolor{BookTeal}{HTML}{00645D}
+\definecolor{BookPaper}{HTML}{EAF5F2}
+\definecolor{BookRule}{HTML}{B8D3D0}
+\definecolor{CoverDark}{HTML}{102B36}
+\definecolor{CoverLight}{HTML}{B6E5DB}
+
+\XeTeXlinebreaklocale "ko"
+\XeTeXlinebreakskip=0pt plus 0.25pt
+\linespread{1.23}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+\setlength{\emergencystretch}{18pt}
+\setlength{\headheight}{16pt}
+\setlength{\columnsep}{11mm}
+\setlength{\LTpre}{5pt}
+\setlength{\LTpost}{7pt}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.21}
+\raggedbottom
+\AtBeginDocument{\color{BookInk}}
+\AtBeginDocument{\hypersetup{linkcolor=BookTeal,urlcolor=BookTeal,pdfdisplaydoctitle=true}}
+
+\fancypagestyle{bookbody}{%
+  \fancyhf{}%
+  \fancyhead[L]{\small\color{BookTeal}\bfseries PLC PROGRAMMING ENCYCLOPEDIA}%
+  \fancyhead[R]{\small\color{BookMuted}\nouppercase{\leftmark}}%
+  \fancyfoot[R]{\small\color{BookTeal}\bfseries\thepage}%
+  \renewcommand{\headrulewidth}{0.3pt}%
+}
+\pagestyle{empty}
+
+\newcommand{\eyebrow}[1]{{\small\bfseries\color{BookTeal}#1\par}}
+\newcommand{\frontheading}[2]{%
+  \eyebrow{#1}\vspace{4mm}%
+  {\fontsize{32}{41}\selectfont\bfseries #2\par}\vspace{4mm}%
+  {\color{BookTeal}\rule{25mm}{1.7pt}}\par\vspace{4mm}%
+}
+\newcommand{\lessonlabel}[1]{%
+  \Needspace{3\baselineskip}\vspace{4pt}%
+  {\fontsize{13}{18}\selectfont\bfseries\color{BookTeal}#1\par}\nopagebreak%
+}
+\newcommand{\lessonheading}[4]{%
+  \clearpage\markboth{#4}{}%
+  \phantomsection\label{#1}\pdfbookmark[1]{#2}{bookmark-#1}%
+  \eyebrow{#4}\vspace{3mm}%
+  {\small\color{BookTeal}\texttt{#1}\par}\vspace{1mm}%
+  {\fontsize{27}{34}\selectfont\bfseries #2\par}\vspace{1mm}%
+  {\large\color{BookMuted}#3\par}%
+  {\color{BookRule}\rule{\linewidth}{1pt}}\par\vspace{2mm}%
+}
+\newcommand{\carryheading}[2]{%
+  \clearpage\eyebrow{#1}\vspace{2mm}%
+  {\fontsize{25}{33}\selectfont\bfseries #2\par}%
+  {\color{BookRule}\rule{\linewidth}{1pt}}\par\vspace{2mm}%
+}
+
+\newtcolorbox{booknote}{%
+  colback=BookPaper,colframe=BookTeal,boxrule=0pt,leftrule=1.2pt,arc=0mm,
+  left=3mm,right=3mm,top=2.2mm,bottom=2.2mm,before skip=9pt,after skip=4pt%
+}
+\newcommand{\rememberpoint}[1]{\begin{booknote}\textbf{기억할 점}\quad #1\end{booknote}}
+\newcommand{\bookpanel}[3]{%
+  \par\noindent\begin{minipage}{\linewidth}%
+  \includegraphics[width=\linewidth]{#1}\par\vspace{3pt}%
+  {\small\color{BookMuted}\textbf{#2.} #3\par}%
+  \end{minipage}\par%
+}
+\newlength{\tocrowspace}
+\setlength{\tocrowspace}{2mm}
+\newcommand{\tocitem}[3]{%
+  \noindent\hyperref[#1]{\makebox[2.7em][l]{\textcolor{BookTeal}{\bfseries #2}}%
+  \parbox[t]{\dimexpr\linewidth-5em\relax}{\raggedright #3}}%
+  \hfill\pageref*{#1}\par\vspace{\tocrowspace}%
+}
+\newcommand{\tocgroup}[1]{%
+  \vspace{2mm}{\normalsize\bfseries\color{BookTeal}#1\par}%
+  \vspace{1mm}%
+}
+
+\newcommand{\maincover}{%
+  \thispagestyle{empty}\pdfbookmark[0]{표지}{main-cover}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[CoverDark] (current page.south west) rectangle (current page.north east);
+    \draw[CoverLight,line width=1.1pt]
+      ([xshift=23mm,yshift=70mm]current page.south west)
+        -- ++(22mm,0) -- ++(0,20mm) -- ++(42mm,0)
+        -- ++(0,-20mm) -- ++(38mm,0) -- ++(0,29mm) -- ++(61mm,0);
+    \draw[CoverLight!45!CoverDark,line width=0.7pt]
+      ([xshift=23mm,yshift=56mm]current page.south west)
+        -- ++(33mm,0) -- ++(0,17mm) -- ++(54mm,0)
+        -- ++(0,-17mm) -- ++(76mm,0);
+    \foreach \x/\y in {23/70,87/90,125/70,186/99,23/56,110/73,186/56}
+      \fill[CoverLight] ([xshift=\x mm,yshift=\y mm]current page.south west) circle (1.3mm);
+    \node[anchor=south west,text=CoverLight,font=\small\bfseries]
+      at ([xshift=23mm,yshift=30mm]current page.south west)
+      {IEC 61131-3 \quad\textbar\quad LD \& ST};
+  \end{tikzpicture}\par
+  \vspace*{27mm}
+  {\large\bfseries\color{CoverLight}산업자동화 실무 매뉴얼\par}\vspace{10mm}
+  {\fontsize{42}{49}\selectfont\bfseries\color{white} PLC 프로그래밍\par 기술 백과사전\par}
+  \vspace{6mm}
+  {\large\color{CoverLight}PLC LD \& ST Programming Techniques Encyclopedia\par}
+  \clearpage
+}
+\newcommand{\partcover}[5]{%
+  \clearpage\thispagestyle{empty}\pdfbookmark[0]{PART #1. #2}{part-cover-#1}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[BookPaper] (current page.south west) rectangle (current page.north east);
+    \fill[BookTeal] (current page.south west)
+      rectangle ([xshift=9mm]current page.north west);
+    \draw[BookRule,line width=1pt] ([xshift=22mm,yshift=60mm]current page.south west)
+      -- ([xshift=-22mm,yshift=60mm]current page.south east);
+    \foreach \x in {22,77,132,188}
+      \fill[BookTeal] ([xshift=\x mm,yshift=60mm]current page.south west) circle (1.2mm);
+  \end{tikzpicture}\par
+  \vspace*{28mm}
+  {\fontsize{18}{23}\selectfont\color{BookTeal}\bfseries PART #1\par}\vspace{9mm}
+  {\fontsize{36}{46}\selectfont\bfseries #5\par}\vspace{5mm}
+  {\large\color{BookTeal}#3\par}\vspace{15mm}
+  {\large #4\par}
+  \clearpage\pagestyle{bookbody}
+}

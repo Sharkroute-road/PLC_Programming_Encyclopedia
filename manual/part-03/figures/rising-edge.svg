@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 241" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">원신호와 저장된 값, 상승 펄스</title>
+  <rect x="1" y="1" width="758" height="239" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">원신호와 저장된 값, 상승 펄스</text>
+  <path d="M170 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="225.8" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N</text>
+  <path d="M281.6 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="337.4" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N+1</text>
+  <path d="M393.2 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="449" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N+2</text>
+  <path d="M504.8 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="560.6" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N+3</text>
+  <path d="M616.4 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="672.2" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N+4</text>
+  <path d="M728 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Raw</text>
+  <path d="M170 93H281.6V71H393.2H504.8V93H616.4V71H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Prev · 스캔 전</text>
+  <path d="M170 139H281.6H393.2V117H504.8H616.4V139H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="177" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Pulse</text>
+  <path d="M170 185H281.6V163H393.2V185H504.8H616.4V163H728" fill="none" stroke="#ad4e16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="227" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">비교 결과가 나온 뒤 이번 Raw를 다음 스캔의 Prev로 저장한다.</text>
+  </svg>

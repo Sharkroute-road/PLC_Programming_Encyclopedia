@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 242" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">B만 달라지는 두 칸을 그룹으로 묶기</title>
+  <rect x="1" y="1" width="758" height="240" rx="7" fill="#ffffff" stroke="#b8d3d0"/>
+  <text x="380" y="32" fill="#00645d" font-size="22" text-anchor="middle" font-weight="700">B만 달라지는 두 칸을 그룹으로 묶기</text>
+  <text x="296" y="76" fill="#142c3a" font-size="17" text-anchor="middle" font-weight="700">B = 0</text>
+  <text x="458" y="76" fill="#142c3a" font-size="17" text-anchor="middle" font-weight="700">B = 1</text>
+  <text x="143" y="109" fill="#142c3a" font-size="17" text-anchor="middle" font-weight="700">A = 0</text>
+  <text x="143" y="163" fill="#142c3a" font-size="17" text-anchor="middle" font-weight="700">A = 1</text>
+  <rect x="214" y="85" width="324" height="51" rx="7" fill="#f5f8f8" stroke="#b8d3d0"/>
+  <rect x="214" y="139" width="324" height="51" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <path d="M376 86v50 M376 140v49" fill="none" stroke="#b8d3d0" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="296" y="117" fill="#142c3a" font-size="18" text-anchor="middle" font-weight="400">0</text>
+  <text x="458" y="117" fill="#142c3a" font-size="18" text-anchor="middle" font-weight="400">0</text>
+  <text x="296" y="172" fill="#00645d" font-size="20" text-anchor="middle" font-weight="700">1</text>
+  <text x="458" y="172" fill="#00645d" font-size="20" text-anchor="middle" font-weight="700">1</text>
+  <text x="380" y="220" fill="#142c3a" font-size="16" text-anchor="middle" font-weight="400">A가 1인 두 칸을 묶으면 남는 조건은 A다.</text>
+  </svg>

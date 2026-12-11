@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 168" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">선택 신호와 코드 사이의 변환</title>
+  <rect x="1" y="1" width="758" height="166" rx="7" fill="#ffffff" stroke="#b8d3d0"/>
+  <text x="380" y="32" fill="#00645d" font-size="22" text-anchor="middle" font-weight="700">선택 신호와 코드 사이의 변환</text>
+  <rect x="43" y="60" width="190" height="73" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <rect x="285" y="60" width="190" height="73" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <rect x="527" y="60" width="190" height="73" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <text x="138" y="91" fill="#00645d" font-size="19" text-anchor="middle" font-weight="700">입력 채널 2</text>
+  <text x="138" y="115" fill="#142c3a" font-size="16" text-anchor="middle" font-weight="400">0 · 0 · 1 · 0</text>
+  <text x="380" y="91" fill="#00645d" font-size="19" text-anchor="middle" font-weight="700">코드 2</text>
+  <text x="380" y="115" fill="#142c3a" font-size="16" text-anchor="middle" font-weight="400">Valid = 1</text>
+  <text x="622" y="91" fill="#00645d" font-size="19" text-anchor="middle" font-weight="700">출력 채널 2</text>
+  <text x="622" y="115" fill="#142c3a" font-size="16" text-anchor="middle" font-weight="400">0 · 0 · 1 · 0</text>
+  <path d="M239 96h40 m-7 -6 7 6 -7 6 M481 96h40 m-7 -6 7 6 -7 6" fill="none" stroke="#00645d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="380" y="153" fill="#142c3a" font-size="15" text-anchor="middle" font-weight="400">채널 순서 0 · 1 · 2 · 3</text>
+  </svg>

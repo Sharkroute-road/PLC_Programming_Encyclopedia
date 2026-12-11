@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 241" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">두 번째 클릭이 창 안에 들어오는 예</title>
+  <rect x="1" y="1" width="758" height="239" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">두 번째 클릭이 창 안에 들어오는 예</text>
+  <path d="M170 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="209.857" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">0</text>
+  <path d="M249.714 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="289.571" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">100</text>
+  <path d="M329.429 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="369.286" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">200</text>
+  <path d="M409.143 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="449" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">300</text>
+  <path d="M488.857 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="528.714" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">400</text>
+  <path d="M568.571 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="608.429" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">500</text>
+  <path d="M648.286 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="688.143" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">600</text>
+  <path d="M728 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">ClickPulse</text>
+  <path d="M170 93H249.714V71H329.429V93H409.143H488.857V71H568.571V93H648.286H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Armed · 스캔 후</text>
+  <path d="M170 139H249.714V117H329.429H409.143H488.857V139H568.571H648.286H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="177" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">DoubleClick</text>
+  <path d="M170 185H249.714H329.429H409.143H488.857V163H568.571V185H648.286H728" fill="none" stroke="#ad4e16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="227" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">첫 클릭 뒤 다음 호출부터 TON이 300 ms를 센다. 두 번째 클릭은 만료 전에 들어온다.</text>
+  </svg>

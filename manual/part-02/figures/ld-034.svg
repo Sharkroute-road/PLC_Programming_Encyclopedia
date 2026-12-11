@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 237" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 034 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="235" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 034 · 래더 회로</text>
+  <path d="M65 42 V224 M721 42 V224" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 61H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.333 51V71 M260.333 51V71" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="251.333" y="44" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Valid</text>
+  <path d="M260.333 61H404.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="404.667" y="49" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="437.667" y="66" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 0</text>
+  <text x="437.667" y="42" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Code</text>
+  <path d="M470.667 61H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 61H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 50 Q630 61 645 72 M659 50 Q674 61 659 72" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 61H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="44" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Out0</text>
+  <path d="M680 61H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="95" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="112" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 112H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.333 102V122 M260.333 102V122" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="251.333" y="95" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Valid</text>
+  <path d="M260.333 112H404.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="404.667" y="100" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="437.667" y="117" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 1</text>
+  <text x="437.667" y="93" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Code</text>
+  <path d="M470.667 112H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 112H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 101 Q630 112 645 123 M659 101 Q674 112 659 123" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 112H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="95" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Out1</text>
+  <path d="M680 112H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="146" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="163" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 163H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.333 153V173 M260.333 153V173" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="251.333" y="146" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Valid</text>
+  <path d="M260.333 163H404.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="404.667" y="151" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="437.667" y="168" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 2</text>
+  <text x="437.667" y="144" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Code</text>
+  <path d="M470.667 163H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 163H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 152 Q630 163 645 174 M659 152 Q674 163 659 174" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 163H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="146" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Out2</text>
+  <path d="M680 163H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="197" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="214" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
+  <path d="M65 214H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.333 204V224 M260.333 204V224" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="251.333" y="197" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Valid</text>
+  <path d="M260.333 214H404.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="404.667" y="202" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="437.667" y="219" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 3</text>
+  <text x="437.667" y="195" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Code</text>
+  <path d="M470.667 214H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 214H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 203 Q630 214 645 225 M659 203 Q674 214 659 225" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 214H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="197" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Out3</text>
+  <path d="M680 214H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

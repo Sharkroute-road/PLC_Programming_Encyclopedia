@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 197" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">서로 다른 태스크와 I/O 갱신</title><desc id="desc">T1은 0 ms와 10 ms, T2는 5 ms에 입력을 복사한다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#40596b"/></marker></defs>
+  <rect x="1" y="1" width="758" height="195" rx="8" fill="#fff" stroke="#c5d4de"/>
+  <text x="380" y="35" font-size="23" fill="#102638" text-anchor="middle" font-weight="700">서로 다른 태스크와 I/O 갱신</text>
+  <line x1="188" y1="62" x2="188" y2="155" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="188" y="57" font-size="14" fill="#40596b" text-anchor="middle">0</text>
+  <line x1="344" y1="62" x2="344" y2="155" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="344" y="57" font-size="14" fill="#40596b" text-anchor="middle">3</text>
+  <line x1="448" y1="62" x2="448" y2="155" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="448" y="57" font-size="14" fill="#40596b" text-anchor="middle">5</text>
+  <line x1="708" y1="62" x2="708" y2="155" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="708" y="57" font-size="14" fill="#40596b" text-anchor="middle">10</text>
+  <text x="734" y="57" font-size="14" fill="#40596b" text-anchor="middle">ms</text>
+  <text x="19" y="93" font-size="16" fill="#102638" text-anchor="start" font-weight="700">태스크 T1</text>
+  <line x1="188" y1="86" x2="708" y2="86" stroke="#bacad4" stroke-width="2"/>
+  <circle cx="188" cy="86" r="7" fill="#005c91"/>
+  <circle cx="708" cy="86" r="7" fill="#005c91"/>
+  <text x="19" y="122" font-size="16" fill="#102638" text-anchor="start" font-weight="700">I/O 버스</text>
+  <line x1="188" y1="115" x2="708" y2="115" stroke="#bacad4" stroke-width="2"/>
+  <circle cx="344" cy="115" r="7" fill="#a64112"/>
+  <text x="19" y="151" font-size="16" fill="#102638" text-anchor="start" font-weight="700">태스크 T2</text>
+  <line x1="188" y1="144" x2="708" y2="144" stroke="#bacad4" stroke-width="2"/>
+  <circle cx="448" cy="144" r="7" fill="#006e60"/>
+  <text x="380" y="177" font-size="16" fill="#40596b" text-anchor="middle">T1은 0 ms와 10 ms, T2는 5 ms에 입력을 복사한다.</text>
+</svg>

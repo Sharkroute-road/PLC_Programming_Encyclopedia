@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 287" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">같은 TP로 폭을 늘리거나 줄이는 예</title>
+  <rect x="1" y="1" width="758" height="285" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">같은 TP로 폭을 늘리거나 줄이는 예</text>
+  <path d="M170 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="204.875" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">0</text>
+  <path d="M239.75 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="274.625" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">20</text>
+  <path d="M309.5 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="344.375" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">40</text>
+  <path d="M379.25 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="414.125" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">60</text>
+  <path d="M449 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="483.875" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">80</text>
+  <path d="M518.75 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="553.625" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">100</text>
+  <path d="M588.5 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="623.375" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">120</text>
+  <path d="M658.25 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="693.125" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">140</text>
+  <path d="M728 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">입력 A</text>
+  <path d="M170 93H239.75V71H309.5V93H379.25H449H518.75H588.5H658.25H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">A · TP 100 ms</text>
+  <path d="M170 139H239.75V117H309.5H379.25H449H518.75H588.5V139H658.25H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="177" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">입력 B</text>
+  <path d="M170 185H239.75V163H309.5H379.25H449H518.75H588.5V185H658.25H728" fill="none" stroke="#ad4e16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="223" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">B · TP 20 ms</text>
+  <path d="M170 231H239.75V209H309.5V231H379.25H449H518.75H588.5H658.25H728" fill="none" stroke="#245079" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="273" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">각 칸은 20 ms다. TP 시작 전부터 호출 간격이 일정하다고 가정한다.</text>
+  </svg>

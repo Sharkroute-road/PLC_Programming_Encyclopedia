@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 241" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">감시 중 펄스 간격이 길어진 경우</title>
+  <rect x="1" y="1" width="758" height="239" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">감시 중 펄스 간격이 길어진 경우</text>
+  <path d="M170 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="209.857" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">0</text>
+  <path d="M249.714 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="289.571" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">100</text>
+  <path d="M329.429 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="369.286" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">200</text>
+  <path d="M409.143 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="449" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">300</text>
+  <path d="M488.857 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="528.714" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">400</text>
+  <path d="M568.571 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="608.429" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">500</text>
+  <path d="M648.286 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="688.143" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">600</text>
+  <path d="M728 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Monitoring</text>
+  <path d="M170 71H249.714H329.429H409.143H488.857H568.571H648.286H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Pulse</text>
+  <path d="M170 117H249.714V139H329.429H409.143H488.857H568.571V117H648.286V139H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="177" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Missing</text>
+  <path d="M170 185H249.714H329.429H409.143H488.857V163H568.571V185H648.286H728" fill="none" stroke="#ad4e16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="227" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">100 ms마다 관측하고 TON의 PT는 300 ms다. 펄스를 받으면 누락이 해제된다.</text>
+  </svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 204" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">세트 우선과 리셋 우선의 차이</title>
+  <rect x="1" y="1" width="758" height="202" rx="7" fill="#ffffff" stroke="#b8d3d0"/>
+  <text x="380" y="32" fill="#00645d" font-size="22" text-anchor="middle" font-weight="700">세트 우선과 리셋 우선의 차이</text>
+  <rect x="68" y="68" width="290" height="101" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <rect x="402" y="68" width="290" height="101" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <text x="213" y="96" fill="#00645d" font-size="19" text-anchor="middle" font-weight="700">세트 우선 SR</text>
+  <text x="547" y="96" fill="#00645d" font-size="19" text-anchor="middle" font-weight="700">리셋 우선 RS</text>
+  <text x="213" y="127" fill="#142c3a" font-size="17" text-anchor="middle" font-weight="400">S = 1, R = 1</text>
+  <text x="547" y="127" fill="#142c3a" font-size="17" text-anchor="middle" font-weight="400">S = 1, R = 1</text>
+  <text x="213" y="154" fill="#142c3a" font-size="19" text-anchor="middle" font-weight="700">다음 Q = 1</text>
+  <text x="547" y="154" fill="#142c3a" font-size="19" text-anchor="middle" font-weight="700">다음 Q = 0</text>
+  <text x="380" y="190" fill="#142c3a" font-size="15" text-anchor="middle" font-weight="400">동시 요청을 넣으면 두 래치의 우선순위가 드러난다.</text>
+  </svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 188" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">선택값 Sel이 입출력 경로를 정한다</title>
+  <rect x="1" y="1" width="758" height="186" rx="7" fill="#ffffff" stroke="#b8d3d0"/>
+  <text x="380" y="32" fill="#00645d" font-size="22" text-anchor="middle" font-weight="700">선택값 Sel이 입출력 경로를 정한다</text>
+  <rect x="181" y="71" width="119" height="72" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <rect x="461" y="71" width="119" height="72" rx="7" fill="#eaf5f2" stroke="#b8d3d0"/>
+  <text x="240" y="112" fill="#00645d" font-size="19" text-anchor="middle" font-weight="700">MUX</text>
+  <text x="521" y="112" fill="#00645d" font-size="18" text-anchor="middle" font-weight="700">DEMUX</text>
+  <path d="M93 90H181 M93 127H181 M300 108H461 M580 90H665 M580 127H665" fill="none" stroke="#00645d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="71" y="96" fill="#142c3a" font-size="16" text-anchor="middle" font-weight="400">A</text>
+  <text x="71" y="132" fill="#142c3a" font-size="16" text-anchor="middle" font-weight="400">B</text>
+  <text x="690" y="96" fill="#142c3a" font-size="16" text-anchor="middle" font-weight="400">OutA</text>
+  <text x="690" y="132" fill="#142c3a" font-size="16" text-anchor="middle" font-weight="400">OutB</text>
+  <text x="380" y="97" fill="#142c3a" font-size="15" text-anchor="middle" font-weight="400">선택한 값</text>
+  <text x="380" y="167" fill="#142c3a" font-size="15" text-anchor="middle" font-weight="400">MUX는 한 값으로 모으고 DEMUX는 선택한 경로에 그 값을 보낸다.</text>
+  </svg>

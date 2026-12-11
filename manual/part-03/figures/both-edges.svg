@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 287" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">상승·하강 펄스의 분리</title>
+  <rect x="1" y="1" width="758" height="285" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">상승·하강 펄스의 분리</text>
+  <path d="M170 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="225.8" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N</text>
+  <path d="M281.6 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="337.4" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N+1</text>
+  <path d="M393.2 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="449" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N+2</text>
+  <path d="M504.8 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="560.6" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N+3</text>
+  <path d="M616.4 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="672.2" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">N+4</text>
+  <path d="M728 53V246" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Raw</text>
+  <path d="M170 93H281.6V71H393.2H504.8V93H616.4V71H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Rise</text>
+  <path d="M170 139H281.6V117H393.2V139H504.8H616.4V117H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="177" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Fall</text>
+  <path d="M170 185H281.6H393.2H504.8V163H616.4V185H728" fill="none" stroke="#ad4e16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="223" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Changed</text>
+  <path d="M170 231H281.6V209H393.2V231H504.8V209H616.4H728" fill="none" stroke="#245079" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="273" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">N+3과 N+4에서 변화가 연속으로 관측되어 Changed는 두 호출 이어진다.</text>
+  </svg>

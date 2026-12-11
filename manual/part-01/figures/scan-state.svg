@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">스캔별 논리 신호</title><desc id="desc">N+1에서 입력과 펄스가 켜지고 지연 출력은 N+2에서 켜진다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#40596b"/></marker></defs>
+  <rect x="1" y="1" width="758" height="222" rx="8" fill="#fff" stroke="#c5d4de"/>
+  <text x="380" y="34" font-size="23" fill="#102638" text-anchor="middle" font-weight="700">스캔별 논리 신호</text>
+  <line x1="184" y1="55" x2="184" y2="209" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="322" y1="55" x2="322" y2="209" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="460" y1="55" x2="460" y2="209" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="598" y1="55" x2="598" y2="209" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="736" y1="55" x2="736" y2="209" stroke="#a6b9c7" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="253.0" y="55" font-size="15" fill="#40596b" text-anchor="middle">N</text>
+  <text x="391.0" y="55" font-size="15" fill="#40596b" text-anchor="middle">N+1</text>
+  <text x="529.0" y="55" font-size="15" fill="#40596b" text-anchor="middle">N+2</text>
+  <text x="667.0" y="55" font-size="15" fill="#40596b" text-anchor="middle">N+3</text>
+  <text x="22" y="98" font-size="18" fill="#102638" text-anchor="start" font-weight="700">IN1</text>
+  <polyline points="184,106 322,106 322,84 460,84 598,84 598,106 736,106" fill="none" stroke="#005c91" stroke-width="4"/>
+  <text x="22" y="148" font-size="18" fill="#102638" text-anchor="start" font-weight="700">Pulse</text>
+  <polyline points="184,156 322,156 322,134 460,134 460,156 598,156 736,156" fill="none" stroke="#006e60" stroke-width="4"/>
+  <text x="22" y="198" font-size="18" fill="#102638" text-anchor="start" font-weight="700">Delayed</text>
+  <polyline points="184,206 322,206 460,206 460,184 598,184 736,184" fill="none" stroke="#a64112" stroke-width="4"/>
+</svg>

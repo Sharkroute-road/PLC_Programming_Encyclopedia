@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 186" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">여러 값의 일관성</title><desc id="desc">온도와 상태를 같이 발행하면 같은 버전을 소비할 수 있다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#40596b"/></marker></defs>
+  <rect x="1" y="1" width="758" height="184" rx="8" fill="#fff" stroke="#c5d4de"/>
+  <text x="380" y="37" font-size="23" fill="#102638" text-anchor="middle" font-weight="700">여러 값의 일관성</text>
+  <rect x="24" y="60" width="344" height="103" rx="8" fill="#fbefe8" stroke="#a64112"/>
+  <text x="196" y="86" font-size="18" fill="#a64112" text-anchor="middle" font-weight="700">개별 읽기</text>
+  <text x="196" y="115" font-size="20" fill="#102638" text-anchor="middle" font-weight="700">온도 v2  +  상태 v1</text>
+  <text x="196" y="143" font-size="16" fill="#40596b" text-anchor="middle">갱신 도중 읽으면 버전이 섞인다.</text>
+  <rect x="392" y="60" width="344" height="103" rx="8" fill="#e8f5f0" stroke="#006e60"/>
+  <text x="564" y="86" font-size="18" fill="#006e60" text-anchor="middle" font-weight="700">동기화된 스냅숏</text>
+  <text x="564" y="115" font-size="20" fill="#102638" text-anchor="middle" font-weight="700">온도 v2  +  상태 v2</text>
+  <text x="564" y="143" font-size="16" fill="#40596b" text-anchor="middle">같은 샘플의 값을 함께 전달한다.</text>
+</svg>

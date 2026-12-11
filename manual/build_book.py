@@ -1,0 +1,237 @@
+"""Build a standalone part or the combined PLC manual with Pandoc and XeLaTeX."""
+
+import argparse
+from dataclasses import dataclass
+import os
+from pathlib import Path
+import re
+import subprocess
+from tempfile import TemporaryDirectory
+
+MANUAL = Path(__file__).resolve().parent
+SECTION = re.compile(r"^## \d+\. (.+)$", re.M)
+LESSON = re.compile(r"^### (PLC-\d{2}-\d{3}) — (.+) \(([^\n]+)\)$", re.M)
+PART_META = {
+    1: ("PLC Scan and Execution", "입력 읽기 → 로직 계산 → 출력 전달", None),
+    2: ("Ladder Logic and Contact Patterns", "상태 유지 → 접점 조합 → 논리 최적화", "래더 논리회로 및"),
+    3: ("Edge Detection and Signal Processing", "에지 검출 → 펄스 처리 → 신호 진단", None),
+}
+PRACTICE_TITLES = {
+    "PLC-01-001": "LD·ST로 같은 동작 확인하기",
+    "PLC-01-010": "ST로 지연된 값 읽기",
+}
+
+
+@dataclass
+class Part:
+    number: int
+    directory: Path
+    title: str
+    overview: str
+    guide: str
+    groups: list
+    references: str
+
+    @classmethod
+    def read(cls, directory):
+        source = (directory / "README.md").read_text(encoding="utf-8")
+        heading, body = source.split("\n\n", 1)
+        number = int(directory.name.removeprefix("part-"))
+        match = re.fullmatch(rf"# PART {number}\. (.+)", heading)
+        if not match:
+            raise ValueError(f"{directory}: README heading must identify PART {number}.")
+        overview, sections = body.split("## 이 파트에서 배우는 것\n\n", 1)
+        content, references = sections.split("## 제조사 문서 확인 지점\n\n", 1)
+        guide, *raw_groups = SECTION.split(content)
+        groups = []
+        for name, group in zip(raw_groups[::2], raw_groups[1::2], strict=True):
+            chunks = LESSON.split(group)
+            lessons = list(zip(chunks[1::4], chunks[2::4], chunks[3::4], chunks[4::4], strict=True))
+            if not lessons:
+                raise ValueError(f"PART {number} has an empty topic group: {name}.")
+            groups.append((name, lessons))
+
+        runbook = (MANUAL.parent / "Runbook.md").read_text(encoding="utf-8")
+        planned = re.findall(rf"^- \[[ x]\] `(PLC-{number:02d}-\d{{3}})` ", runbook, re.M)
+        ids = [lesson_id for _, lessons in groups for lesson_id, *_ in lessons]
+        if not ids or ids != planned:
+            raise ValueError(f"PART {number} topic IDs must match its Runbook entries in order.")
+        return cls(number, directory, match[1], overview.strip(), guide.strip(), groups, references.strip())
+
+    @property
+    def reference_id(self):
+        return f"references-{self.number:02d}"
+
+
+def tex(text):
+    replacements = {
+        "\\": r"\textbackslash{}", "&": r"\&", "%": r"\%", "$": r"\$",
+        "#": r"\#", "_": r"\_", "{": r"\{", "}": r"\}",
+        "~": r"\textasciitilde{}", "^": r"\textasciicircum{}",
+    }
+    return "".join(replacements.get(character, character) for character in text)
+
+
+def format_lesson(part, lesson_id, title, lesson):
+    practice_title = PRACTICE_TITLES.get(lesson_id)
+    if practice_title:
+        lesson = lesson.replace(
+            f"#### {practice_title}",
+            rf"\carryheading{{{lesson_id} \quad {tex(title)}}}{{{tex(practice_title)}}}",
+        )
+
+    lesson = re.sub(
+        r"^#### (LD·ST 실습|ST와 스캔 결과)$",
+        lambda m: rf"\carryheading{{{lesson_id} \quad {tex(title)}}}{{{tex(m[1])}}}",
+        lesson,
+        flags=re.M,
+    )
+    lesson = re.sub(r"^#### (.+)$", lambda m: r"\lessonlabel{" + tex(m[1]) + "}", lesson, flags=re.M)
+    lesson = re.sub(
+        r"^\*\*기억할 점\.\*\* (.+)$",
+        lambda m: r"\rememberpoint{" + tex(m[1]) + "}", lesson, flags=re.M,
+    )
+    lesson = re.sub(
+        r"^!\[[^\n]+\]\(figures/([a-z0-9-]+)\.svg\)\n\n\*\*((?:그림|LD) \d+)\.\*\* (.+)$",
+        lambda m: rf"\bookpanel{{figures/{part.number:02d}/{m[1]}.pdf}}{{{tex(m[2])}}}{{{tex(m[3])}}}",
+        lesson,
+        flags=re.M,
+    )
+    return lesson.strip()
+
+
+def contents(part, combined):
+    counts = [len(lessons) for _, lessons in part.groups]
+    cut = min(range(1, len(counts)), key=lambda i: abs(sum(counts[:i]) - sum(counts[i:])), default=1)
+    rows = []
+    for index, (name, lessons) in enumerate(part.groups):
+        if index == cut:
+            rows.append(r"\columnbreak")
+        rows.append(r"\tocgroup{" + tex(name) + "}")
+        for lesson_id, title, *_ in lessons:
+            rows.append(rf"\tocitem{{{lesson_id}}}{{{lesson_id[-3:]}}}{{{tex(title)}}}")
+    subtitle = f"목차 · PART {part.number}" if combined else "목차"
+    dense = sum(counts) > 35
+    return [
+        r"\clearpage\pagestyle{empty}",
+        rf"\pdfbookmark[0]{{{subtitle}}}{{contents-{part.number}}}",
+        rf"\frontheading{{PART {part.number}}}{{{subtitle}}}",
+        "\\begin{multicols}{2}\n\\raggedcolumns\\setlength{\\parskip}{"
+        + ("2pt}\\setlength{\\tocrowspace}{1.1mm}" if dense else "5pt}") + "\n"
+        + "\n".join(rows) + "\n\\end{multicols}",
+        rf"\noindent\hyperref[{part.reference_id}]{{제조사 문서 및 참고자료}}"
+        rf"\hfill\pageref*{{{part.reference_id}}}",
+    ]
+
+
+def manuscript(parts):
+    combined = len(parts) > 1
+    suffix = "통합본" if combined else f"PART {parts[0].number}"
+    pages = [
+        rf"\hypersetup{{pdftitle={{PLC 프로그래밍 기술 백과사전 · {suffix}}}}}",
+        r"\pagenumbering{roman}",
+        r"\maincover",
+        r"\pdfbookmark[0]{내용 안내}{guide}",
+        r"\frontheading{읽기 전에}{내용 안내}",
+    ]
+    if combined:
+        for part in parts:
+            pages.extend([rf"\lessonlabel{{PART {part.number}. {tex(part.title)}}}", part.guide.split("\n\n", 1)[0]])
+        pages.extend([
+            r"\lessonlabel{예제의 범위}",
+            "스캔 흐름과 논리식은 예제 모델에서 검토했다. 제조사 개발 도구에서의 컴파일과 실제 PLC 실행은 미실행이다. 제조사별 설정과 기기 동작은 해당 파트 끝의 참고자료에서 확인한다.",
+        ])
+    else:
+        pages.extend([parts[0].guide, r"\lessonlabel{예제의 범위}", parts[0].overview])
+    for part in parts:
+        pages.extend(contents(part, combined))
+
+    for index, part in enumerate(parts):
+        english, strap, first_line = PART_META.get(part.number, ("", "", None))
+        title = tex(part.title)
+        cover_title = title
+        if first_line:
+            cover_title = title.replace(tex(first_line) + " ", tex(first_line) + r"\par ", 1)
+        pages.append(rf"\partcover{{{part.number}}}{{{title}}}{{{tex(english)}}}{{{tex(strap)}}}{{{cover_title}}}")
+        if index == 0:
+            pages.append(r"\pagenumbering{arabic}")
+        for name, lessons in part.groups:
+            for lesson_id, title, english_title, lesson in lessons:
+                pages.append(rf"\lessonheading{{{lesson_id}}}{{{tex(title)}}}{{{tex(english_title)}}}{{{tex(name)}}}")
+                pages.append(format_lesson(part, lesson_id, title, lesson))
+        reference_heading = "제조사 문서 및 참고자료"
+        pages.extend([
+            r"\clearpage\markboth{참고자료}{}",
+            rf"\phantomsection\label{{{part.reference_id}}}"
+            rf"\pdfbookmark[1]{{{reference_heading}}}{{{part.reference_id}}}",
+            rf"\frontheading{{PART {part.number}}}{{{reference_heading}}}",
+            part.references,
+        ])
+    return "\n\n".join(pages) + "\n"
+
+
+def build(parts, output):
+    with TemporaryDirectory(prefix="plc-manual-") as temp_dir:
+        work = Path(temp_dir)
+        (work / "manuscript.md").write_text(manuscript(parts), encoding="utf-8")
+        settings = os.environ | {
+            "XDG_CONFIG_HOME": str(work / "config"),
+            "XDG_CACHE_HOME": str(work / "cache"),
+        }
+        for part in parts:
+            figures = work / "figures" / f"{part.number:02d}"
+            figures.mkdir(parents=True)
+            for svg in sorted((part.directory / "figures").glob("*.svg")):
+                target = figures / svg.with_suffix(".pdf").name
+                result = subprocess.run(
+                    ["inkscape", str(svg), "--export-text-to-path", f"--export-filename={target}"],
+                    env=settings, capture_output=True, text=True,
+                )
+                if result.returncode:
+                    raise RuntimeError(f"Inkscape could not convert {svg}:\n{result.stderr}")
+
+        candidate = work / "manual.pdf"
+        subprocess.run(
+            [
+                "pandoc", "manuscript.md", "--from=markdown-implicit_figures",
+                "--pdf-engine=xelatex", f"--include-in-header={MANUAL / 'layout/book.tex'}",
+                "-V", "papersize=a4", "-V", "fontsize=11pt",
+                "-V", "geometry:margin=22mm", "-V", "geometry:top=23mm", "-V", "geometry:bottom=21mm",
+                "-V", "mainfont=Noto Sans CJK KR", "-V", "monofont=Noto Sans Mono CJK KR",
+                "-V", "colorlinks=true", "-o", str(candidate),
+            ],
+            check=True, cwd=work, env=settings,
+        )
+        output.write_bytes(candidate.read_bytes())
+
+
+def read_part(number):
+    return Part.read(MANUAL / f"part-{number:02d}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    selection = parser.add_mutually_exclusive_group(required=True)
+    selection.add_argument("--part", type=int)
+    selection.add_argument("--combined", action="store_true", help="Include parts with a manuscript and standalone PDF.")
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+
+    if args.combined:
+        directories = sorted(
+            path for path in MANUAL.glob("part-[0-9][0-9]")
+            if (path / "README.md").is_file() and (path / f"{path.name}.pdf").is_file()
+        )
+        parts = [Part.read(directory) for directory in directories]
+        if not parts:
+            parser.error("No standalone part PDFs with manuscripts found.")
+        output = MANUAL / "plc-programming-encyclopedia.pdf"
+    else:
+        part = read_part(args.part)
+        parts = [part]
+        output = part.directory / f"part-{part.number:02d}.pdf"
+    build(parts, (args.output or output).resolve())
+
+
+if __name__ == "__main__":
+    main()

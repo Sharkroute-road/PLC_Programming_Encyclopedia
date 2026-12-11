@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 179" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">스캔 경계의 입출력 흐름</title><desc id="desc">그림은 입력과 출력을 주기 경계에서 교환하는 예시다.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#40596b"/></marker></defs>
+  <rect x="1" y="1" width="758" height="177" rx="8" fill="#fff" stroke="#c5d4de"/>
+  <text x="380" y="36" font-size="23" fill="#102638" text-anchor="middle" font-weight="700">스캔 경계의 입출력 흐름</text>
+  <rect x="24" y="59" width="124" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="86.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">입력 모듈</text>
+  <text x="86.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">센서 신호</text>
+  <line x1="151" y1="92" x2="167" y2="92" stroke="#40596b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="171" y="59" width="124" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="233.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">입력 이미지</text>
+  <text x="233.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">입력 복사</text>
+  <line x1="298" y1="92" x2="314" y2="92" stroke="#40596b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="318" y="59" width="124" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="380.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">주기 태스크</text>
+  <text x="380.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">로직 계산</text>
+  <line x1="445" y1="92" x2="461" y2="92" stroke="#40596b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="465" y="59" width="124" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="527.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">출력 이미지</text>
+  <text x="527.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">명령 저장</text>
+  <line x1="592" y1="92" x2="608" y2="92" stroke="#40596b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="612" y="59" width="124" height="66" rx="8" fill="#e8f4fa" stroke="#005c91"/>
+  <text x="674.0" y="86" font-size="17" fill="#005c91" text-anchor="middle" font-weight="700">출력 모듈</text>
+  <text x="674.0" y="110" font-size="14" fill="#40596b" text-anchor="middle">장치에 전달</text>
+  <text x="380" y="157" font-size="17" fill="#40596b" text-anchor="middle">그림은 입력과 출력을 주기 경계에서 교환하는 예시다.</text>
+</svg>

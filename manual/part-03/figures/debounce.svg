@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 195" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">짧은 반동을 거른 뒤의 안정된 버튼</title>
+  <rect x="1" y="1" width="758" height="193" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">짧은 반동을 거른 뒤의 안정된 버튼</text>
+  <path d="M170 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="193.25" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">0</text>
+  <path d="M216.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="239.75" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">10</text>
+  <path d="M263 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="286.25" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">20</text>
+  <path d="M309.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="332.75" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">30</text>
+  <path d="M356 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="379.25" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">40</text>
+  <path d="M402.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="425.75" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">50</text>
+  <path d="M449 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="472.25" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">60</text>
+  <path d="M495.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="518.75" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">70</text>
+  <path d="M542 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="565.25" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">80</text>
+  <path d="M588.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="611.75" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">90</text>
+  <path d="M635 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="658.25" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">100</text>
+  <path d="M681.5 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="704.75" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">110</text>
+  <path d="M728 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Raw</text>
+  <path d="M170 93H216.5H263V71H309.5V93H356V71H402.5H449H495.5V93H542V71H588.5V93H635H681.5H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Button</text>
+  <path d="M170 139H216.5H263H309.5H356H402.5H449V117H495.5H542H588.5H635H681.5V139H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="181" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">10 ms마다 샘플링한다. 연속 ON·OFF 관측 시간은 각각 20 ms다.</text>
+  </svg>

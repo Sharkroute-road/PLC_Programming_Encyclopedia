@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 241" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">하강 시점에 ON 구간 분류</title>
+  <rect x="1" y="1" width="758" height="239" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">하강 시점에 ON 구간 분류</text>
+  <path d="M170 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="195.364" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">0</text>
+  <path d="M220.727 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="246.091" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">10</text>
+  <path d="M271.455 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="296.818" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">20</text>
+  <path d="M322.182 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="347.545" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">30</text>
+  <path d="M372.909 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="398.273" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">40</text>
+  <path d="M423.636 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="449" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">50</text>
+  <path d="M474.364 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="499.727" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">60</text>
+  <path d="M525.091 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="550.455" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">70</text>
+  <path d="M575.818 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="601.182" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">80</text>
+  <path d="M626.545 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="651.909" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">90</text>
+  <path d="M677.273 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="702.636" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">100</text>
+  <path d="M728 53V200" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Raw</text>
+  <path d="M170 93H220.727V71H271.455H322.182V93H372.909H423.636V71H474.364H525.091H575.818H626.545H677.273V93H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">OnTime.Q</text>
+  <path d="M170 139H220.727H271.455H322.182H372.909H423.636H474.364H525.091H575.818V117H626.545H677.273V139H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="177" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">Short</text>
+  <path d="M170 185H220.727H271.455H322.182V163H372.909V185H423.636H474.364H525.091H575.818H626.545H677.273H728" fill="none" stroke="#ad4e16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="227" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">샘플 간격은 10 ms, PT는 30 ms다. Short는 첫 번째 하강에서만 1이다.</text>
+  </svg>
