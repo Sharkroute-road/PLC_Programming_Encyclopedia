@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 238" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">이진 검색에서 남는 구간</title>
+  <rect x="1" y="1" width="758" height="236" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">이진 검색에서 남는 구간</text>
+  <text x="269.833" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">첫 비교</text>
+  <text x="455.5" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">둘째 비교</text>
+  <text x="641.167" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">셋째 비교</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">남은 위치</text>
+  <rect x="178" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="268.833" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0–7</text>
+  <rect x="363.667" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">4–7</text>
+  <rect x="549.333" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="640.167" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">6–7</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">중앙 위치의 값</text>
+  <rect x="178" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="268.833" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">3 → 9</text>
+  <rect x="363.667" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="454.5" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">5 → 15</text>
+  <rect x="549.333" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="640.167" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">6 → 21</text>
+  <text x="21" y="172" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">판정</text>
+  <rect x="178" y="152" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="268.833" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">검색값이 더 큼</text>
+  <rect x="363.667" y="152" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">검색값이 더 큼</text>
+  <rect x="549.333" y="152" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="640.167" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">검색값 발견</text>
+  <text x="20" y="224" text-anchor="start" fill="#415964" font-size="14" font-weight="500">가운데 값과 한 번 비교할 때마다 남길 방향이 정해진다.</text>
+  </svg>

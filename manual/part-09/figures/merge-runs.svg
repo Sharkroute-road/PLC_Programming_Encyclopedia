@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 238" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">두 정렬 구간 병합</title>
+  <rect x="1" y="1" width="758" height="236" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">두 정렬 구간 병합</text>
+  <text x="232.7" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">처음</text>
+  <text x="344.1" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">첫 선택</text>
+  <text x="455.5" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">둘째 선택</text>
+  <text x="566.9" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">셋째 선택</text>
+  <text x="678.3" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">마지막</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">왼쪽에 남음</text>
+  <rect x="178" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="231.7" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2, 8</text>
+  <rect x="289.4" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="343.1" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2, 8</text>
+  <rect x="400.8" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">8</text>
+  <rect x="512.2" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="565.9" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">8</text>
+  <rect x="623.6" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="677.3" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">—</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">오른쪽에 남음</text>
+  <rect x="178" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="231.7" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1, 5</text>
+  <rect x="289.4" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="343.1" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">5</text>
+  <rect x="400.8" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="454.5" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">5</text>
+  <rect x="512.2" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="565.9" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">—</text>
+  <rect x="623.6" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="677.3" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">—</text>
+  <text x="21" y="172" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">임시 배열</text>
+  <rect x="178" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="231.7" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">—</text>
+  <rect x="289.4" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="343.1" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="400.8" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1, 2</text>
+  <rect x="512.2" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="565.9" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1, 2, 5</text>
+  <rect x="623.6" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="677.3" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1, 2, 5, 8</text>
+  <text x="20" y="224" text-anchor="start" fill="#415964" font-size="14" font-weight="500">한쪽을 다 읽은 뒤에는 다른 쪽의 남은 값만 복사한다.</text>
+  </svg>

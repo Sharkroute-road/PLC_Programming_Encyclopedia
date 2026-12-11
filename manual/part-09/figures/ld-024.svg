@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 136" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 024 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="134" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 024 · 래더 회로</text>
+  <path d="M65 42 V123 M721 42 V123" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 78H194" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="194" y="44" width="442" height="63" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="415" y="61" text-anchor="middle" fill="#00645d" font-size="18" font-weight="700">FbBarcode8 · Barcode</text>
+  <text x="415" y="81" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Codes ↔, ScanReady, CodeIn</text>
+  <text x="415" y="99" text-anchor="middle" fill="#00645d" font-size="14" font-weight="500">Done, Position</text>
+  <path d="M636 78H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

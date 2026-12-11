@@ -20,6 +20,7 @@ PART_META = {
     6: ("Bitwise Operations and Bit Manipulation", "비트 마스크 → 상태 변화 → 데이터 변환", None),
     7: ("Mathematics and Numerical Optimization", "범위 제한 → 반복 계산 → 누적 통계", None),
     8: ("Arrays, Data Structures and Memory Management", "배열 주소 → 버퍼 순서 → 메모리 관리", None),
+    9: ("Search and Sorting Algorithms", "키 검색 → 배열 정렬 → 스캔 분할", None),
 }
 PRACTICE_HEADING = re.compile(
     r"^#### (LD·ST 실습|LD 회로|ST와 스캔 결과|LD·ST로 같은 동작 확인하기|ST로 지연된 값 읽기)$", re.M

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 162" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">두 자리 기수 정렬</title>
+  <rect x="1" y="1" width="758" height="160" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">두 자리 기수 정렬</text>
+  <text x="269.833" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">입력</text>
+  <text x="455.5" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">일의 자리 정렬</text>
+  <text x="641.167" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">십의 자리 정렬</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">배열</text>
+  <rect x="178" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="268.833" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">21, 13, 11, 22</text>
+  <rect x="363.667" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">21, 11, 22, 13</text>
+  <rect x="549.333" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="640.167" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">11, 13, 21, 22</text>
+  <text x="20" y="148" text-anchor="start" fill="#415964" font-size="14" font-weight="500">일의 자리가 1인 21과 11은 첫 단계에서 입력 순서를 유지한다.</text>
+  </svg>

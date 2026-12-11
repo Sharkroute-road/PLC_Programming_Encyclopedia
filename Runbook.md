@@ -363,33 +363,35 @@
 
 ### PART 9. 검색 및 정렬 알고리즘
 
-- [ ] `PLC-09-001` Linear Search
-- [ ] `PLC-09-002` Binary Search
-- [ ] `PLC-09-003` Lower Bound
-- [ ] `PLC-09-004` Upper Bound
-- [ ] `PLC-09-005` Interpolation Search
-- [ ] `PLC-09-006` Hash-based Search
-- [ ] `PLC-09-007` Bubble Sort
-- [ ] `PLC-09-008` Selection Sort
-- [ ] `PLC-09-009` Insertion Sort
-- [ ] `PLC-09-010` Shell Sort
-- [ ] `PLC-09-011` Quick Sort
-- [ ] `PLC-09-012` Merge Sort
-- [ ] `PLC-09-013` Heap Sort
-- [ ] `PLC-09-014` Counting Sort
-- [ ] `PLC-09-015` Radix Sort
-- [ ] `PLC-09-016` Partial Sort
-- [ ] `PLC-09-017` Top-K Selection
-- [ ] `PLC-09-018` Minimum / Maximum Search
-- [ ] `PLC-09-019` Median Selection
-- [ ] `PLC-09-020` Duplicate Detection
-- [ ] `PLC-09-021` Unique Value Extraction
-- [ ] `PLC-09-022` Threshold Search
-- [ ] `PLC-09-023` Table Matching
-- [ ] `PLC-09-024` 바코드 검색 최적화
-- [ ] `PLC-09-025` 레시피 검색 최적화
-- [ ] `PLC-09-026` 생산 이력 검색 최적화
-- [ ] `PLC-09-027` 여러 PLC 스캔에 분할하여 실행하는 검색 및 정렬
+[본문 및 그림](manual/part-09/README.md) · [A4 PDF](manual/part-09/part-09.pdf) · [통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
+
+- [x] `PLC-09-001` Linear Search
+- [x] `PLC-09-002` Binary Search
+- [x] `PLC-09-003` Lower Bound
+- [x] `PLC-09-004` Upper Bound
+- [x] `PLC-09-005` Interpolation Search
+- [x] `PLC-09-006` Hash-based Search
+- [x] `PLC-09-007` Bubble Sort
+- [x] `PLC-09-008` Selection Sort
+- [x] `PLC-09-009` Insertion Sort
+- [x] `PLC-09-010` Shell Sort
+- [x] `PLC-09-011` Quick Sort
+- [x] `PLC-09-012` Merge Sort
+- [x] `PLC-09-013` Heap Sort
+- [x] `PLC-09-014` Counting Sort
+- [x] `PLC-09-015` Radix Sort
+- [x] `PLC-09-016` Partial Sort
+- [x] `PLC-09-017` Top-K Selection
+- [x] `PLC-09-018` Minimum / Maximum Search
+- [x] `PLC-09-019` Median Selection
+- [x] `PLC-09-020` Duplicate Detection
+- [x] `PLC-09-021` Unique Value Extraction
+- [x] `PLC-09-022` Threshold Search
+- [x] `PLC-09-023` Table Matching
+- [x] `PLC-09-024` 바코드 검색 최적화
+- [x] `PLC-09-025` 레시피 검색 최적화
+- [x] `PLC-09-026` 생산 이력 검색 최적화
+- [x] `PLC-09-027` 여러 PLC 스캔에 분할하여 실행하는 검색 및 정렬
 
 ### PART 10. 순차제어 및 상태 머신
 
