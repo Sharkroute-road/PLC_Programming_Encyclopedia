@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 361" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 032 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="359" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 032 · 래더 회로</text>
+  <path d="M65 42 V348 M721 42 V348" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 78H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224.5 68V88 M242.5 68V88" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233.5" y="59" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Tick</text>
+  <path d="M242.5 78H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="45" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="62" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
+  <text x="549" y="82" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Phase + Increment</text>
+  <text x="549" y="98" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Sum</text>
+  <text x="408" y="74" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="74" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 78H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="150" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="167" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 167H242.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242.333 157V177 M260.333 157V177" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="251.333" y="148" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Tick</text>
+  <path d="M260.333 167H395.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="395.667" y="155" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="437.667" y="172" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt;= 1000</text>
+  <text x="437.667" y="148" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Sum</text>
+  <path d="M479.667 167H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 167H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 156 Q630 167 645 178 M659 156 Q674 167 659 178" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 167H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="148" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Wrap</text>
+  <path d="M680 167H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="213" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="230" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 237H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224.5 227V247 M242.5 227V247" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233.5" y="218" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Tick</text>
+  <path d="M242.5 237H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="204" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="221" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOD</text>
+  <text x="549" y="241" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Sum MOD 1000</text>
+  <text x="549" y="257" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Phase</text>
+  <text x="408" y="233" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="233" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 237H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="309" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="326" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
+  <path d="M65 326H302.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="302.5" y="314" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="344.5" y="331" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 500</text>
+  <text x="344.5" y="307" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Phase</text>
+  <path d="M386.5 326H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 326H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 315 Q630 326 645 337 M659 315 Q674 326 659 337" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 326H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="307" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Wave</text>
+  <path d="M680 326H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

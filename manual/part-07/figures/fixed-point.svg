@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">100배 고정소수점의 중간 배율</title>
+  <rect x="1" y="1" width="758" height="198" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">100배 고정소수점의 중간 배율</text>
+  <text x="246.625" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">첫 입력</text>
+  <text x="385.875" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">둘째 입력</text>
+  <text x="525.125" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">중간곱</text>
+  <text x="664.375" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">결과</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">저장 정수</text>
+  <rect x="178" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="245.625" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">125</text>
+  <rect x="317.25" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="384.875" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">240</text>
+  <rect x="456.5" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="524.125" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">30000</text>
+  <rect x="595.75" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="663.375" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">300</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">배율</text>
+  <rect x="178" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="245.625" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">100</text>
+  <rect x="317.25" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="384.875" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">100</text>
+  <rect x="456.5" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="524.125" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">10000</text>
+  <rect x="595.75" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="663.375" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">100</text>
+  <text x="20" y="186" text-anchor="start" fill="#415964" font-size="14" font-weight="500">곱셈 이후에 100으로 나누어 결과를 원래 배율로 되돌린다.</text>
+  </svg>

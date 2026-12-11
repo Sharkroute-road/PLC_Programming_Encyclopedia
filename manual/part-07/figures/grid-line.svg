@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 238" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">Dx = 5, Dy = 2 · 격자에 선을 옮기기</title>
+  <rect x="1" y="1" width="758" height="236" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">Dx = 5, Dy = 2 · 격자에 선을 옮기기</text>
+  <text x="223.417" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">시작</text>
+  <text x="316.25" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">1</text>
+  <text x="409.083" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">2</text>
+  <text x="501.917" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">3</text>
+  <text x="594.75" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">4</text>
+  <text x="687.583" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">5</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">X</text>
+  <rect x="178" y="76" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="222.417" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="270.833" y="76" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="315.25" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="363.667" y="76" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="408.083" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2</text>
+  <rect x="456.5" y="76" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="500.917" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">3</text>
+  <rect x="549.333" y="76" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="593.75" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">4</text>
+  <rect x="642.167" y="76" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="686.583" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">5</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">정수 Y</text>
+  <rect x="178" y="114" width="88.8333" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="222.417" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="270.833" y="114" width="88.8333" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="315.25" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="363.667" y="114" width="88.8333" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="408.083" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="456.5" y="114" width="88.8333" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="500.917" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="549.333" y="114" width="88.8333" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="593.75" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2</text>
+  <rect x="642.167" y="114" width="88.8333" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="686.583" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2</text>
+  <text x="21" y="172" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">실수 Y</text>
+  <rect x="178" y="152" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="222.417" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="270.833" y="152" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="315.25" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0.4</text>
+  <rect x="363.667" y="152" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="408.083" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0.8</text>
+  <rect x="456.5" y="152" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="500.917" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1.2</text>
+  <rect x="549.333" y="152" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="593.75" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1.6</text>
+  <rect x="642.167" y="152" width="88.8333" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="686.583" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2</text>
+  <text x="20" y="224" text-anchor="start" fill="#415964" font-size="14" font-weight="500">정수 브레슨험과 실수 DDA의 상태를 같은 스텝에서 비교한다.</text>
+  </svg>

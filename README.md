@@ -37,8 +37,9 @@ IEC 61131-3의 LD(Ladder Diagram)와 ST(Structured Text)를 중심으로 다룹�
 - **PART 4. 타이머 및 시간 제어 테크닉** · [본문](manual/part-04/README.md) · [PDF](manual/part-04/part-04.pdf)
 - **PART 5. 카운터 및 숫자 처리** · [본문](manual/part-05/README.md) · [PDF](manual/part-05/part-05.pdf)
 - **PART 6. 비트 연산 및 비트 조작** · [본문](manual/part-06/README.md) · [PDF](manual/part-06/part-06.pdf)
-- [PART 1–6 통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
+- **PART 7. 수학 및 데이터 연산 최적화** · [본문](manual/part-07/README.md) · [PDF](manual/part-07/part-07.pdf)
+- [PART 1–7 통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
 - [Runbook](Runbook.md)에서 기술별 작성 진행 상황을 확인할 수 있습니다.
 - [사전 기획 문서](Pre_Planning.md)에는 전체 수록 범위와 항목별 작성 양식이 있습니다.
 
-PDF 빌드에는 Python, Pandoc, Inkscape, XeLaTeX, Noto Sans CJK KR 및 Noto Sans Mono CJK KR 글꼴이 필요합니다. 저장소 루트에서 `python3 manual/build_book.py --part 6`으로 PART 6 단독 PDF를 만듭니다. 이후 `python3 manual/build_book.py --combined`를 실행하면 원고와 단독 PDF가 준비된 파트로 통합 편집본을 갱신합니다. 여러 페이지가 필요한 기술은 Markdown의 `<!-- 다음 페이지 -->`로 PDF의 다음 페이지 시작 위치를 지정합니다.
+PDF 빌드에는 Python, Pandoc, Inkscape, XeLaTeX, Noto Sans CJK KR 및 Noto Sans Mono CJK KR 글꼴이 필요합니다. 저장소 루트에서 `python3 manual/build_book.py --part 7`로 PART 7 단독 PDF를 만듭니다. 이후 `python3 manual/build_book.py --combined`를 실행하면 원고와 단독 PDF가 준비된 파트로 통합 편집본을 갱신합니다. 여러 페이지가 필요한 기술은 Markdown의 `<!-- 다음 페이지 -->`로 PDF의 다음 페이지 시작 위치를 지정합니다.

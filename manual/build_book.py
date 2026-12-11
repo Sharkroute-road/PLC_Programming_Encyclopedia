@@ -18,6 +18,7 @@ PART_META = {
     4: ("Timers and Time Control", "시간 측정 → 반복 파형 → 시간 감시", None),
     5: ("Counters and Numeric Processing", "사건 계수 → 숫자 표현 → 생산 집계", None),
     6: ("Bitwise Operations and Bit Manipulation", "비트 마스크 → 상태 변화 → 데이터 변환", None),
+    7: ("Mathematics and Numerical Optimization", "범위 제한 → 반복 계산 → 누적 통계", None),
 }
 PRACTICE_HEADING = re.compile(
     r"^#### (LD·ST 실습|LD 회로|ST와 스캔 결과|LD·ST로 같은 동작 확인하기|ST로 지연된 값 읽기)$", re.M

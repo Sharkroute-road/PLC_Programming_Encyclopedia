@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 238" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">정렬 배열에서 20 찾기</title>
+  <rect x="1" y="1" width="758" height="236" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">정렬 배열에서 20 찾기</text>
+  <text x="316.25" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">비교 1</text>
+  <text x="594.75" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">비교 2</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">후보 위치</text>
+  <rect x="178" y="76" width="274.5" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="315.25" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0–4</text>
+  <rect x="456.5" y="76" width="274.5" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="593.75" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">3–4</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">중간 위치</text>
+  <rect x="178" y="114" width="274.5" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="315.25" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2</text>
+  <rect x="456.5" y="114" width="274.5" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="593.75" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">3</text>
+  <text x="21" y="172" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">읽은 값</text>
+  <rect x="178" y="152" width="274.5" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="315.25" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">15</text>
+  <rect x="456.5" y="152" width="274.5" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="593.75" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">20</text>
+  <text x="20" y="224" text-anchor="start" fill="#415964" font-size="14" font-weight="500">15보다 큰 값만 남기고 다음 중간 위치 3을 읽으면 Key=20을 찾는다.</text>
+  </svg>
