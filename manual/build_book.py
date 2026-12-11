@@ -19,6 +19,7 @@ PART_META = {
     5: ("Counters and Numeric Processing", "사건 계수 → 숫자 표현 → 생산 집계", None),
     6: ("Bitwise Operations and Bit Manipulation", "비트 마스크 → 상태 변화 → 데이터 변환", None),
     7: ("Mathematics and Numerical Optimization", "범위 제한 → 반복 계산 → 누적 통계", None),
+    8: ("Arrays, Data Structures and Memory Management", "배열 주소 → 버퍼 순서 → 메모리 관리", None),
 }
 PRACTICE_HEADING = re.compile(
     r"^#### (LD·ST 실습|LD 회로|ST와 스캔 결과|LD·ST로 같은 동작 확인하기|ST로 지연된 값 읽기)$", re.M
@@ -129,15 +130,16 @@ def contents_page(part, groups, subtitle, ordinal, last):
 
 def contents(part, combined):
     chunks = []
-    current = []
-    count = 0
-    for name, lessons in part.groups:
-        if current and count + len(lessons) > 40:
-            chunks.append(current)
-            current, count = [], 0
-        current.append((name, lessons))
-        count += len(lessons)
-    chunks.append(current)
+    groups = part.groups
+    count = sum(len(lessons) for _, lessons in groups)
+    while count > 40 and len(groups) > 1:
+        page_count = (count + 35) // 36
+        candidates = [(i, sum(len(lessons) for _, lessons in groups[:i])) for i in range(1, len(groups))]
+        cut, length = min(candidates, key=lambda split: abs(split[1] * page_count - count))
+        chunks.append(groups[:cut])
+        groups = groups[cut:]
+        count -= length
+    chunks.append(groups)
     title = f"목차 · PART {part.number}" if combined else "목차"
     pages = []
     for index, groups in enumerate(chunks, 1):

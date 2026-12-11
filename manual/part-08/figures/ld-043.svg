@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 745" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 043 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="743" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 043 · 래더 회로</text>
+  <path d="M65 42 V732 M721 42 V732" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 78H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224.5 68V88 M242.5 68V88" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233.5" y="59" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Step</text>
+  <path d="M242.5 78H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="45" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="62" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
+  <text x="549" y="82" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Origin + 3</text>
+  <text x="549" y="98" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Back</text>
+  <text x="408" y="74" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="74" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 78H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="150" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="167" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 174H224.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224.5 164V184 M242.5 164V184" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="233.5" y="155" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Step</text>
+  <path d="M242.5 174H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="141" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="158" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOD</text>
+  <text x="549" y="178" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Back MOD 4</text>
+  <text x="549" y="194" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Origin</text>
+  <text x="408" y="170" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="170" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 174H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="246" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="263" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 272H174.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174.333 262V282 M192.333 262V282" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="183.333" y="253" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Step</text>
+  <path d="M192.333 272H292.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M292.667 262V282 M310.667 262V282" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="301.667" y="255" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">Incoming</text>
+  <path d="M310.667 272H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="420" y="238" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="559" y="256" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="559" y="276" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">NewId → Track[Origin]</text>
+  <text x="426" y="269" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="692" y="269" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M698 272H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="331" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="348" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
+  <path d="M65 357H174.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174.333 347V367 M192.333 347V367" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="183.333" y="338" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Step</text>
+  <path d="M192.333 357H292.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M292.667 347V367 M310.667 347V367" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="301.667" y="340" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">Incoming</text>
+  <path d="M289.667 370L313.667 344" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M310.667 357H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="420" y="323" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="559" y="341" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="559" y="361" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">-1 → Track[Origin]</text>
+  <text x="426" y="354" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="692" y="354" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M698 357H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="416" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="433" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N5</text>
+  <path d="M65 440H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="407" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="424" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
+  <text x="549" y="444" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Origin + 2</text>
+  <text x="549" y="460" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Sum</text>
+  <text x="408" y="436" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="436" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 440H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="512" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="529" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N6</text>
+  <path d="M65 536H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="503" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="520" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOD</text>
+  <text x="549" y="540" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Sum MOD 4</text>
+  <text x="549" y="556" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Physical</text>
+  <text x="408" y="532" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="532" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 536H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="608" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="625" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N7</text>
+  <path d="M65 634H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="420" y="600" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="559" y="618" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="559" y="638" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">Track[Physical] → AtStation2</text>
+  <text x="426" y="631" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="692" y="631" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M698 634H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="693" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="710" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N8</text>
+  <path d="M65 710H302.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="302.5" y="698" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="344.5" y="715" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt;&gt; -1</text>
+  <text x="344.5" y="691" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">AtStation2</text>
+  <path d="M386.5 710H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 710H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 699 Q630 710 645 721 M659 699 Q674 710 659 721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 710H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="691" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Present</text>
+  <path d="M680 710H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

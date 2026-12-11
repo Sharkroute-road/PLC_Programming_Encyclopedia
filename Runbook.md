@@ -314,50 +314,52 @@
 
 ### PART 8. 배열, 데이터 구조 및 메모리 관리
 
-- [ ] `PLC-08-001` Array Indexing
-- [ ] `PLC-08-002` Multidimensional Array
-- [ ] `PLC-08-003` Structure / DDT / UDT
-- [ ] `PLC-08-004` Array of Structures
-- [ ] `PLC-08-005` Structure of Arrays
-- [ ] `PLC-08-006` Pointer / Reference
-- [ ] `PLC-08-007` Indexed Addressing
-- [ ] `PLC-08-008` Indirect Addressing
-- [ ] `PLC-08-009` Dynamic Indexing
-- [ ] `PLC-08-010` Bounds Checking
-- [ ] `PLC-08-011` Shift Register
-- [ ] `PLC-08-012` Bit Shift Register
-- [ ] `PLC-08-013` WORD Shift Register
-- [ ] `PLC-08-014` FIFO
-- [ ] `PLC-08-015` LIFO
-- [ ] `PLC-08-016` Stack
-- [ ] `PLC-08-017` Queue
-- [ ] `PLC-08-018` Ring Buffer
-- [ ] `PLC-08-019` Circular Buffer
-- [ ] `PLC-08-020` Double Buffer
-- [ ] `PLC-08-021` Triple Buffer
-- [ ] `PLC-08-022` Ping-pong Buffer
-- [ ] `PLC-08-023` Sliding Window
-- [ ] `PLC-08-024` Moving Window
-- [ ] `PLC-08-025` Lookup Table
-- [ ] `PLC-08-026` Free Slot Search
-- [ ] `PLC-08-027` Linked List
-- [ ] `PLC-08-028` Static Memory Pool
-- [ ] `PLC-08-029` Bitmap Allocation
-- [ ] `PLC-08-030` Sparse Array
-- [ ] `PLC-08-031` Hash Table
-- [ ] `PLC-08-032` Open Addressing
-- [ ] `PLC-08-033` Linear Probing
-- [ ] `PLC-08-034` Direct Address Table
-- [ ] `PLC-08-035` Priority Queue
-- [ ] `PLC-08-036` Binary Heap
-- [ ] `PLC-08-037` Recipe Table
-- [ ] `PLC-08-038` Event Queue
-- [ ] `PLC-08-039` Message Queue
-- [ ] `PLC-08-040` 데이터 중복 검출
-- [ ] `PLC-08-041` 배열 데이터 압축
-- [ ] `PLC-08-042` 배열 전체 이동 방지
-- [ ] `PLC-08-043` 인덱스 기반 제품 추적
-- [ ] `PLC-08-044` 대용량 배열 초기화 최적화
+[LD·ST 본문 및 그림](manual/part-08/README.md) · [A4 PDF](manual/part-08/part-08.pdf) · [통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
+
+- [x] `PLC-08-001` Array Indexing
+- [x] `PLC-08-002` Multidimensional Array
+- [x] `PLC-08-003` Structure / DDT / UDT
+- [x] `PLC-08-004` Array of Structures
+- [x] `PLC-08-005` Structure of Arrays
+- [x] `PLC-08-006` Pointer / Reference
+- [x] `PLC-08-007` Indexed Addressing
+- [x] `PLC-08-008` Indirect Addressing
+- [x] `PLC-08-009` Dynamic Indexing
+- [x] `PLC-08-010` Bounds Checking
+- [x] `PLC-08-011` Shift Register
+- [x] `PLC-08-012` Bit Shift Register
+- [x] `PLC-08-013` WORD Shift Register
+- [x] `PLC-08-014` FIFO
+- [x] `PLC-08-015` LIFO
+- [x] `PLC-08-016` Stack
+- [x] `PLC-08-017` Queue
+- [x] `PLC-08-018` Ring Buffer
+- [x] `PLC-08-019` Circular Buffer
+- [x] `PLC-08-020` Double Buffer
+- [x] `PLC-08-021` Triple Buffer
+- [x] `PLC-08-022` Ping-pong Buffer
+- [x] `PLC-08-023` Sliding Window
+- [x] `PLC-08-024` Moving Window
+- [x] `PLC-08-025` Lookup Table
+- [x] `PLC-08-026` Free Slot Search
+- [x] `PLC-08-027` Linked List
+- [x] `PLC-08-028` Static Memory Pool
+- [x] `PLC-08-029` Bitmap Allocation
+- [x] `PLC-08-030` Sparse Array
+- [x] `PLC-08-031` Hash Table
+- [x] `PLC-08-032` Open Addressing
+- [x] `PLC-08-033` Linear Probing
+- [x] `PLC-08-034` Direct Address Table
+- [x] `PLC-08-035` Priority Queue
+- [x] `PLC-08-036` Binary Heap
+- [x] `PLC-08-037` Recipe Table
+- [x] `PLC-08-038` Event Queue
+- [x] `PLC-08-039` Message Queue
+- [x] `PLC-08-040` 데이터 중복 검출
+- [x] `PLC-08-041` 배열 데이터 압축
+- [x] `PLC-08-042` 배열 전체 이동 방지
+- [x] `PLC-08-043` 인덱스 기반 제품 추적
+- [x] `PLC-08-044` 대용량 배열 초기화 최적화
 
 ### PART 9. 검색 및 정렬 알고리즘
 

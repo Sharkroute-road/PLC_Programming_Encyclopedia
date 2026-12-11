@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">채널 번호에서 배열 원소를 선택</title>
+  <rect x="1" y="1" width="758" height="198" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">채널 번호에서 배열 원소를 선택</text>
+  <text x="246.625" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">Index 0</text>
+  <text x="385.875" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">Index 1</text>
+  <text x="525.125" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">Index 2</text>
+  <text x="664.375" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">Index 3</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Sensors</text>
+  <rect x="178" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="245.625" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">120</text>
+  <rect x="317.25" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="384.875" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">215</text>
+  <rect x="456.5" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="524.125" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">235</text>
+  <rect x="595.75" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="663.375" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">260</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Channel=2</text>
+  <rect x="178" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="245.625" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">—</text>
+  <rect x="317.25" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="384.875" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">—</text>
+  <rect x="456.5" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="524.125" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">읽는 칸</text>
+  <rect x="595.75" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="663.375" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">—</text>
+  <text x="20" y="186" text-anchor="start" fill="#415964" font-size="14" font-weight="500">선언의 상한을 넘는 Channel=4는 읽기 전에 거절한다.</text>
+  </svg>

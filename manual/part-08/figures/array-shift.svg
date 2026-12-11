@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">이전 값을 덮어쓰기 전에 뒤로 이동</title>
+  <rect x="1" y="1" width="758" height="198" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">이전 값을 덮어쓰기 전에 뒤로 이동</text>
+  <text x="246.625" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">0번</text>
+  <text x="385.875" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">1번</text>
+  <text x="525.125" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">2번</text>
+  <text x="664.375" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">3번</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Step 전</text>
+  <rect x="178" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="245.625" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">11</text>
+  <rect x="317.25" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="384.875" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">22</text>
+  <rect x="456.5" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="524.125" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">33</text>
+  <rect x="595.75" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="663.375" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">44</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Step 후</text>
+  <rect x="178" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="245.625" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">55</text>
+  <rect x="317.25" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="384.875" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">11</text>
+  <rect x="456.5" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="524.125" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">22</text>
+  <rect x="595.75" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="663.375" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">33</text>
+  <text x="20" y="186" text-anchor="start" fill="#415964" font-size="14" font-weight="500">3번, 2번, 1번 순서로 옮긴 후 새 값 55를 0번에 저장한다.</text>
+  </svg>
