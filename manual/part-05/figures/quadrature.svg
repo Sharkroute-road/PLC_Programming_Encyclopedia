@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 195" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">정방향 직교 엔코더 · B가 A보다 먼저 변함</title>
+  <rect x="1" y="1" width="758" height="193" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="28" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">정방향 직교 엔코더 · B가 A보다 먼저 변함</text>
+  <path d="M170 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="225.8" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">00</text>
+  <path d="M281.6 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="337.4" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">01</text>
+  <path d="M393.2 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="449" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">11</text>
+  <path d="M504.8 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="560.6" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">10</text>
+  <path d="M616.4 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="672.2" y="53" text-anchor="middle" fill="#415964" font-size="13" font-weight="500">00</text>
+  <path d="M728 53V154" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">A</text>
+  <path d="M170 93H281.6H393.2V71H504.8H616.4V93H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="131" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">B</text>
+  <path d="M170 139H281.6V117H393.2H504.8V139H616.4H728" fill="none" stroke="#73509d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="181" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">각 열의 제목은 AB 비트쌍이다. 반대로 따라가면 역방향 순서가 된다.</text>
+  </svg>

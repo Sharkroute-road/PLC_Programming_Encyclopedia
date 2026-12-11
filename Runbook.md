@@ -172,34 +172,36 @@
 
 ### PART 5. 카운터 및 숫자 처리
 
-- [ ] `PLC-05-001` Up Counter
-- [ ] `PLC-05-002` Down Counter
-- [ ] `PLC-05-003` Up/Down Counter
-- [ ] `PLC-05-004` Saturating Counter
-- [ ] `PLC-05-005` Wrapping Counter
-- [ ] `PLC-05-006` Modulo Counter
-- [ ] `PLC-05-007` Ring Counter
-- [ ] `PLC-05-008` Johnson Counter
-- [ ] `PLC-05-009` Binary Counter
-- [ ] `PLC-05-010` BCD Counter
-- [ ] `PLC-05-011` Gray Code Counter
-- [ ] `PLC-05-012` High Speed Counter
-- [ ] `PLC-05-013` Quadrature Encoder Counting
-- [ ] `PLC-05-014` Counter Overflow Detection
-- [ ] `PLC-05-015` Counter Underflow Detection
-- [ ] `PLC-05-016` Counter Rollover Compensation
-- [ ] `PLC-05-017` Batch Counter
-- [ ] `PLC-05-018` Production Counter
-- [ ] `PLC-05-019` Takt Time Counter
-- [ ] `PLC-05-020` OEE Counter
-- [ ] `PLC-05-021` Reject Counter
-- [ ] `PLC-05-022` Cycle Counter
-- [ ] `PLC-05-023` Running Total
-- [ ] `PLC-05-024` Delta Calculation
-- [ ] `PLC-05-025` 누적값 차분 계산
-- [ ] `PLC-05-026` 생산량 시간대별 집계
-- [ ] `PLC-05-027` 다중 카운터 최적화
-- [ ] `PLC-05-028` 카운터 초기화 및 전원 복구 패턴
+[LD·ST 본문 및 그림](manual/part-05/README.md) · [A4 PDF](manual/part-05/part-05.pdf) · [통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
+
+- [x] `PLC-05-001` Up Counter
+- [x] `PLC-05-002` Down Counter
+- [x] `PLC-05-003` Up/Down Counter
+- [x] `PLC-05-004` Saturating Counter
+- [x] `PLC-05-005` Wrapping Counter
+- [x] `PLC-05-006` Modulo Counter
+- [x] `PLC-05-007` Ring Counter
+- [x] `PLC-05-008` Johnson Counter
+- [x] `PLC-05-009` Binary Counter
+- [x] `PLC-05-010` BCD Counter
+- [x] `PLC-05-011` Gray Code Counter
+- [x] `PLC-05-012` High Speed Counter
+- [x] `PLC-05-013` Quadrature Encoder Counting
+- [x] `PLC-05-014` Counter Overflow Detection
+- [x] `PLC-05-015` Counter Underflow Detection
+- [x] `PLC-05-016` Counter Rollover Compensation
+- [x] `PLC-05-017` Batch Counter
+- [x] `PLC-05-018` Production Counter
+- [x] `PLC-05-019` Takt Time Counter
+- [x] `PLC-05-020` OEE Counter
+- [x] `PLC-05-021` Reject Counter
+- [x] `PLC-05-022` Cycle Counter
+- [x] `PLC-05-023` Running Total
+- [x] `PLC-05-024` Delta Calculation
+- [x] `PLC-05-025` 누적값 차분 계산
+- [x] `PLC-05-026` 생산량 시간대별 집계
+- [x] `PLC-05-027` 다중 카운터 최적화
+- [x] `PLC-05-028` 카운터 초기화 및 전원 복구 패턴
 
 ### PART 6. 비트 연산 및 비트 조작
 

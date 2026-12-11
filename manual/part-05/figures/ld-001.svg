@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 128" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 001 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="126" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 001 · 래더 회로</text>
+  <path d="M65 42 V115 M721 42 V115" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <text x="232" y="52" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Sensor</text>
+  <text x="232" y="77" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Reset</text>
+  <path d="M182 58H328" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 83H328" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="328" y="29" width="206" height="79" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="431" y="48" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">CTU · C</text>
+  <text x="335" y="62" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">CU</text>
+  <text x="335" y="87" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">R</text>
+  <text x="431" y="100" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">PV: 5</text>
+  <text x="527" y="62" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
+  <text x="527" y="87" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">CV</text>
+  <path d="M534 58H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 58H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 47 Q630 58 645 69 M659 47 Q674 58 659 69" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 58H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="41" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Reached</text>
+  <path d="M680 58H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M534 83H675" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="710" y="77" text-anchor="end" fill="#00645d" font-size="15" font-weight="500">Count</text>
+  </svg>

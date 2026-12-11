@@ -16,6 +16,7 @@ PART_META = {
     2: ("Ladder Logic and Contact Patterns", "상태 유지 → 접점 조합 → 논리 최적화", "래더 논리회로 및"),
     3: ("Edge Detection and Signal Processing", "에지 검출 → 펄스 처리 → 신호 진단", None),
     4: ("Timers and Time Control", "시간 측정 → 반복 파형 → 시간 감시", None),
+    5: ("Counters and Numeric Processing", "사건 계수 → 숫자 표현 → 생산 집계", None),
 }
 PRACTICE_TITLES = {
     "PLC-01-001": "LD·ST로 같은 동작 확인하기",

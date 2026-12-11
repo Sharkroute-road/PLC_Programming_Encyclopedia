@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 276" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">10진 계수를 두 자리 BCD로 변환</title>
+  <rect x="1" y="1" width="758" height="274" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">10진 계수를 두 자리 BCD로 변환</text>
+  <text x="269.833" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">직전</text>
+  <text x="455.5" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">다음</text>
+  <text x="641.167" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">그다음</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">10진 계수</text>
+  <rect x="178" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="268.833" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">9</text>
+  <rect x="363.667" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">10</text>
+  <rect x="549.333" y="76" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="640.167" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">11</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">십의 자리</text>
+  <rect x="178" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="268.833" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="363.667" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="454.5" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="549.333" y="114" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="640.167" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <text x="21" y="172" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">일의 자리</text>
+  <rect x="178" y="152" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="268.833" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">9</text>
+  <rect x="363.667" y="152" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="549.333" y="152" width="181.667" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="640.167" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <text x="21" y="210" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Packed</text>
+  <rect x="178" y="190" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="268.833" y="210" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x09</text>
+  <rect x="363.667" y="190" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="454.5" y="210" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x10</text>
+  <rect x="549.333" y="190" width="181.667" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="640.167" y="210" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0x11</text>
+  <text x="20" y="262" text-anchor="start" fill="#415964" font-size="14" font-weight="500">십의 자리는 비트 4–7, 일의 자리는 비트 0–3을 쓴다.</text>
+  </svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 003 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="418" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 003 · 래더 회로</text>
+  <path d="M65 42 V407 M721 42 V407" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="44" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="61" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <text x="224" y="60" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">UpRaw</text>
+  <path d="M158 70H312" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="312" y="36" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="411" y="55" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">R_TRIG · Up</text>
+  <text x="319" y="76" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">CLK</text>
+  <text x="503" y="76" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
+  <path d="M510 70H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 70H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 59 Q630 70 645 81 M659 59 Q674 70 659 81" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 70H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="53" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">UpPulse</text>
+  <path d="M680 70H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="117" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="134" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <text x="224" y="133" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">DownRaw</text>
+  <path d="M158 143H312" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="312" y="109" width="198" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="411" y="128" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">R_TRIG · Down</text>
+  <text x="319" y="149" text-anchor="start" fill="#00645d" font-size="12" font-weight="500">CLK</text>
+  <text x="503" y="149" text-anchor="end" fill="#00645d" font-size="12" font-weight="500">Q</text>
+  <path d="M510 143H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 143H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 132 Q630 143 645 154 M659 132 Q674 143 659 154" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 143H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="126" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">DownPulse</text>
+  <path d="M680 143H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="190" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="207" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 216H233.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M233.5 206V226 M251.5 206V226" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="242.5" y="199" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Reset</text>
+  <path d="M251.5 216H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="420" y="182" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="559" y="200" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="559" y="220" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → Count</text>
+  <text x="426" y="213" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="692" y="213" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M698 216H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="263" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="280" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N4</text>
+  <path d="M65 287H123.4" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M123.4 277V297 M141.4 277V297" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="132.4" y="270" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Reset</text>
+  <path d="M120.4 300L144.4 274" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M141.4 287H190.8" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190.8 277V297 M208.8 277V297" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="199.8" y="270" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">UpPulse</text>
+  <path d="M208.8 287H258.2" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M258.2 277V297 M276.2 277V297" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267.2" y="270" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">DownPulse</text>
+  <path d="M255.2 300L279.2 274" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.2 287H292.6" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="292.6" y="275" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="334.6" y="292" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 20</text>
+  <text x="334.6" y="268" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Count</text>
+  <path d="M376.6 287H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="254" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="271" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
+  <text x="549" y="291" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Count + 1</text>
+  <text x="549" y="307" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Count</text>
+  <text x="408" y="283" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="283" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 287H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="347" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="364" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N5</text>
+  <path d="M65 371H123.4" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M123.4 361V381 M141.4 361V381" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="132.4" y="354" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Reset</text>
+  <path d="M120.4 384L144.4 358" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M141.4 371H190.8" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190.8 361V381 M208.8 361V381" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="199.8" y="354" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">UpPulse</text>
+  <path d="M187.8 384L211.8 358" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M208.8 371H258.2" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M258.2 361V381 M276.2 361V381" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267.2" y="354" text-anchor="middle" fill="#142c3a" font-size="13" font-weight="500">DownPulse</text>
+  <path d="M276.2 371H292.6" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="292.6" y="359" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="334.6" y="376" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt; 0</text>
+  <text x="334.6" y="352" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Count</text>
+  <path d="M376.6 371H402" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="402" y="338" width="294" height="60" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="549" y="355" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">SUB</text>
+  <text x="549" y="375" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Count − 1</text>
+  <text x="549" y="391" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: Count</text>
+  <text x="408" y="367" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="689" y="367" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M696 371H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
