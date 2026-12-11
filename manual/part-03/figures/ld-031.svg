@@ -57,9 +57,10 @@
   <text x="331.25" y="278" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 65535</text>
   <text x="331.25" y="254" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">ChangeCount</text>
   <path d="M373.25 273H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="420" y="239" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <rect x="420" y="239" width="278" height="61" rx="3" fill="#eef5f5" stroke="#32706b"/>
   <text x="559" y="257" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">ADD</text>
-  <text x="559" y="277" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">ChangeCount + 1 → ChangeCount</text>
+  <text x="559" y="276" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">ChangeCount + 1</text>
+  <text x="559" y="293" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">OUT: ChangeCount</text>
   <text x="426" y="270" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
   <text x="692" y="270" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
   <path d="M698 273H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>

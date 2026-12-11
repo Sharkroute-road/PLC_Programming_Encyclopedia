@@ -148,11 +148,21 @@ END_IF;
 
 0부터 9까지 표시하면 8 다음은 9, 그다음은 0이다. Wrapped는 9에서 0으로 넘어가는 스캔에만 참이다. Clear로 값을 0으로 만드는 동작은 순환 사건으로 보고하지 않는다.
 
+**상태 워드 실습.** Count는 8에서 시작한다. 카운터를 갱신한 뒤 이 예제 전용 StatusWord의 비트 2에 Wrapped를 기록한다. PLC-06-015에서 여러 상태를 같은 방식으로 한 워드에 묶는다.
+
+| 스캔 | Tick | Clear | 갱신 후 Count | Wrapped | StatusWord |
+| :-- | :--: | :--: | :--: | :--: | :--: |
+| N | 1 | 0 | 9 | 0 | 0x0000 |
+| N+1 | 1 | 0 | 0 | 1 | 0x0004 |
+| N+2 | 1 | 0 | 1 | 0 | 0x0000 |
+| N+3 | 1 | 1 | 0 | 0 | 0x0000 |
+
+<!-- 다음 페이지 -->
 #### LD·ST 실습
 
 ![LD 005 순환 카운터의 회로](figures/ld-005.svg)
 
-**LD 005.** N1은 갱신 전 Count로 순환을 판단한다. N2·N3에서 Clear 또는 순환이면 0을 쓰고, 일반 Tick만 N4에서 더한다.
+**LD 005.** N1–N4에서 순환을 판정하고 Count를 갱신한다. N5에서 StatusWord를 비우고 N6에서 Wrapped가 참일 때 비트 2를 켠다.
 
 **ST 예제**
 
@@ -163,9 +173,11 @@ IF Clear OR Wrapped THEN
 ELSIF Tick THEN
     Count := Count + 1;
 END_IF;
+StatusWord := WORD#0;
+IF Wrapped THEN StatusWord := WORD#16#0004; END_IF;
 ```
 
-**기억할 점.** 마지막 값과 처음 값을 정의하고 초기화 신호와 순환 신호를 구분한다.
+**기억할 점.** Count가 0이어도 순환이 발생했는지는 Wrapped 또는 StatusWord의 비트 2로 확인한다.
 
 ### PLC-05-006 — 모듈로 카운터 (Modulo Counter)
 
@@ -680,7 +692,7 @@ END_IF;
 
 ![LD 020 설비 종합 효율 계산의 회로](figures/ld-020.svg)
 
-**LD 020.** N1–N3에서 입력 유효성을 묶는다. N4–N9는 유효한 경우에만 비율과 OEE를 계산한다. 입력이 무효이면 Oee는 0으로 표시하고 비율은 마지막 값이므로 Valid를 함께 읽는다.
+**LD 020.** N1–N3에서 입력을 검사하고, N4–N9에서 비율과 OEE를 계산한다. N10은 무효 입력에서 Oee를 0으로 만든다. 각 비율은 최근 유효값을 유지하므로 Valid를 함께 읽는다.
 
 ### PLC-05-021 — 불량 카운터 (Reject Counter)
 

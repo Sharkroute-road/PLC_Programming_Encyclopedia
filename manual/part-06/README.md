@@ -404,7 +404,7 @@ IF Busy THEN Packed := Packed OR WORD#16#0002; END_IF;
 IF Fault THEN Packed := Packed OR WORD#16#0004; END_IF;
 ```
 
-**기억할 점.** 송신기와 수신기가 같은 비트 번호표를 사용해야 한다.
+**기억할 점.** 송신기와 수신기가 같은 비트 번호표를 사용해야 한다. PLC-05-005는 비트 2를 사용해 카운터의 순환과 초기화를 구분한다.
 
 ### PLC-06-016 — 비트 언패킹 (Bit Unpacking)
 
@@ -1688,7 +1688,7 @@ BCD는 각 10진 자리를 4비트에 저장한다. 두 자리 인코딩은 십�
 
 #### 예제로 이해하기
 
-10진 42를 인코딩하면 0x42다. 입력 BCD가 0x4A라면 하위 자리 A가 10이므로 오류다. 예제의 Dec 입력은 0–99의 부호 없는 정수다.
+10진 42를 인코딩하면 0x42다. 예제의 Dec는 0–99의 UINT다. 디코딩 입력 RawBcd는 DINT이며, 유효한 두 자리 BCD에는 0–255 범위와 각 자리 0–9 조건을 적용한다. 0x42는 42가 되고, 0x4A와 −16은 Valid가 거짓이며 Decoded는 0이 된다.
 
 ![유효한 BCD와 범위를 벗어난 자리 비교](figures/bcd-roundtrip.svg)
 
@@ -1702,7 +1702,8 @@ Units := Dec MOD 10;
 Encoded := Tens * 16 + Units;
 High := RawBcd / 16;
 Low := RawBcd MOD 16;
-Valid := (RawBcd < 256) AND (High < 10) AND (Low < 10);
+Valid := (RawBcd >= 0) AND (RawBcd < 256)
+         AND (High < 10) AND (Low < 10);
 IF Valid THEN
     Decoded := High * 10 + Low;
 ELSE

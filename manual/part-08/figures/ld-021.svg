@@ -7,7 +7,7 @@
   <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
   <path d="M65 78H194" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="194" y="44" width="442" height="82" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="415" y="61" text-anchor="middle" fill="#00645d" font-size="18" font-weight="700">FB_TRIPLE3 · Frames</text>
+  <text x="415" y="61" text-anchor="middle" fill="#00645d" font-size="18" font-weight="700">FbTriple3 · Frames</text>
   <text x="415" y="83" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Publish, Acquire, Frame</text>
   <text x="415" y="118" text-anchor="middle" fill="#00645d" font-size="14" font-weight="500">View</text>
   <path d="M636 78H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>

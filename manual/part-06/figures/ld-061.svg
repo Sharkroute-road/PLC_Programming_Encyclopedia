@@ -65,19 +65,23 @@
   <path d="M696 558H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="18" y="630" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
   <text x="33.5" y="647" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N7</text>
-  <path d="M65 647H162.75" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="162.75" y="635" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="204.75" y="652" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 256</text>
-  <text x="204.75" y="628" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">RawBcd</text>
-  <path d="M246.75 647H302.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="302.5" y="635" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="344.5" y="652" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 10</text>
-  <text x="344.5" y="628" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">High</text>
-  <path d="M386.5 647H442.25" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="442.25" y="635" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
-  <text x="484.25" y="652" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 10</text>
-  <text x="484.25" y="628" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Low</text>
-  <path d="M526.25 647H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65 647H134.8" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="134.8" y="635" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="176.8" y="652" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt;= 0</text>
+  <text x="176.8" y="628" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">RawBcd</text>
+  <path d="M218.8 647H246.6" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="246.6" y="635" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="288.6" y="652" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 256</text>
+  <text x="288.6" y="628" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">RawBcd</text>
+  <path d="M330.6 647H358.4" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="358.4" y="635" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="400.4" y="652" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 10</text>
+  <text x="400.4" y="628" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">High</text>
+  <path d="M442.4 647H470.2" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="470.2" y="635" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="512.2" y="652" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt; 10</text>
+  <text x="512.2" y="628" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Low</text>
+  <path d="M554.2 647H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M624 647H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M645 636 Q630 647 645 658 M659 636 Q674 647 659 658" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M667 647H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>

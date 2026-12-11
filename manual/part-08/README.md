@@ -115,14 +115,14 @@ Channel.Valid := InRange;
 
 #### 예제로 이해하기
 
-Channels는 ARRAY[0..3] OF TChannel이다. Index=2라면 세 번째 장비의 Value와 Valid를 읽는다. 이 예제는 Index가 범위를 벗어나거나 장치 자체의 Valid가 거짓이면 Value를 0으로 표시한다.
+Channels는 ARRAY[0..3] OF TChannel이다. 세 번째 장비의 Value가 42일 때, Index=2이고 레코드가 유효하면 Valid는 TRUE, Value는 42다. Index=4이거나 레코드가 무효이면 Valid는 FALSE, Value는 0이다.
 
 <!-- 다음 페이지 -->
 #### LD·ST 실습
 
 ![LD 004 구조체 배열의 회로](figures/ld-004.svg)
 
-**LD 004.** N1이 범위를 검사한다. N2–N4는 유효 플래그를 기본값에서 갱신하고, N5·N6은 유효 레코드의 값만 전달한다.
+**LD 004.** N1이 인덱스 범위를 검사한다. N2는 Valid를 FALSE로 초기화하고 N3은 인덱스가 유효할 때 레코드의 Valid를 읽는다. N4는 Value를 0으로 초기화하고 N5는 유효 레코드의 값을 읽는다.
 
 **ST 예제**
 
@@ -435,7 +435,7 @@ END_IF;
 
 ![LD 014 선입선출의 회로](figures/ld-014.svg)
 
-**LD 014.** N1은 FB_FIFO4 인스턴스를 매 스캔 호출한다. 같은 스캔의 요청은 ST 본체에 정의한 Pop 우선 정책을 따른다.
+**LD 014.** N1은 FbFifo4 인스턴스를 매 스캔 호출한다. 같은 스캔의 요청은 ST 본체에 정의한 Pop 우선 정책을 따른다.
 
 <!-- 다음 페이지 -->
 #### ST와 스캔 결과
@@ -445,9 +445,9 @@ FUNCTION_BLOCK FbFifo4
 VAR_INPUT Push : BOOL; Pop : BOOL; Reset : BOOL;
     Item : DINT; END_VAR
 VAR_OUTPUT Value : DINT; Pushed : BOOL; Popped : BOOL;
-    Count : INT; END_VAR
+    Count : INT := 0; END_VAR
 VAR Data : ARRAY[0..3] OF DINT;
-    ReadAt : INT; WriteAt : INT; END_VAR
+    ReadAt : INT := 0; WriteAt : INT := 0; END_VAR
 Pushed := FALSE;
 Popped := FALSE;
 IF Reset THEN
@@ -468,8 +468,11 @@ ELSE
     END_IF;
 END_IF;
 END_FUNCTION_BLOCK
+```
 
-(* 호출부 *)
+호출 프로그램의 변수 선언부에 `Queue : FbFifo4`를 두고 스캔 본문에서 호출한다.
+
+```iecst
 Queue(Push := Push, Pop := Pop, Reset := Reset, Item := Item);
 ```
 
@@ -550,13 +553,13 @@ END_IF;
 
 #### 예제로 이해하기
 
-작업 입력은 014의 FIFO 인스턴스와 연결한다. Pending이 4일 때 Offer만 들어오면 Enqueued는 0이다. 소비가 같은 호출에 먼저 성공하면 새 요청도 받을 수 있다. Offer는 한 번 제출하려는 호출의 요청이다.
+호출 프로그램에 `Jobs : FbFifo4`를 선언한다. Pending이 4일 때 Offer만 들어오면 Enqueued는 0이다. 소비가 같은 호출에 먼저 성공하면 새 요청도 받을 수 있다. Offer는 작업 한 건당 한 스캔만 참으로 둔다.
 
 #### LD·ST 실습
 
 ![LD 017 큐와 수락 신호의 회로](figures/ld-017.svg)
 
-**LD 017.** N1의 Jobs는 014에서 정의한 FB_FIFO4의 독립 인스턴스다. 소비자는 Dequeued를 확인한 경우에만 NextJob을 새 작업으로 읽는다.
+**LD 017.** N1의 Jobs는 PLC-08-014에서 정의한 FbFifo4의 독립 인스턴스다. 소비자는 Dequeued가 참일 때만 NextJob을 새 작업으로 읽는다.
 
 **ST 예제**
 
@@ -677,14 +680,20 @@ View := Banks[Active];
 
 **그림 4.** 독자는 기존 Front만 읽는다. 두 번째 Publish를 인수하면 가장 최근 프레임 20을 읽는다.
 
+**호출 프로그램.** 변수 선언부에 `Frames : FbTriple3`를 두고 스캔 본문에서 호출한다. 같은 스캔에서 Publish와 Acquire가 모두 참이면 방금 공개한 Frame을 View에서 읽는다.
+
+```iecst
+Frames(Publish := Publish, Acquire := Acquire, Frame := Frame);
+```
+
 <!-- 다음 페이지 -->
 #### LD·ST 실습
 
 ![LD 021 트리플 버퍼의 회로](figures/ld-021.svg)
 
-**LD 021.** N1은 FB_TRIPLE3 인스턴스를 호출한다. Publish가 Acquire보다 먼저이며, 새로 공개한 Pending을 같은 호출에서 가져갈 수 있다.
+**LD 021.** N1은 FbTriple3의 Frames 인스턴스를 호출한다. 함수 블록에서 Publish를 Acquire보다 먼저 처리한다.
 
-**ST 예제**
+**ST 함수 블록 정의**
 
 ```iecst
 FUNCTION_BLOCK FbTriple3
@@ -707,9 +716,6 @@ IF Acquire AND (Pending >= 0) THEN
 END_IF;
 View := Slots[Front];
 END_FUNCTION_BLOCK
-
-(* 호출부 *)
-Frames(Publish := Publish, Acquire := Acquire, Frame := Frame);
 ```
 
 **기억할 점.** 최신 스냅숏을 교체하는 방식이므로 모든 프레임을 처리해야 하는 용도에는 FIFO를 사용한다.
@@ -1434,25 +1440,43 @@ Events(NewEvent := NewEvent, Consume := Consume,
 
 #### 예제로 이해하기
 
-아래 예제는 014의 FIFO로 DINT 핸들을 운반한다. Accepted가 참이면 큐가 핸들을 받고, Delivered가 참이면 소비자에게 넘긴다. 소비자는 본문을 모두 읽은 뒤 풀에 별도로 반납한다.
+PLC-08-014의 FIFO로 DINT 핸들을 전달한다. 생산자는 Handle을 Accepted까지 유지하고 수락 후에는 Offer를 한 스캔 이상 끈다. 큐가 가득 차면 생산자가 슬롯을 계속 소유한다. 같은 요청을 기다리거나 취소하고 슬롯을 반납할 수 있다.
 
-#### LD·ST 실습
+| 상태 | 신호와 슬롯 책임 |
+| :-- | :-- |
+| Accepted | 생산자에서 큐로 소유권이 넘어간다. |
+| Delivered | 소비자가 본문을 다 읽은 뒤 슬롯을 반납한다. |
+| Reset 중 ReturnPending | Reset을 요청한 프로그램이 같은 스캔에 OutHandle을 풀에 반납한다. |
+
+Reset은 ResetDone까지 유지한다. 그동안 새 Offer와 소비자 전달을 막고 큐 소유 슬롯을 스캔당 하나씩 회수한다. 이미 인수한 슬롯은 소비자가, 미수락 슬롯은 생산자가 관리한다.
+
+#### ST 예제
+
+호출 프로그램에 `Handles : FbFifo4`와 스캔 사이에 유지할 `OfferAccepted : BOOL := FALSE`를 선언한다.
+
+```iecst
+PushReady := Offer AND NOT OfferAccepted AND NOT Reset;
+PopRequest := Take OR Reset;
+Handles(Push := PushReady, Pop := PopRequest,
+        Reset := FALSE, Item := Handle);
+Accepted := Handles.Pushed;
+OfferAccepted := Offer AND (OfferAccepted OR Accepted);
+Delivered := Handles.Popped AND NOT Reset;
+ReturnPending := Handles.Popped AND Reset;
+OutHandle := Handles.Value;
+ResetDone := Reset AND (Handles.Count = 0) AND NOT ReturnPending;
+```
+
+<!-- 다음 페이지 -->
+#### LD 회로
 
 ![LD 039 메시지 큐의 회로](figures/ld-039.svg)
 
-**LD 039.** N1의 Handles는 014에서 정의한 FB_FIFO4의 별도 인스턴스다. Reset으로 핸들을 버리기 전에 소유한 슬롯의 회수 정책이 필요하다.
+**LD 039.** N1·N2는 삽입과 인출을 요청하고 N3이 FIFO를 호출한다. N4는 Offer가 유지되는 동안 재수락을 막는다. N5·N6은 전달과 회수 중 하나를 선택하고 N7은 마지막 반납 스캔 다음에 완료를 알린다.
 
-**ST 예제**
+**재현해 보기.** 큐에 7, 9가 남은 상태에서 Reset을 켜면 첫 두 스캔에 각각 핸들 7, 9를 반납한다. 세 번째 스캔에 ResetDone이 참이 된다.
 
-```iecst
-Handles(Push := Offer, Pop := Take, Reset := Reset,
-        Item := Handle);
-Accepted := Handles.Pushed;
-Delivered := Handles.Popped;
-OutHandle := Handles.Value;
-```
-
-**기억할 점.** 핸들이 전달됐다는 사실과 소비자가 본문 처리를 완료했다는 사실은 서로 다르다.
+**기억할 점.** Delivered 또는 ReturnPending이 참일 때만 OutHandle을 읽는다. ResetDone은 큐 소유 슬롯의 회수가 끝났음을 뜻한다.
 
 ### PLC-08-040 — 데이터 중복 검출 (Duplicate Data Detection)
 

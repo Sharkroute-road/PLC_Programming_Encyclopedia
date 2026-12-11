@@ -548,32 +548,36 @@ END_IF;
 
 #### 예제로 이해하기
 
-이 예제는 반값을 0에서 먼 쪽으로 보낸다. 2.5는 3, −2.5는 −3이다. 입력 값이 DINT 변환 범위 안에서 충분한 여유를 두고 있다고 가정한다.
+Value는 절댓값이 2147483647.0 이하인 LREAL이다. 절댓값에서 정수부를 뺀 뒤 소수부를 0.5와 직접 비교한다. 소수부가 0.5 이상이면 정수부를 하나 늘리고 마지막에 원래 부호를 적용한다. WholeAbs와 Rounded는 DINT다.
 
-| 입력 | −2.5 | −2.4 | 2.4 | 2.5 |
-| :-- | :--: | :--: | :--: | :--: |
-| 반값을 0에서 먼 쪽으로 | −3 | −2 | 2 | 3 |
+| 입력 | 기대 결과 |
+| :-- | :--: |
+| −2.5 / 2.5 | −3 / 3 |
+| −0.5 / 0.5 | −1 / 1 |
+| −0.49999999999999994 / 0.49999999999999994 | 0 / 0 |
+
+#### ST 예제
+
+```iecst
+Magnitude := ABS(Value);
+WholeAbs := TRUNC(Magnitude);
+WholeReal := DINT_TO_LREAL(WholeAbs);
+Fraction := Magnitude - WholeReal;
+Rounded := WholeAbs;
+IF Fraction >= LREAL#0.5 THEN
+    Rounded := Rounded + DINT#1;
+END_IF;
+IF Value < LREAL#0.0 THEN Rounded := -Rounded; END_IF;
+```
+
+**기억할 점.** 입력에 0.5를 먼저 더하면 0.5 바로 아래의 값도 중간 연산에서 1.0으로 바뀔 수 있다. 소수부를 직접 비교해 경계값을 구분한다.
 
 <!-- 다음 페이지 -->
-#### LD·ST 실습
+#### LD 회로
 
 ![LD 018 반올림의 회로](figures/ld-018.svg)
 
-**LD 018.** N1이 부호를 판정하고 N2·N3이 보정한다. N4는 0 방향으로 소수 부분을 버린다.
-
-**ST 예제**
-
-```iecst
-Negative := Value < 0.0;
-IF Negative THEN
-    Adjusted := Value - 0.5;
-ELSE
-    Adjusted := Value + 0.5;
-END_IF;
-Rounded := TRUNC(Adjusted);
-```
-
-**기억할 점.** 구현 정책을 단순히 반올림으로만 적지 말고 경계값의 방향을 명시한다.
+**LD 018.** N1–N4에서 절댓값의 정수부와 소수부를 구한다. N5에서 정수부를 복사하고 N6에서 소수부가 0.5 이상이면 1을 더한다. N7에서 음수의 부호를 복원한다.
 
 ### PLC-07-019 — 소수 부분 버리기 (Truncation)
 
@@ -1152,7 +1156,7 @@ END_IF;
 
 #### 예제로 이해하기
 
-샘플 2, 4, 6을 순서대로 받으면 평균은 2, 3, 4가 되고 M2는 0, 2, 8이다. 첫 샘플 전에 N, Mean, M2를 각각 0으로 초기화한다.
+샘플 2, 4, 6을 받으면 평균은 2, 3, 4가 되고 M2는 0, 2, 8이다. 초기 N, Mean, M2는 0이다. N이 UDINT 최댓값에 도달한 뒤 들어온 샘플은 SampleRejected로 표시하고 기존 통계를 보존한다.
 
 ![샘플 2, 4, 6의 온라인 평균과 제곱편차 합](figures/online-variance.svg)
 
@@ -1161,8 +1165,10 @@ END_IF;
 #### ST 예제
 
 ```iecst
-IF Sample THEN
-    N := N + 1;
+SampleRejected := Sample AND (N = UDINT#4294967295);
+UpdateStats := Sample AND NOT SampleRejected;
+IF UpdateStats THEN
+    N := N + UDINT#1;
     Delta := Value - Mean;
     Mean := Mean + Delta / UDINT_TO_LREAL(N);
     Delta2 := Value - Mean;
@@ -1177,7 +1183,7 @@ END_IF;
 
 ![LD 034 웰퍼드 온라인 알고리즘의 회로](figures/ld-034.svg)
 
-**LD 034.** N1–N5가 개수와 평균을 갱신하고 N6–N8이 새 평균으로 제곱편차 합을 갱신한다.
+**LD 034.** N1·N2에서 상한과 갱신 허가를 판정한다. 허가될 때만 N3–N7에서 개수와 평균을 갱신하고 N8–N10에서 제곱편차 합을 갱신한다.
 
 ### PLC-07-035 — 최근 구간 이동평균 (Running Mean)
 
@@ -1259,26 +1265,28 @@ END_IF;
 
 #### 예제로 이해하기
 
-평균이 10인 두 샘플에 16을 하나 더하면 새 평균은 10+(16−10)/3=12다. 최근 네 개처럼 창을 움직이려는 경우에는 오래된 값도 제거하는 035 방식이 필요하다.
+평균이 10인 두 샘플에 16을 하나 더하면 새 평균은 12다. 새 집계의 초기 Count와 Mean은 0이다. Count가 UDINT 최댓값이면 다음 샘플을 거절하고 Count와 Mean을 유지한다. 최근 네 개만 집계하려면 PLC-07-035의 이동평균을 사용한다.
 
-<!-- 다음 페이지 -->
-#### LD·ST 실습
-
-![LD 037 증분 평균의 회로](figures/ld-037.svg)
-
-**LD 037.** N1이 개수를 먼저 늘린다. N2–N5가 새 개수로 보정량을 만든 다음 평균을 갱신한다.
-
-**ST 예제**
+#### ST 예제
 
 ```iecst
-IF Sample THEN
-    Count := Count + 1;
+SampleRejected := Sample AND (Count = UDINT#4294967295);
+UpdateStats := Sample AND NOT SampleRejected;
+IF UpdateStats THEN
+    Count := Count + UDINT#1;
     Difference := Value - Mean;
     Mean := Mean + Difference / UDINT_TO_LREAL(Count);
 END_IF;
 ```
 
-**기억할 점.** 누적 평균의 응답이 느려지더라도 창 기반 평균과 같은 식으로 취급하지 않는다.
+**기억할 점.** 상한에 도달하면 집계 종료 또는 새 집계 시작을 호출 프로그램에서 결정한다.
+
+<!-- 다음 페이지 -->
+#### LD 회로
+
+![LD 037 증분 평균의 회로](figures/ld-037.svg)
+
+**LD 037.** N1·N2에서 상한과 갱신 허가를 판정한다. 허가된 샘플만 N3–N7에서 개수를 늘리고 평균에 반영한다.
 
 ### PLC-07-038 — 변경분만 반영하는 증분 계산 (Incremental Calculation)
 

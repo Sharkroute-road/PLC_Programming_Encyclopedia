@@ -25,5 +25,5 @@
   <path d="M728 53V108" fill="none" stroke="#cfdddf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="20" y="85" text-anchor="start" fill="#142c3a" font-size="16" font-weight="700">PulseSlot</text>
   <path d="M170 93H225.8H281.6H337.4V71H393.2V93H449H504.8V71H560.6V93H616.4H672.2V71H728" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="20" y="135" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">Scale=10, Quota=3, 초기 ErrAcc=0. 기준을 넘는 슬롯만 ON이다.</text>
+  <text x="20" y="135" text-anchor="start" fill="#00645d" font-size="14" font-weight="500">Scale=10, Quota=3, 초기 ErrAcc=0. 누계가 기준 이상이면 ON이다.</text>
   </svg>
