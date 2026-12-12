@@ -448,48 +448,50 @@
 
 ### PART 11. 인터록, 고장 및 상태 감시
 
-- [ ] `PLC-11-001` Permissive Logic
-- [ ] `PLC-11-002` Interlock Logic
-- [ ] `PLC-11-003` Mutual Interlock
-- [ ] `PLC-11-004` Cross Interlock
-- [ ] `PLC-11-005` Zone Interlock
-- [ ] `PLC-11-006` Priority Interlock
-- [ ] `PLC-11-007` Dynamic Interlock Mask
-- [ ] `PLC-11-008` Global Interlock
-- [ ] `PLC-11-009` Local Interlock
-- [ ] `PLC-11-010` First-Out Detection
-- [ ] `PLC-11-011` First Fault Capture
-- [ ] `PLC-11-012` First Fault Bitmask
-- [ ] `PLC-11-013` Last Fault Detection
-- [ ] `PLC-11-014` Alarm Latching
-- [ ] `PLC-11-015` Alarm Acknowledgement
-- [ ] `PLC-11-016` Alarm Reset
-- [ ] `PLC-11-017` Alarm Grouping
-- [ ] `PLC-11-018` Alarm Suppression
-- [ ] `PLC-11-019` Alarm Shelving
-- [ ] `PLC-11-020` Alarm Flood Detection
-- [ ] `PLC-11-021` Alarm Priority
-- [ ] `PLC-11-022` Fault Cascading
-- [ ] `PLC-11-023` Root Cause Detection
-- [ ] `PLC-11-024` Fault Snapshot
-- [ ] `PLC-11-025` Fault History
-- [ ] `PLC-11-026` Fault Code Encoding
-- [ ] `PLC-11-027` Sequence of Events
-- [ ] `PLC-11-028` Command / Feedback Monitoring
-- [ ] `PLC-11-029` Motor Feedback Timeout
-- [ ] `PLC-11-030` Cylinder Position Timeout
-- [ ] `PLC-11-031` Sensor Discrepancy Detection
-- [ ] `PLC-11-032` Sensor Plausibility Check
-- [ ] `PLC-11-033` Impossible State Detection
-- [ ] `PLC-11-034` Invalid Transition Detection
-- [ ] `PLC-11-035` Stuck Sensor Detection
-- [ ] `PLC-11-036` Wire Break Detection
-- [ ] `PLC-11-037` Watchdog Monitoring
-- [ ] `PLC-11-038` Heartbeat Monitoring
-- [ ] `PLC-11-039` Communication Loss Detection
-- [ ] `PLC-11-040` Failover Detection
-- [ ] `PLC-11-041` Recovery Permission
-- [ ] `PLC-11-042` Fault Injection Testing
+[본문 및 그림](manual/part-11/README.md) · [A4 PDF](manual/part-11/part-11.pdf)
+
+- [x] `PLC-11-001` Permissive Logic
+- [x] `PLC-11-002` Interlock Logic
+- [x] `PLC-11-003` Mutual Interlock
+- [x] `PLC-11-004` Cross Interlock
+- [x] `PLC-11-005` Zone Interlock
+- [x] `PLC-11-006` Priority Interlock
+- [x] `PLC-11-007` Dynamic Interlock Mask
+- [x] `PLC-11-008` Global Interlock
+- [x] `PLC-11-009` Local Interlock
+- [x] `PLC-11-010` First-Out Detection
+- [x] `PLC-11-011` First Fault Capture
+- [x] `PLC-11-012` First Fault Bitmask
+- [x] `PLC-11-013` Last Fault Detection
+- [x] `PLC-11-014` Alarm Latching
+- [x] `PLC-11-015` Alarm Acknowledgement
+- [x] `PLC-11-016` Alarm Reset
+- [x] `PLC-11-017` Alarm Grouping
+- [x] `PLC-11-018` Alarm Suppression
+- [x] `PLC-11-019` Alarm Shelving
+- [x] `PLC-11-020` Alarm Flood Detection
+- [x] `PLC-11-021` Alarm Priority
+- [x] `PLC-11-022` Fault Cascading
+- [x] `PLC-11-023` Root Cause Detection
+- [x] `PLC-11-024` Fault Snapshot
+- [x] `PLC-11-025` Fault History
+- [x] `PLC-11-026` Fault Code Encoding
+- [x] `PLC-11-027` Sequence of Events
+- [x] `PLC-11-028` Command / Feedback Monitoring
+- [x] `PLC-11-029` Motor Feedback Timeout
+- [x] `PLC-11-030` Cylinder Position Timeout
+- [x] `PLC-11-031` Sensor Discrepancy Detection
+- [x] `PLC-11-032` Sensor Plausibility Check
+- [x] `PLC-11-033` Impossible State Detection
+- [x] `PLC-11-034` Invalid Transition Detection
+- [x] `PLC-11-035` Stuck Sensor Detection
+- [x] `PLC-11-036` Wire Break Detection
+- [x] `PLC-11-037` Watchdog Monitoring
+- [x] `PLC-11-038` Heartbeat Monitoring
+- [x] `PLC-11-039` Communication Loss Detection
+- [x] `PLC-11-040` Failover Detection
+- [x] `PLC-11-041` Recovery Permission
+- [x] `PLC-11-042` Fault Injection Testing
 
 ### PART 12. 다수결, 이중화 및 신뢰성
 

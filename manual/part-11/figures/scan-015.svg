@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 238" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">발생과 확인, 복귀와 재발</title>
+  <rect x="1" y="1" width="758" height="236" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">발생과 확인, 복귀와 재발</text>
+  <text x="232.7" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">발생</text>
+  <text x="344.1" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">확인</text>
+  <text x="455.5" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">유지</text>
+  <text x="566.9" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">복귀</text>
+  <text x="678.3" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">재발</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Fault</text>
+  <rect x="178" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="231.7" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="289.4" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="343.1" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="400.8" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="512.2" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="565.9" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="623.6" y="76" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="677.3" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Ack</text>
+  <rect x="178" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="231.7" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="289.4" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="343.1" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="400.8" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="454.5" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="512.2" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="565.9" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="623.6" y="114" width="107.4" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="677.3" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <text x="21" y="172" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Unseen</text>
+  <rect x="178" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="231.7" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="289.4" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="343.1" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="400.8" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="454.5" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="512.2" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="565.9" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="623.6" y="152" width="107.4" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="677.3" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <text x="20" y="224" text-anchor="start" fill="#415964" font-size="14" font-weight="500">확인은 이번 발생 건에만 적용된다.</text>
+  </svg>

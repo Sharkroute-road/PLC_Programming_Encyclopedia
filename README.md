@@ -41,6 +41,7 @@ IEC 61131-3의 LD(Ladder Diagram)와 ST(Structured Text)를 중심으로 다룹�
 - **PART 8. 배열, 데이터 구조 및 메모리 관리** · [본문](manual/part-08/README.md) · [PDF](manual/part-08/part-08.pdf)
 - **PART 9. 검색 및 정렬 알고리즘** · [본문](manual/part-09/README.md) · [PDF](manual/part-09/part-09.pdf)
 - **PART 10. 순차제어 및 상태 머신** · [본문](manual/part-10/README.md) · [PDF](manual/part-10/part-10.pdf)
+- **PART 11. 인터록, 고장 및 상태 감시** · [본문](manual/part-11/README.md) · [PDF](manual/part-11/part-11.pdf)
 - [PART 1–9 통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
 - [Runbook](Runbook.md)에서 기술별 작성 진행 상황을 확인할 수 있습니다.
 - [사전 기획 문서](Pre_Planning.md)에는 전체 수록 범위와 항목별 작성 양식이 있습니다.

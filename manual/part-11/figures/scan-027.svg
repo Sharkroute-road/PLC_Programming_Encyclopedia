@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">같은 시각에 남은 두 건</title>
+  <rect x="1" y="1" width="758" height="198" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">같은 시각에 남은 두 건</text>
+  <text x="316.25" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">배열[0]</text>
+  <text x="594.75" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">배열[1]</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Stamp</text>
+  <rect x="178" y="76" width="274.5" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="315.25" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">57</text>
+  <rect x="456.5" y="76" width="274.5" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="593.75" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">57</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Ids</text>
+  <rect x="178" y="114" width="274.5" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="315.25" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <rect x="456.5" y="114" width="274.5" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="593.75" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2</text>
+  <text x="20" y="186" text-anchor="start" fill="#415964" font-size="14" font-weight="500">Count가 2이므로 두 위치를 모두 읽을 수 있다.</text>
+  </svg>
