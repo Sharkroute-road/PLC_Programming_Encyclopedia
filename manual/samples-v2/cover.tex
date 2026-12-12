@@ -1,31 +1,21 @@
 \openpage
 \fill[ink] (0,0) rectangle (210,297);
-\fill[paper] (0,161) rectangle (210,297);
-\atxt{18}{18}{sun}{\sz{11}\bfseries PLC \quad / \quad FIELD NOTES}
+
+\atxt{18}{18}{sun}{\sz{11}\bfseries PLC \quad / \quad REFERENCE}
 \node[anchor=east,text=white] at (192,18){\sz{10}편집 견본 \enspace · \enspace V2};
 \draw[sea!55!white] (18,26)--(192,26);
-\atxt{17}{49}{white}{\sz{32}\bfseries PLC 프로그래밍}
-\atxt{17}{71}{white}{\sz{32}\bfseries 기술 백과사전}
-\atxt{18}{91}{sun}{\serif\sz{14}센서 입력부터 통신 감시까지, 다섯 가지 실습}
+\atxt{17}{73}{white}{\sz{36}\bfseries PLC 프로그래밍}
+\atxt{17}{98}{white}{\sz{36}\bfseries 기술 백과사전}
+\atxt{18}{122}{sun}{\serif\sz{14}산업자동화 현장을 위한 LD·ST 실무 매뉴얼}
+\begin{scope}[shift={(0,83)}]
 \draw[white!55!sea,line width=1.3pt] (18,118)--(47,118)--(47,106)--(75,106)--(75,118)--(103,118)--(103,106)--(131,106)--(131,118)--(192,118);
 \foreach \x in {18,47,75,103,131,192}{\fill[sun] (\x,118) circle (1.1);}
 \fill[sea,rounded corners=5mm] (17,135) rectangle (193,147);
 \foreach \i in {0,...,15}{\draw[white,line width=.9pt] (25+10.6*\i,141) circle (3.7);\fill[white] (25+10.6*\i,141) circle (.75);}
 \foreach \x in {42,94}{\fill[sand] (\x,121) rectangle (\x+19,135);\fill[sun] (\x+7,121) rectangle (\x+12,127);}
 \markplc{159}{114}{2.4}
-\atxt{18}{177}{sea}{\bfseries\sz{12}실습 목차}\atxt{46}{177}{muted}{\sz{9}LD 래더 회로  ·  ST 구조화 텍스트}
-\node[anchor=east,text=muted] at (192,177){\sz{9}제목을 누르면 해당 실습으로 이동합니다};
-\foreach \y/\id/\title/\desc/\pg in {
-192/01/PLC 스캔 주기/입력과 출력의 시차/01,
-209/02/기본 자기유지 회로/버튼을 놓아도 켜지는 이유/02,
-226/04/켜짐 지연 타이머/연속 시간과 경과 시간/03,
-243/08/배열 인덱싱/번호와 실제 칸의 관계/04,
-260/11/하트비트 변화 감시/통신 신호와 경보 시점/05–06}{
-\draw[rulec] (18,\y-8)--(192,\y-8);
-\atxt{18}{\y}{sea}{\sz{9}\bfseries PART \id}
-\atxt{43}{\y}{ink}{\sz{12}\bfseries \title}
-\atxt{108}{\y}{muted}{\sz{10}\desc}
-\node[anchor=east,text=sea] at (192,\y){\bfseries \pg};}
-\draw[rulec] (18,269)--(192,269);
-\atxt{18}{282}{muted}{\sz{9.5}모의 입력으로 학습하는 예제입니다. 제조사 도구 컴파일과 실제 PLC 실행은 수행하지 않았습니다.}
+\end{scope}
+\draw[sea!55!white] (18,257)--(192,257);
+\atxt{18}{271}{white}{\sz{11}\bfseries PLC PROGRAMMING TECHNIQUES ENCYCLOPEDIA}
+\atxt{18}{282}{sun}{\sz{10}Ladder Diagram \quad / \quad Structured Text}
 \finish

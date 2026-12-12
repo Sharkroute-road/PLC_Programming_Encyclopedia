@@ -26,7 +26,7 @@ PART_META = {
     11: ("Interlocks, Faults and Monitoring", "운전 허가 → 고장 기록 → 진단과 복구", None),
 }
 PRACTICE_HEADING = re.compile(
-    r"^#### (LD·ST 실습|LD 회로|ST와 스캔 결과|LD·ST로 같은 동작 확인하기|ST로 지연된 값 읽기)$", re.M
+    r"^#### (LD·ST 실습|LD·ST 예제|LD 회로|ST와 스캔 결과|LD·ST로 같은 동작 확인하기|ST로 지연된 값 읽기)$", re.M
 )
 
 

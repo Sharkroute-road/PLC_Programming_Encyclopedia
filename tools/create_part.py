@@ -11,8 +11,8 @@ def draft(number, runbook):
     entries = re.findall(rf"^- \[[ x]\] `(PLC-{number:02}-\d{{3}})` (.+)$", runbook, re.M)
     if not match or not entries or len(set(k for k, _ in entries)) != len(entries):
         raise ValueError("Check Runbook part number and unique lesson IDs")
-    parts = [f"# PART {number}. {match[1]}", "TODO 실습 전제와 검증 범위",
-             "## 이 파트에서 배우는 것", "TODO 학습 순서와 선행 기술",
+    parts = [f"# PART {number}. {match[1]}", "TODO 적용 전제와 검증 범위",
+             "## 이 파트에서 배우는 것", "TODO 수록 범위와 현장 증상별 참조 ID",
              "ST 함수 블록은 예제별로 Demo 인스턴스를 선언하고 매 스캔 한 번 호출한다. "
              "호출 후 Demo의 출력 필드에서 결과를 확인한다."]
     for index, (key, title) in enumerate(entries):
@@ -20,13 +20,13 @@ def draft(number, runbook):
             parts.append(f"## {index // 10 + 1}. TODO 소주제")
         tag = key[-3:]
         parts.extend([f"### {key} — TODO 한글 제목 ({title})",
-                      "#### 핵심 개념", "TODO 현장 질문과 원리",
-                      "#### 예제로 이해하기", "TODO 변수·자료형·초기 상태",
-                      "#### LD·ST 실습", f"![TODO 회로 설명](figures/ld-{tag}.svg)",
+                      "#### 핵심 개념", "TODO 한 줄 정의와 동작 원리",
+                      "#### 적용 조건", "TODO 변수·자료형·초기 상태",
+                      "#### LD·ST 예제", f"![TODO 회로 설명](figures/ld-{tag}.svg)",
                       f"**LD {tag}.** TODO 회로 읽는 순서", "**ST 예제**",
                       "```iecst\n(* TODO 판단 근거와 코드 *)\n```",
-                      "**따라 해 보기.** TODO 입력과 예상 결과",
-                      "**기억할 점.** TODO 경계 조건"])
+                      "**동작 예.** TODO 입력과 예상 결과",
+                      "**주의 사항.** TODO 경계 조건"])
     parts.extend(["## 제조사 문서 확인 지점", "TODO 확인한 자료와 미확인 항목"])
     return "\n\n".join(parts) + "\n"
 

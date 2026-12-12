@@ -50,7 +50,7 @@ PDF 빌드에는 Python, Pandoc, Inkscape, XeLaTeX, Noto Sans CJK KR 및 Noto Sa
 
 ## 편집 견본
 
-[매뉴얼 V2 견본 5개 · 7쪽](manual/samples-v2/samples-v2.pdf) · [기술별 PDF와 지면 원본](manual/samples-v2/README.md)
+[매뉴얼 V2 견본 5개 · 9쪽](manual/samples-v2/samples-v2.pdf) · [기술별 PDF와 지면 원본](manual/samples-v2/README.md)
 
 ## 제작 도구
 

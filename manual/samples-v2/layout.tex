@@ -36,7 +36,7 @@
 \newcommand{\lesson}[7]{\openpage
 \fill[paper] (0,0) rectangle (210,297);
 \fill[sea] (17,0) rectangle (32,5);
-\atxt{17}{13}{sea}{\sz{9}\bfseries PLC PROGRAMMING \quad / \quad FIELD NOTES}
+\atxt{17}{13}{sea}{\sz{9}\bfseries PLC PROGRAMMING \quad / \quad REFERENCE}
 \node[anchor=east,text=muted] at (193,13){\sz{9}\mono #1};
 \draw[rulec] (17,19)--(193,19);
 \atxt{17}{28}{sea}{\sz{10}\bfseries #2 \quad / \quad #3}
@@ -47,9 +47,9 @@
 \atxt{17}{285}{muted}{\sz{9}PLC 프로그래밍 기술 백과사전 \quad · \quad V2 견본 \quad / \quad #6}
 \node[anchor=east,text=sea] at (193,285){\sz{10}\bfseries #7};}
 \newcommand{\tagline}[3]{\atxt{17}{#1}{sea}{\sz{11}\bfseries #2}\atxt{40}{#1}{ink}{\sz{10.5}#3}}
-\newcommand{\tryit}[2]{\band{247}{272}{sand}
-\atxt{22}{254}{rust}{\bfseries 해 보기}\atxt{43}{254}{ink}{#1}
-\atxt{22}{265}{rust}{\bfseries 정답}\atxt{43}{265}{ink}{#2}}
+\newcommand{\lookup}[2]{\band{247}{272}{sand}
+\atxt{22}{254}{rust}{\bfseries 적용}\atxt{43}{254}{ink}{#1}
+\atxt{22}{265}{rust}{\bfseries 주의}\atxt{43}{265}{ink}{#2}}
 \newcommand{\codebox}[3]{\band{#1}{#2}{white}
 \draw[sea,line width=1.5pt] (17,#1)--(17,#2);
 \atxt{22}{#1+6}{sea}{\bfseries ST}
@@ -74,6 +74,8 @@
 \midtxt{#1}{#2+5}{ink}{\mono PT = #4}}
 \begin{document}
 \input{cover}
+\input{summary}
+\input{contents}
 \input{scan}
 \input{latch}
 \input{timer}
