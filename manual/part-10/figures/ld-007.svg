@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 276" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 007 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="274" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 007 · 래더 회로</text>
+  <path d="M65 42 V263 M721 42 V263" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="54" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="71" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N1</text>
+  <path d="M65 71H302.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="302.5" y="59" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="344.5" y="76" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 1</text>
+  <text x="344.5" y="52" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">State</text>
+  <path d="M386.5 71H624" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M624 71H637" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M645 60 Q630 71 645 82 M659 60 Q674 71 659 82" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M667 71H680" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="652" y="52" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Lamp</text>
+  <path d="M680 71H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="117" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="134" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N2</text>
+  <path d="M65 143H141.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="141.333" y="131" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="183.333" y="148" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 1</text>
+  <text x="183.333" y="124" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">State</text>
+  <path d="M225.333 143H292.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M292.667 133V153 M310.667 133V153" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="301.667" y="124" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Done</text>
+  <path d="M310.667 143H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="420" y="109" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="559" y="127" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="559" y="147" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">0 → State</text>
+  <text x="426" y="140" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="692" y="140" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M698 143H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="202" width="31" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="33.5" y="219" text-anchor="middle" fill="#00645d" font-size="12" font-weight="700">N3</text>
+  <path d="M65 228H144.75" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M144.75 218V238 M162.75 218V238" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="153.75" y="209" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Lamp</text>
+  <path d="M141.75 241L165.75 215" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M162.75 228H200.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="200.5" y="216" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="242.5" y="233" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 0</text>
+  <text x="242.5" y="209" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">State</text>
+  <path d="M284.5 228H322.25" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M322.25 218V238 M340.25 218V238" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="331.25" y="209" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Go</text>
+  <path d="M340.25 228H420" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="420" y="194" width="278" height="48" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="559" y="212" text-anchor="middle" fill="#00645d" font-size="16" font-weight="700">MOVE</text>
+  <text x="559" y="232" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">1 → State</text>
+  <text x="426" y="225" text-anchor="start" fill="#00645d" font-size="9" font-weight="500">EN</text>
+  <text x="692" y="225" text-anchor="end" fill="#00645d" font-size="9" font-weight="500">ENO</text>
+  <path d="M698 228H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

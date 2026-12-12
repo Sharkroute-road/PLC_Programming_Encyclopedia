@@ -395,54 +395,56 @@
 
 ### PART 10. 순차제어 및 상태 머신
 
-- [ ] `PLC-10-001` Step Sequence
-- [ ] `PLC-10-002` STEP 번호 기반 순차제어
-- [ ] `PLC-10-003` CASE State Machine
-- [ ] `PLC-10-004` Finite State Machine
-- [ ] `PLC-10-005` Extended State Machine
-- [ ] `PLC-10-006` Hierarchical State Machine
-- [ ] `PLC-10-007` Moore Machine
-- [ ] `PLC-10-008` Mealy Machine
-- [ ] `PLC-10-009` One-hot State Machine
-- [ ] `PLC-10-010` Bit-based Sequence
-- [ ] `PLC-10-011` Table-driven State Machine
-- [ ] `PLC-10-012` Transition Table
-- [ ] `PLC-10-013` State Transition Guard
-- [ ] `PLC-10-014` State Entry Action
-- [ ] `PLC-10-015` State Exit Action
-- [ ] `PLC-10-016` State Action
-- [ ] `PLC-10-017` Step Entry Pulse
-- [ ] `PLC-10-018` Step Exit Pulse
-- [ ] `PLC-10-019` NextStep Pattern
-- [ ] `PLC-10-020` Double-buffered State Transition
-- [ ] `PLC-10-021` Single Transition per Scan
-- [ ] `PLC-10-022` Parallel Sequence
-- [ ] `PLC-10-023` Synchronization Barrier
-- [ ] `PLC-10-024` Fork / Join
-- [ ] `PLC-10-025` Sub-sequence
-- [ ] `PLC-10-026` Nested Sequence
-- [ ] `PLC-10-027` Step Timeout
-- [ ] `PLC-10-028` Sequence Abort
-- [ ] `PLC-10-029` Sequence Pause / Resume
-- [ ] `PLC-10-030` Sequence Reset
-- [ ] `PLC-10-031` Sequence Rollback
-- [ ] `PLC-10-032` Step Recovery
-- [ ] `PLC-10-033` Interrupted Cycle Recovery
-- [ ] `PLC-10-034` Restart from Previous Step
-- [ ] `PLC-10-035` Restart from Safe Step
-- [ ] `PLC-10-036` Auto / Manual Mode Separation
-- [ ] `PLC-10-037` Homing Sequence
-- [ ] `PLC-10-038` Dry Run
-- [ ] `PLC-10-039` Single Step Mode
-- [ ] `PLC-10-040` Cycle Stop
-- [ ] `PLC-10-041` Immediate Stop
-- [ ] `PLC-10-042` Controlled Stop
-- [ ] `PLC-10-043` Recipe-driven Sequence
-- [ ] `PLC-10-044` Event-driven Sequence
-- [ ] `PLC-10-045` Command-driven Sequence
-- [ ] `PLC-10-046` PackML State Model
-- [ ] `PLC-10-047` ISA-88 State and Procedural Model
-- [ ] `PLC-10-048` SFC / GRAFCET 설계 패턴
+[본문 및 그림](manual/part-10/README.md) · [A4 PDF](manual/part-10/part-10.pdf)
+
+- [x] `PLC-10-001` Step Sequence
+- [x] `PLC-10-002` STEP 번호 기반 순차제어
+- [x] `PLC-10-003` CASE State Machine
+- [x] `PLC-10-004` Finite State Machine
+- [x] `PLC-10-005` Extended State Machine
+- [x] `PLC-10-006` Hierarchical State Machine
+- [x] `PLC-10-007` Moore Machine
+- [x] `PLC-10-008` Mealy Machine
+- [x] `PLC-10-009` One-hot State Machine
+- [x] `PLC-10-010` Bit-based Sequence
+- [x] `PLC-10-011` Table-driven State Machine
+- [x] `PLC-10-012` Transition Table
+- [x] `PLC-10-013` State Transition Guard
+- [x] `PLC-10-014` State Entry Action
+- [x] `PLC-10-015` State Exit Action
+- [x] `PLC-10-016` State Action
+- [x] `PLC-10-017` Step Entry Pulse
+- [x] `PLC-10-018` Step Exit Pulse
+- [x] `PLC-10-019` NextStep Pattern
+- [x] `PLC-10-020` Double-buffered State Transition
+- [x] `PLC-10-021` Single Transition per Scan
+- [x] `PLC-10-022` Parallel Sequence
+- [x] `PLC-10-023` Synchronization Barrier
+- [x] `PLC-10-024` Fork / Join
+- [x] `PLC-10-025` Sub-sequence
+- [x] `PLC-10-026` Nested Sequence
+- [x] `PLC-10-027` Step Timeout
+- [x] `PLC-10-028` Sequence Abort
+- [x] `PLC-10-029` Sequence Pause / Resume
+- [x] `PLC-10-030` Sequence Reset
+- [x] `PLC-10-031` Sequence Rollback
+- [x] `PLC-10-032` Step Recovery
+- [x] `PLC-10-033` Interrupted Cycle Recovery
+- [x] `PLC-10-034` Restart from Previous Step
+- [x] `PLC-10-035` Restart from Safe Step
+- [x] `PLC-10-036` Auto / Manual Mode Separation
+- [x] `PLC-10-037` Homing Sequence
+- [x] `PLC-10-038` Dry Run
+- [x] `PLC-10-039` Single Step Mode
+- [x] `PLC-10-040` Cycle Stop
+- [x] `PLC-10-041` Immediate Stop
+- [x] `PLC-10-042` Controlled Stop
+- [x] `PLC-10-043` Recipe-driven Sequence
+- [x] `PLC-10-044` Event-driven Sequence
+- [x] `PLC-10-045` Command-driven Sequence
+- [x] `PLC-10-046` PackML State Model
+- [x] `PLC-10-047` ISA-88 State and Procedural Model
+- [x] `PLC-10-048` SFC / GRAFCET 설계 패턴
 
 ### PART 11. 인터록, 고장 및 상태 감시
 

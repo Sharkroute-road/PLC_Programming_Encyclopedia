@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">준비 시간 2초의 타임아웃</title>
+  <rect x="1" y="1" width="758" height="198" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">준비 시간 2초의 타임아웃</text>
+  <text x="246.625" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">N</text>
+  <text x="385.875" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">N+1</text>
+  <text x="525.125" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">N+20</text>
+  <text x="664.375" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">N+21</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Phase</text>
+  <rect x="178" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="245.625" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">10</text>
+  <rect x="317.25" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="384.875" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">10</text>
+  <rect x="456.5" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="524.125" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">10</text>
+  <rect x="595.75" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="663.375" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">90</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">타이머 경과</text>
+  <rect x="178" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="245.625" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0 ms</text>
+  <rect x="317.25" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="384.875" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0 ms</text>
+  <rect x="456.5" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="524.125" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1900 ms</text>
+  <rect x="595.75" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="663.375" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">2000 ms</text>
+  <text x="20" y="186" text-anchor="start" fill="#415964" font-size="14" font-weight="500">Start 이후 Ready가 계속 거짓이며 태스크 호출 간격은 100 ms다.</text>
+  </svg>

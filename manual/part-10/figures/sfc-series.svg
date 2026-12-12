@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 191" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">초기 단계에서 시작하는 직렬 전이</title>
+  <rect x="1" y="1" width="758" height="189" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">초기 단계에서 시작하는 직렬 전이</text>
+  <rect x="35" y="78" width="170" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="120" y="100" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">대기 0</text>
+  <rect x="38" y="81" width="164" height="28" rx="2" fill="none" stroke="#32706b"/>
+  <rect x="290" y="78" width="170" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="375" y="100" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">준비 10</text>
+  <rect x="545" y="78" width="170" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="630" y="100" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">완료 20</text>
+  <path d="M205 95H290 M283 91L290 95L283 99" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M247.5 85V105" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="247.5" y="72" text-anchor="middle" fill="#00645d" font-size="14" font-weight="500">Start</text>
+  <path d="M460 95H545 M538 91L545 95L538 99" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M502.5 85V105" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="502.5" y="72" text-anchor="middle" fill="#00645d" font-size="14" font-weight="500">Prepared</text>
+  <path d="M630 112V147H120V112 M116 119L120 112L124 119" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M375 137V157" fill="none" stroke="#00645d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="375" y="177" text-anchor="middle" fill="#00645d" font-size="14" font-weight="500">Ack</text>
+  </svg>

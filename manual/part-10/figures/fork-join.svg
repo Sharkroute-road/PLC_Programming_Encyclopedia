@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 238" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">병렬 작업의 분기와 합류</title>
+  <rect x="1" y="1" width="758" height="236" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">병렬 작업의 분기와 합류</text>
+  <text x="246.625" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">시작</text>
+  <text x="385.875" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">A 완료</text>
+  <text x="525.125" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">대기</text>
+  <text x="664.375" y="63" text-anchor="middle" fill="#415964" font-size="14" font-weight="700">B 완료</text>
+  <text x="21" y="96" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LaunchA / B</text>
+  <rect x="178" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="245.625" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1 / 1</text>
+  <rect x="317.25" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="384.875" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0 / 0</text>
+  <rect x="456.5" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="524.125" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0 / 0</text>
+  <rect x="595.75" y="76" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="663.375" y="96" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0 / 0</text>
+  <text x="21" y="134" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">완료 기억 A / B</text>
+  <rect x="178" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="245.625" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0 / 0</text>
+  <rect x="317.25" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="384.875" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1 / 0</text>
+  <rect x="456.5" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="524.125" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1 / 0</text>
+  <rect x="595.75" y="114" width="135.25" height="29" rx="4" fill="#f2f5f6" stroke="none"/>
+  <text x="663.375" y="134" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1 / 1</text>
+  <text x="21" y="172" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">Joined</text>
+  <rect x="178" y="152" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="245.625" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="317.25" y="152" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="384.875" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="456.5" y="152" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="524.125" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">0</text>
+  <rect x="595.75" y="152" width="135.25" height="29" rx="4" fill="#eaf5f2" stroke="none"/>
+  <text x="663.375" y="172" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">1</text>
+  <text x="20" y="224" text-anchor="start" fill="#415964" font-size="14" font-weight="500">두 작업은 동시에 시작하고 완료 확인은 각자의 스캔에서 들어온다.</text>
+  </svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 202" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">PackML 상태 전이 실습</title>
+  <rect x="1" y="1" width="758" height="200" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="20" y="29" text-anchor="start" fill="#00645d" font-size="18" font-weight="700">PackML 상태 전이 실습</text>
+  <rect x="18" y="73" width="112" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="74" y="95" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">Stopped</text>
+  <rect x="170" y="73" width="112" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="226" y="95" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">Resetting</text>
+  <rect x="322" y="73" width="112" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="378" y="95" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">Idle</text>
+  <rect x="474" y="73" width="112" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="530" y="95" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">Starting</text>
+  <rect x="626" y="73" width="112" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="682" y="95" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">Execute</text>
+  <path d="M130 90H170 M163 86L170 90L163 94" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="63" text-anchor="middle" fill="#00645d" font-size="12" font-weight="500">Reset</text>
+  <path d="M282 90H322 M315 86L322 90L315 94" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="302" y="63" text-anchor="middle" fill="#00645d" font-size="12" font-weight="500">Done</text>
+  <path d="M434 90H474 M467 86L474 90L467 94" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="454" y="63" text-anchor="middle" fill="#00645d" font-size="12" font-weight="500">Start</text>
+  <path d="M586 90H626 M619 86L626 90L619 94" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="606" y="63" text-anchor="middle" fill="#00645d" font-size="12" font-weight="500">Done</text>
+  <rect x="322" y="145" width="112" height="34" rx="4" fill="#eef5f5" stroke="#32706b"/>
+  <text x="378" y="167" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="700">Stopping</text>
+  <path d="M682 107V162H434 M441 158L434 162L441 166" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="618" y="148" text-anchor="middle" fill="#00645d" font-size="14" font-weight="500">Stop</text>
+  <path d="M322 162H74V107 M70 114L74 107L78 114" fill="none" stroke="#00645d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="153" y="149" text-anchor="middle" fill="#00645d" font-size="14" font-weight="500">StopDone</text>
+  </svg>
