@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 736" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 005 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="734" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 005 · 래더 회로</text>
+  <path d="M65 42 V723 M721 42 V723" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="65" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="82" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N1</text>
+  <path d="M65 82H445" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="445" y="47" width="240" height="83" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="565" y="69" text-anchor="middle" fill="#00645d" font-size="17" font-weight="700">MOVE</text>
+  <path d="M685 82H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="565" y="92" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">IN = 0</text>
+  <text x="565" y="114" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">OUT = Votes</text>
+  <rect x="13" y="185" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="202" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N2</text>
+  <path d="M65 202H246" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246 192V212 M264 192V212" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="255" y="183" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">A</text>
+  <path d="M264 202H445" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="445" y="167" width="240" height="105" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="565" y="189" text-anchor="middle" fill="#00645d" font-size="17" font-weight="700">ADD</text>
+  <path d="M685 202H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="565" y="212" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">IN1 = Votes</text>
+  <text x="565" y="234" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">IN2 = 1</text>
+  <text x="565" y="256" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">OUT = Votes</text>
+  <rect x="13" y="327" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="344" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N3</text>
+  <path d="M65 344H246" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246 334V354 M264 334V354" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="255" y="325" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">B</text>
+  <path d="M264 344H445" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="445" y="309" width="240" height="105" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="565" y="331" text-anchor="middle" fill="#00645d" font-size="17" font-weight="700">ADD</text>
+  <path d="M685 344H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="565" y="354" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">IN1 = Votes</text>
+  <text x="565" y="376" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">IN2 = 1</text>
+  <text x="565" y="398" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">OUT = Votes</text>
+  <rect x="13" y="469" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="486" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N4</text>
+  <path d="M65 486H246" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246 476V496 M264 476V496" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="255" y="467" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">C</text>
+  <path d="M264 486H445" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="445" y="451" width="240" height="105" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="565" y="473" text-anchor="middle" fill="#00645d" font-size="17" font-weight="700">ADD</text>
+  <path d="M685 486H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="565" y="496" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">IN1 = Votes</text>
+  <text x="565" y="518" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">IN2 = 1</text>
+  <text x="565" y="540" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">OUT = Votes</text>
+  <rect x="13" y="611" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="628" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N5</text>
+  <path d="M65 628H156.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="156.5" y="616" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="189.5" y="633" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt;= 1</text>
+  <text x="189.5" y="609" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">M</text>
+  <path d="M222.5 628H405.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="405.5" y="616" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="438.5" y="633" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&lt;= 3</text>
+  <text x="438.5" y="609" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">M</text>
+  <path d="M471.5 628H563" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M563 628H614" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M614 628H627" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M635 617 Q620 628 635 639 M649 617 Q664 628 649 639" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M657 628H670" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="642" y="609" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">ConfigOK</text>
+  <path d="M670 628H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="683" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="700" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N6</text>
+  <path d="M65 700H182" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 690V710 M200 690V710" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="191" y="681" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">ConfigOK</text>
+  <path d="M200 700H416" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="416" y="688" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="449" y="705" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt;= M</text>
+  <text x="449" y="681" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Votes</text>
+  <path d="M482 700H581" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M581 700H623" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M623 700H636" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M644 689 Q629 700 644 711 M658 689 Q673 700 658 711" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M666 700H679" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="651" y="681" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Pass</text>
+  <path d="M679 700H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

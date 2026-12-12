@@ -2,13 +2,16 @@
 from .svg import escape, h, line, node, path, rect, teal, text
 
 def contact(x, y, token):
-    if token.startswith("="):
-        variable, value = token[1:].split()
+    operator = next((op for op in (">=", "<=", "<>", "=", "<", ">")
+                     if token.startswith(op)), None)
+    if operator:
+        variable, value = token[len(operator):].split()
+        radius = max(33, 6 * (len(operator) + len(value) + 2))
         return [
-            rect(x-33, y-12, 66, 24, "#eef5f5", line),
-            text(x, y+5, f"= {value}", 14, color=teal, weight=700),
+            rect(x-radius, y-12, 2*radius, 24, "#eef5f5", line),
+            text(x, y+5, f"{operator} {value}", 14, color=teal, weight=700),
             text(x, y-19, variable, 15),
-        ], 33
+        ], radius
     negated = token.startswith("!")
     result = [
         path(f"M{x-9:g} {y-10:g}V{y+10:g} M{x+9:g} {y-10:g}V{y+10:g}"),

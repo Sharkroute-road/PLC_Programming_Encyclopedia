@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 324" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 023 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="322" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 023 · 래더 회로</text>
+  <path d="M65 42 V311 M721 42 V311" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="65" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="82" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N1</text>
+  <path d="M65 82H168" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 72V92 M186 72V92" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="177" y="63" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">OkA</text>
+  <path d="M186 82H381" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="381" y="70" width="108" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="435" y="87" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= NextId</text>
+  <text x="435" y="63" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">SeqA</text>
+  <path d="M489 82H581" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M581 82H623" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M623 82H636" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M644 71 Q629 82 644 93 M658 71 Q673 82 658 93" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M666 82H679" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="651" y="63" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">TakeA</text>
+  <path d="M679 82H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="137" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="154" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N2</text>
+  <path d="M65 154H130.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130.667 144V164 M148.667 144V164" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="139.667" y="135" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">OkB</text>
+  <path d="M148.667 154H280" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280 144V164 M298 144V164" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="289" y="135" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">TakeA</text>
+  <path d="M277 167L301 141" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M298 154H418.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="418.333" y="142" width="108" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="472.333" y="159" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= NextId</text>
+  <text x="472.333" y="135" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">SeqB</text>
+  <path d="M526.333 154H581" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M581 154H623" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M623 154H636" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M644 143 Q629 154 644 165 M658 143 Q673 154 658 165" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M666 154H679" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="651" y="135" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">TakeB</text>
+  <path d="M679 154H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="209" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="226" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N3</text>
+  <path d="M65 226H107" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M107 226V288 M547 226V288" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="107" cy="226" r="3.2" fill="#142c3a"/>
+  <circle cx="547" cy="226" r="3.2" fill="#142c3a"/>
+  <path d="M547 226H579" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M107 226H318" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M318 216V236 M336 216V236" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="327" y="207" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">TakeA</text>
+  <path d="M336 226H547" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M107 288H318" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M318 278V298 M336 278V298" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="327" y="269" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">TakeB</text>
+  <path d="M336 288H547" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579 226H622" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M622 226H635" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M643 215 Q628 226 643 237 M657 215 Q672 226 657 237" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M665 226H678" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="650" y="207" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Advance</text>
+  <path d="M678 226H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

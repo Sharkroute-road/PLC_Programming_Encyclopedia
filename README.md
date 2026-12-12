@@ -44,6 +44,7 @@ IEC 61131-3의 LD(Ladder Diagram)와 ST(Structured Text)를 중심으로 다룹�
 | 09 | [검색 및 정렬 알고리즘](manual/part-09/README.md) | 키 검색 → 배열 정렬 → 스캔 분할 | 27 | [PDF](manual/part-09/part-09.pdf) |
 | 10 | [순차제어 및 상태 머신](manual/part-10/README.md) | 단계 전이 → 병렬 작업 → 중단과 복구 | 48 | [PDF](manual/part-10/part-10.pdf) |
 | 11 | [인터록, 고장 및 상태 감시](manual/part-11/README.md) | 운전 허가 → 고장 기록 → 진단과 복구 | 42 | [PDF](manual/part-11/part-11.pdf) |
+| 12 | [다수결, 이중화 및 신뢰성](manual/part-12/README.md) | 센서 투표 → 제어권 전환 → 장애 대응 | 27 | [PDF](manual/part-12/part-12.pdf) |
 
 [기존 PART 1–9 통합 편집본](manual/plc-programming-encyclopedia.pdf)은 이전 판입니다. 최신 지면은 위 단독 PDF와 [파트별 목차 구성 견본](manual/samples-v2/samples-v2.pdf)에서 확인할 수 있습니다.
 

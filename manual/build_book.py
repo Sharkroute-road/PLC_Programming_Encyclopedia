@@ -24,6 +24,7 @@ PART_META = {
     9: ("Search and Sorting Algorithms", "키 검색 → 배열 정렬 → 스캔 분할", None),
     10: ("Sequential Control and State Machines", "단계 전이 → 병렬 작업 → 중단과 복구", None),
     11: ("Interlocks, Faults and Monitoring", "운전 허가 → 고장 기록 → 진단과 복구", None),
+    12: ("Voting, Redundancy and Reliability", "센서 투표 → 제어권 전환 → 장애 대응", None),
 }
 PRACTICE_HEADING = re.compile(
     r"^#### (LD·ST 실습|LD·ST 예제|LD 회로|ST와 스캔 결과|LD·ST로 같은 동작 확인하기|ST로 지연된 값 읽기)$", re.M

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 262" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 013 · 래더 회로</title>
+  <rect x="1" y="1" width="758" height="260" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 013 · 래더 회로</text>
+  <path d="M65 42 V249 M721 42 V249" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="65" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="82" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N1</text>
+  <path d="M65 82H180.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180.5 72V92 M198.5 72V92" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="189.5" y="63" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">GrantA</text>
+  <path d="M198.5 82H429.5" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M429.5 72V92 M447.5 72V92" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="438.5" y="63" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">GrantB</text>
+  <path d="M447.5 82H563" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M563 82H614" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M614 82H627" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M635 71 Q620 82 635 93 M649 71 Q664 82 649 93" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M657 82H670" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="642" y="63" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Conflict</text>
+  <path d="M670 82H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="137" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="154" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N2</text>
+  <path d="M65 154H177" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M177 144V164 M195 144V164" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="186" y="135" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">GrantA</text>
+  <path d="M195 154H435" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M435 144V164 M453 144V164" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="444" y="135" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Conflict</text>
+  <path d="M432 167L456 141" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M453 154H581" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M581 154H623" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M623 154H636" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M644 143 Q629 154 644 165 M658 143 Q673 154 658 165" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M666 154H679" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="651" y="135" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">ReplyA</text>
+  <path d="M679 154H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="209" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="226" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N3</text>
+  <path d="M65 226H177" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M177 216V236 M195 216V236" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="186" y="207" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">GrantB</text>
+  <path d="M195 226H435" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M435 216V236 M453 216V236" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="444" y="207" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Conflict</text>
+  <path d="M432 239L456 213" fill="none" stroke="#00645d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M453 226H581" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M581 226H623" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M623 226H636" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M644 215 Q629 226 644 237 M658 215 Q673 226 658 237" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M666 226H679" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="651" y="207" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">ReplyB</text>
+  <path d="M679 226H721" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

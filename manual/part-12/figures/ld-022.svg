@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 262" role="img" aria-labelledby="title" font-family="Noto Sans CJK KR, sans-serif">
+  <title id="title">LD 022 · 래더 회로</title>
+  <rect x="1" y="1" width="864" height="260" rx="10" fill="#fff" stroke="#b8d3d0"/>
+  <text x="24" y="29" text-anchor="start" fill="#00645d" font-size="16" font-weight="700">LD 022 · 래더 회로</text>
+  <path d="M65 42 V249 M827 42 V249" fill="none" stroke="#32706b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="65" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="82" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N1</text>
+  <path d="M65 82H116" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 72V92 M134 72V92" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="125" y="63" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">Request</text>
+  <path d="M134 82H232" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M232 72V92 M250 72V92" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="241" y="63" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="500">LogOK</text>
+  <path d="M250 82H351" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="351" y="70" width="84" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="393" y="87" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= Term</text>
+  <text x="393" y="63" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">ReqTerm</text>
+  <path d="M435 82H546" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="546" y="70" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="579" y="87" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">&gt; 0</text>
+  <text x="579" y="63" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Candidate</text>
+  <path d="M612 82H669" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M669 82H720" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M720 82H733" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M741 71 Q726 82 741 93 M755 71 Q770 82 755 93" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M763 82H776" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="748" y="63" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Eligible</text>
+  <path d="M776 82H827" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="137" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="154" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N2</text>
+  <path d="M65 154H207" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M207 144V164 M225 144V164" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="216" y="135" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Eligible</text>
+  <path d="M225 154H485" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="485" y="142" width="66" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="518" y="159" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= 0</text>
+  <text x="518" y="135" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Voted</text>
+  <path d="M551 154H669" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M669 154H720" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M720 154H733" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M741 143 Q726 154 741 165 M755 143 Q770 154 755 165" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M763 154H776" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="748" y="135" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">SaveVote</text>
+  <path d="M776 154H827" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="209" width="43" height="24" rx="3" fill="#eaf5f2" stroke="none"/>
+  <text x="34" y="226" text-anchor="middle" fill="#00645d" font-size="13" font-weight="700">N3</text>
+  <path d="M65 226H141.667" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M141.667 216V236 M159.667 216V236" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150.667" y="207" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Eligible</text>
+  <path d="M159.667 226H319" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M319 216V236 M337 216V236" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="328" y="207" text-anchor="middle" fill="#142c3a" font-size="14" font-weight="500">Persisted</text>
+  <path d="M337 226H481.333" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="481.333" y="214" width="144" height="24" rx="3" fill="#eef5f5" stroke="#32706b"/>
+  <text x="553.333" y="231" text-anchor="middle" fill="#00645d" font-size="14" font-weight="700">= Candidate</text>
+  <text x="553.333" y="207" text-anchor="middle" fill="#142c3a" font-size="15" font-weight="500">Voted</text>
+  <path d="M625.333 226H687" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M687 226H729" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M729 226H742" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M750 215 Q735 226 750 237 M764 215 Q779 226 764 237" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M772 226H785" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="757" y="207" text-anchor="middle" fill="#142c3a" font-size="16" font-weight="700">Reply</text>
+  <path d="M785 226H827" fill="none" stroke="#142c3a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

@@ -495,33 +495,35 @@
 
 ### PART 12. 다수결, 이중화 및 신뢰성
 
-- [ ] `PLC-12-001` Majority Voting
-- [ ] `PLC-12-002` 1oo2 Voting
-- [ ] `PLC-12-003` 2oo2 Voting
-- [ ] `PLC-12-004` 2oo3 Voting
-- [ ] `PLC-12-005` M-out-of-N Voting
-- [ ] `PLC-12-006` Median Voting
-- [ ] `PLC-12-007` Weighted Voting
-- [ ] `PLC-12-008` Sensor Redundancy
-- [ ] `PLC-12-009` Sensor Disagreement Detection
-- [ ] `PLC-12-010` Primary / Standby
-- [ ] `PLC-12-011` Hot Standby
-- [ ] `PLC-12-012` Cold Standby
-- [ ] `PLC-12-013` Active / Passive
-- [ ] `PLC-12-014` Active / Active
-- [ ] `PLC-12-015` Failover
-- [ ] `PLC-12-016` Failback
-- [ ] `PLC-12-017` Heartbeat Arbitration
-- [ ] `PLC-12-018` Master Selection
-- [ ] `PLC-12-019` Priority Election
-- [ ] `PLC-12-020` Split Brain Prevention
-- [ ] `PLC-12-021` Quorum 개념
-- [ ] `PLC-12-022` Raft의 설계 개념을 PLC에 응용하는 사례
-- [ ] `PLC-12-023` Redundant Communication
-- [ ] `PLC-12-024` Redundant Data Validation
-- [ ] `PLC-12-025` Graceful Degradation
-- [ ] `PLC-12-026` Fault-tolerant Design
-- [ ] `PLC-12-027` Fail-safe Design
+[본문 및 그림](manual/part-12/README.md) · [A4 PDF](manual/part-12/part-12.pdf)
+
+- [x] `PLC-12-001` Majority Voting
+- [x] `PLC-12-002` 1oo2 Voting
+- [x] `PLC-12-003` 2oo2 Voting
+- [x] `PLC-12-004` 2oo3 Voting
+- [x] `PLC-12-005` M-out-of-N Voting
+- [x] `PLC-12-006` Median Voting
+- [x] `PLC-12-007` Weighted Voting
+- [x] `PLC-12-008` Sensor Redundancy
+- [x] `PLC-12-009` Sensor Disagreement Detection
+- [x] `PLC-12-010` Primary / Standby
+- [x] `PLC-12-011` Hot Standby
+- [x] `PLC-12-012` Cold Standby
+- [x] `PLC-12-013` Active / Passive
+- [x] `PLC-12-014` Active / Active
+- [x] `PLC-12-015` Failover
+- [x] `PLC-12-016` Failback
+- [x] `PLC-12-017` Heartbeat Arbitration
+- [x] `PLC-12-018` Master Selection
+- [x] `PLC-12-019` Priority Election
+- [x] `PLC-12-020` Split Brain Prevention
+- [x] `PLC-12-021` Quorum 개념
+- [x] `PLC-12-022` Raft의 설계 개념을 PLC에 응용하는 사례
+- [x] `PLC-12-023` Redundant Communication
+- [x] `PLC-12-024` Redundant Data Validation
+- [x] `PLC-12-025` Graceful Degradation
+- [x] `PLC-12-026` Fault-tolerant Design
+- [x] `PLC-12-027` Fail-safe Design
 
 ### PART 13. PLC 간 통신 및 핸드셰이크
 

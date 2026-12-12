@@ -18,6 +18,14 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class Workflow(unittest.TestCase):
+    def test_comparison_contacts(self):
+        for op in ("=", "<>", "<", "<=", ">", ">="):
+            with self.subTest(operator=op):
+                diagram = render("001", [{"pre": [f"{op}Votes M"], "coil": "Pass"}])
+                labels = list(ET.fromstring(diagram).itertext())
+                self.assertIn("Votes", labels)
+                self.assertIn(f"{op} M", labels)
+
     def test_template(self):
         with tempfile.TemporaryDirectory() as path:
             folder = Path(path) / "part-12"
