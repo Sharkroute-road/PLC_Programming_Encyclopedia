@@ -47,3 +47,7 @@ IEC 61131-3의 LD(Ladder Diagram)와 ST(Structured Text)를 중심으로 다룹�
 - [사전 기획 문서](Pre_Planning.md)에는 전체 수록 범위와 항목별 작성 양식이 있습니다.
 
 PDF 빌드에는 Python, Pandoc, Inkscape, XeLaTeX, Noto Sans CJK KR 및 Noto Sans Mono CJK KR 글꼴이 필요합니다. 각 파트의 원고가 준비되면 저장소 루트에서 `python3 manual/build_book.py --part 10`처럼 번호를 지정해 단독 PDF를 만듭니다. 여러 파트의 결과를 합칠 때 `python3 manual/build_book.py --combined`로 통합 편집본을 갱신합니다. 여러 페이지가 필요한 기술은 Markdown의 `<!-- 다음 페이지 -->`로 PDF의 다음 페이지 시작 위치를 지정합니다.
+
+## 제작 도구
+
+[작업 순서](AGENTS.md) · [원고 틀](standards/writing.md) · [래더와 도표](standards/ladder.md) · [ST 예제](standards/structured-text.md) · [빌드와 검증](standards/validation.md) · [개선 계획 및 측정 기록](Workflow_Improvements.md)

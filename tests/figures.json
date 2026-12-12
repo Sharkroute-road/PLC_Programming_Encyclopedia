@@ -1,0 +1,11 @@
+{
+  "ld-001": [
+    {"pre":["StopOK"], "branches":[["StartPB"],["RunCmd"]], "coil":"RunCmd"},
+    {"pre":["RunCmd","!Running"], "block":"TON", "instance":"Delay", "PT":"T#1s", "Q":"Late"},
+    {"pre":["Pulse"], "block":"CTU", "instance":"Count", "R":"Reset", "PV":"5", "CV":"Total", "Q":"Done"},
+    {"pre":["Done"], "block":"MOVE", "IN":"Total", "OUT":"Saved"},
+    {"pre":["Pulse"], "block":"ADD", "IN1":"Sum", "IN2":"1", "OUT":"Sum"}
+  ],
+  "timing":{"kind":"timing", "title":"상승 에지", "columns":["N","N+1","N+2"], "rows":[["Sensor",[0,1,1]],["Pulse",[0,1,0]]]},
+  "scan":{"kind":"table", "title":"스캔별 출력", "columns":["N","N+1","N+2"], "rows":[["Sensor",[0,1,1]],["Pulse",[0,1,0]]]}
+}

@@ -1,12 +1,13 @@
 """Build a standalone part or the combined PLC manual with Pandoc and XeLaTeX."""
 
 import argparse
+import hashlib
 from dataclasses import dataclass
 import os
 from pathlib import Path
 import re
 import subprocess
-from tempfile import TemporaryDirectory
+from tempfile import NamedTemporaryFile, TemporaryDirectory
 
 MANUAL = Path(__file__).resolve().parent
 SECTION = re.compile(r"^## \d+\. (.+)$", re.M)
@@ -197,7 +198,49 @@ def manuscript(parts):
     return "\n\n".join(pages) + "\n"
 
 
-def build(parts, output):
+def conversion_context(settings):
+    """Fingerprint the converter and installed fonts once per build."""
+    digest = hashlib.sha256()
+    digest.update(subprocess.check_output(["inkscape", "--version"], env=settings))
+    digest.update(repr(SVG_OPTIONS).encode())
+    fonts = subprocess.check_output(["fc-list", "--format=%{file}\\n"], text=True, env=settings)
+    for name in sorted(set(fonts.splitlines())):
+        digest.update(os.fsencode(name))
+        with open(name, "rb") as font:
+            for chunk in iter(lambda: font.read(1048576), b""):
+                digest.update(chunk)
+    return digest
+
+
+SVG_OPTIONS = ("--export-text-to-path",)
+
+
+def convert_svg(svg, target, settings, cache, context):
+    digest = context.copy()
+    digest.update(svg.read_bytes())
+    stored = cache / (digest.hexdigest() + ".pdf") if cache else None
+    if stored and stored.is_file():
+        data = stored.read_bytes()
+        if data.startswith(b"%PDF-") and data.rstrip().endswith(b"%%EOF"):
+            target.write_bytes(data)
+            return False
+    result = subprocess.run(
+        ["inkscape", str(svg), *SVG_OPTIONS, f"--export-filename={target}"],
+        env=settings, capture_output=True, text=True,
+    )
+    if result.returncode or not target.is_file():
+        raise RuntimeError(f"Inkscape could not convert {svg}:\n{result.stderr}")
+    if stored:
+        with NamedTemporaryFile(dir=cache, delete=False) as tmp:
+            tmp.write(target.read_bytes())
+        os.replace(tmp.name, stored)
+    return True
+
+
+def build(parts, output, cache=None):
+    converted = total = 0
+    if cache:
+        cache.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix="plc-manual-") as temp_dir:
         work = Path(temp_dir)
         (work / "manuscript.md").write_text(manuscript(parts), encoding="utf-8")
@@ -205,17 +248,16 @@ def build(parts, output):
             "XDG_CONFIG_HOME": str(work / "config"),
             "XDG_CACHE_HOME": str(work / "cache"),
         }
+        context = conversion_context(settings) if cache else hashlib.sha256()
         for part in parts:
+            # Convert only changed self-contained figures.
             figures = work / "figures" / f"{part.number:02d}"
             figures.mkdir(parents=True)
             for svg in sorted((part.directory / "figures").glob("*.svg")):
                 target = figures / svg.with_suffix(".pdf").name
-                result = subprocess.run(
-                    ["inkscape", str(svg), "--export-text-to-path", f"--export-filename={target}"],
-                    env=settings, capture_output=True, text=True,
-                )
-                if result.returncode:
-                    raise RuntimeError(f"Inkscape could not convert {svg}:\n{result.stderr}")
+                total += 1
+                converted += convert_svg(svg, target, settings, cache, context)
+        print(f"SVG converted={converted} reused={total-converted}", flush=True)
 
         candidate = work / "manual.pdf"
         subprocess.run(
@@ -244,6 +286,8 @@ def main():
     selection.add_argument("--part", type=int)
     selection.add_argument("--combined", action="store_true", help="Include parts with a manuscript and standalone PDF.")
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--cache-dir", type=Path, default=MANUAL.parent / ".plc-cache")
+    parser.add_argument("--no-cache", action="store_true")
     args = parser.parse_args()
 
     if args.combined:
@@ -259,7 +303,7 @@ def main():
         part = read_part(args.part)
         parts = [part]
         output = part.directory / f"part-{part.number:02d}.pdf"
-    build(parts, (args.output or output).resolve())
+    build(parts, (args.output or output).resolve(), None if args.no_cache else args.cache_dir)
 
 
 if __name__ == "__main__":
