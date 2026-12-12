@@ -1,0 +1,22 @@
+\lesson{PLC-04-001}{기본}{On-Delay Timer · TON}{켜짐 지연 타이머}{센서가 중간에 꺼지면 앞서 잰 시간은 어떻게 될까요?}{연속 시간}{03}
+\para{17}{64}{176}{검사대에 제품이 연속으로 300 ms 머무를 때만 준비 표시를 켜 봅시다. TON은 입력이 처음 켜진 순간부터 시간을 잽니다. 도중에 꺼지면 그동안 잰 시간을 지웁니다.}
+\band{83}{150}{mint}
+\atxt{23}{91}{sea}{\bfseries 100 ms마다 호출}\atxt{111}{91}{muted}{\sz{10}PT 설정 시간 = 300 ms}
+\fill[white] (48,97) rectangle (105,144);
+\foreach \i/\v in {0/0,1/100,2/200,3/300,4/0,5/0,6/100,7/200,8/300}{
+\draw[rulec,thin] (52+16*\i,106)--(52+16*\i,136);
+\midtxt{52+16*\i}{101}{ink}{\sz{9.5}\the\numexpr100*\i\relax}
+\midtxt{52+16*\i}{141}{ink}{\sz{9.5}\v}}
+\atxt{22}{101}{muted}{시간 ms}\atxt{22}{113}{sea}{Sensor}\atxt{22}{129}{rust}{Ready}\atxt{22}{141}{muted}{ET ms}
+\draw[sea,line width=1.4pt] (48,117)-|(52,109)-|(116,117)-|(132,109)--(187,109);
+\draw[rust,line width=1.4pt] (48,133)-|(100,125)-|(116,133)-|(180,125)--(187,125);
+\fill[rust] (100,125) circle (1.2) (180,125) circle (1.2);
+\para{17}{156}{176}{ET는 지금까지 흐른 시간입니다. 0 ms에 처음 켜졌다면 300 ms에 출력 Q가 1이 됩니다. 400 ms에 입력이 꺼지면 ET와 Q가 모두 0으로 돌아갑니다.}
+\tagline{177}{LD}{Sensor가 0일 때도 타이머를 호출합니다. Q가 준비 표시 Ready를 켭니다.}
+\rails{182}{204}\wire{193}\contact{55}{193}{Sensor}\ton{106}{193}{OnDelay}{300 ms}\coil{160}{193}{Ready}
+\codebox{209}{241}{OnDelay는 TON 인스턴스입니다. Sensor와 Ready는 BOOL입니다.}
+\st{222}{\comment{같은 타이머를 매 스캔 호출합니다.}}
+\st{230}{OnDelay(IN := Sensor, PT := \num{T\#300ms});}
+\st{237}{Ready := OnDelay.Q;}
+\tryit{200 ms에 잠깐 꺼진 뒤 300 ms부터 계속 켜지면 언제 준비될까요?}{600 ms입니다. 앞의 200 ms는 더하지 않습니다.}
+\finish

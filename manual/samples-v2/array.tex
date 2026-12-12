@@ -1,0 +1,29 @@
+\lesson{PLC-08-001}{응용}{Array Indexing}{배열 인덱싱}{채널 번호가 2인데 왜 세 번째 센서를 읽을까요?}{배열과 주소}{04}
+\para{17}{64}{176}{배열은 같은 종류의 값을 순서대로 담는 칸입니다. 각 칸의 번호를 인덱스라고 합니다. Sensors를 0부터 3까지 선언하면 첫 칸의 번호가 0이므로 세 번째 칸의 번호는 2입니다.}
+\band{84}{129}{mint}
+\atxt{22}{93}{sea}{\bfseries Sensors}\atxt{22}{106}{muted}{인덱스}\atxt{22}{118}{muted}{센서값}
+\foreach \x/\i/\v in {66/0/120,100/1/215,134/2/235,168/3/260}{
+\fill[white,rounded corners=1mm] (\x-15,100) rectangle (\x+15,124);
+\midtxt{\x}{106}{muted}{\mono [\i]}\midtxt{\x}{118}{ink}{\bfseries\sz{13}\v}}
+\draw[sea,line width=1.3pt,rounded corners=1mm] (119,100) rectangle (149,124);
+\atxt{85}{93}{sea}{\mono\bfseries Channel = 2}\draw[sea,-{Stealth}] (114,93)-|(134,99);
+\tagline{139}{LD}{먼저 범위를 검사합니다. Valid가 1일 때만 두 번째 줄에서 배열을 읽습니다.}
+\rails{145}{190}
+\foreach \y/\n in {152/1,169/2,186/3}{\wire{\y}\atxt{26}{\y-5}{muted}{\sz{9}N\n}}
+\foreach \x/\v in {63/≥ 0,111/≤ 3}{
+\filldraw[fill=white,draw=sea] (\x-19,147) rectangle (\x+19,157);
+\midtxt{\x}{152}{ink}{Channel \v}}
+\coil{163}{152}{Valid}
+\contact{63}{169}{Valid}\nc{63}{186}{Valid}
+\foreach \y/\v in {169/Sensors[Channel],186/0}{
+\filldraw[fill=white,draw=sea] (88,\y-5) rectangle (179,\y+5);
+\midtxt{133}{\y}{ink}{\mono MOVE \quad \v\ $\rightarrow$ Value}}
+\codebox{195}{241}{Channel과 Value는 INT, Valid는 BOOL, Sensors는 INT 배열입니다.}
+\st{207}{\comment{잘못된 번호로 배열에 접근하지 않습니다.}}
+\st{213}{Valid := (Channel >= \num{0}) \key{AND} (Channel <= \num{3});}
+\st{219}{\key{IF} Valid \key{THEN}}
+\st{225}{\quad Value := Sensors[Channel];}
+\st{231}{\key{ELSE} \quad Value := \num{0};}
+\st{237}{\key{END\_IF};}
+\tryit{Channel을 2에서 4로 바꾸면 235가 계속 표시될까요?}{4번 칸은 없습니다. Valid는 0, Value도 0입니다. 실제 측정값 0과는 Valid로 구별합니다.}
+\finish

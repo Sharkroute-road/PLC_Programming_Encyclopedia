@@ -1,0 +1,82 @@
+\documentclass[a4paper]{article}
+\usepackage[margin=0mm]{geometry}
+\usepackage{fontspec,tikz}
+\usetikzlibrary{arrows.meta}
+\setmainfont{Noto Sans CJK KR}
+\newfontfamily\mono{Noto Sans Mono CJK KR}
+\newfontfamily\serif{Noto Serif CJK KR}
+\XeTeXlinebreaklocale "ko"
+\pagestyle{empty}
+\definecolor{ink}{HTML}{183338}
+\definecolor{sea}{HTML}{00695E}
+\definecolor{mint}{HTML}{E4F2EB}
+\definecolor{muted}{HTML}{4E6564}
+\definecolor{rulec}{HTML}{B4CDC4}
+\definecolor{paper}{HTML}{FFFCF5}
+\definecolor{sand}{HTML}{FCE9CD}
+\definecolor{sun}{HTML}{FFBD63}
+\definecolor{rust}{HTML}{A43B10}
+\definecolor{kw}{HTML}{204D99}
+\definecolor{lit}{HTML}{7B3686}
+\newcommand{\sz}[1]{\fontsize{#1}{\fpeval{#1*1.48}}\selectfont}
+\newcommand{\atxt}[4]{\node[anchor=west,text=#3] at (#1,#2) {#4};}
+\newcommand{\midtxt}[4]{\node[text=#3] at (#1,#2) {#4};}
+\newcommand{\para}[4]{\node[anchor=north west,text width=#3mm,align=left,font=\sz{11.5}] at (#1,#2) {#4};}
+\newcommand{\band}[3]{\fill[#3,rounded corners=2mm] (17,#1) rectangle (193,#2);}
+\newcommand{\markplc}[3]{\begin{scope}[shift={(#1,#2)},scale=#3]
+\draw[ink,line width=1.2pt] (-7,1)--(-10,-2) (7,1)--(10,-3) (-3,5)--(-3,8) (3,5)--(3,8);
+\fill[ink] (-4.5,8) rectangle (-2,8.8) (2,8) rectangle (4.5,8.8);
+\filldraw[draw=ink,fill=sun,line width=1pt,rounded corners=1.5mm] (-7,-6) rectangle (7,6);
+\fill[ink,rounded corners=1mm] (-5.5,-4) rectangle (5.5,2);
+\fill[white] (-2,-1) circle (.8) (2,-1) circle (.8);
+\foreach \x in {-4,-2,0,2,4}{\fill[ink] (\x,4) circle (.5);}
+\end{scope}}
+\newcommand{\openpage}{\noindent\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,shift={(current page.north west)},inner sep=0,outer sep=0,text=ink,draw=ink,line width=.8pt,font=\sz{10.5}]}
+\newcommand{\finish}{\end{tikzpicture}\null\clearpage}
+\newcommand{\lesson}[7]{\openpage
+\fill[paper] (0,0) rectangle (210,297);
+\fill[sea] (17,0) rectangle (32,5);
+\atxt{17}{13}{sea}{\sz{9}\bfseries PLC PROGRAMMING \quad / \quad FIELD NOTES}
+\node[anchor=east,text=muted] at (193,13){\sz{9}\mono #1};
+\draw[rulec] (17,19)--(193,19);
+\atxt{17}{28}{sea}{\sz{10}\bfseries #2 \quad / \quad #3}
+\atxt{17}{41}{ink}{\sz{23}\bfseries #4}
+\atxt{17}{55}{sea}{\serif\sz{15}\bfseries #5}
+\markplc{182}{40}{.88}
+\draw[rulec] (17,278)--(193,278);
+\atxt{17}{285}{muted}{\sz{9}PLC 프로그래밍 기술 백과사전 \quad · \quad V2 견본 \quad / \quad #6}
+\node[anchor=east,text=sea] at (193,285){\sz{10}\bfseries #7};}
+\newcommand{\tagline}[3]{\atxt{17}{#1}{sea}{\sz{11}\bfseries #2}\atxt{40}{#1}{ink}{\sz{10.5}#3}}
+\newcommand{\tryit}[2]{\band{247}{272}{sand}
+\atxt{22}{254}{rust}{\bfseries 해 보기}\atxt{43}{254}{ink}{#1}
+\atxt{22}{265}{rust}{\bfseries 정답}\atxt{43}{265}{ink}{#2}}
+\newcommand{\codebox}[3]{\band{#1}{#2}{white}
+\draw[sea,line width=1.5pt] (17,#1)--(17,#2);
+\atxt{22}{#1+6}{sea}{\bfseries ST}
+\atxt{34}{#1+6}{muted}{\sz{10}#3}}
+\newcommand{\st}[2]{\atxt{23}{#1}{ink}{\mono\sz{10.5}#2}}
+\newcommand{\comment}[1]{{\color{sea}(* #1 *)}}
+\newcommand{\key}[1]{{\color{kw}\bfseries #1}}
+\newcommand{\num}[1]{{\color{rust}#1}}
+\newcommand{\contact}[3]{\fill[paper] (#1-3,#2-3) rectangle (#1+3,#2+3);
+\draw[line width=1.15pt] (#1-3,#2-3)--(#1-3,#2+3) (#1+3,#2-3)--(#1+3,#2+3);
+\midtxt{#1}{#2-7}{ink}{\mono #3}}
+\newcommand{\nc}[3]{\contact{#1}{#2}{#3}\draw[sea,line width=1.2pt] (#1-4,#2+4)--(#1+4,#2-4);}
+\newcommand{\coil}[3]{\fill[paper] (#1-4,#2-4) rectangle (#1+4,#2+4);
+\draw[line width=1.1pt] (#1-2,#2-4) .. controls (#1-5,#2-2) and (#1-5,#2+2) .. (#1-2,#2+4)
+ (#1+2,#2-4) .. controls (#1+5,#2-2) and (#1+5,#2+2) .. (#1+2,#2+4);
+\midtxt{#1}{#2-7}{sea}{\mono\bfseries #3}}
+\newcommand{\rails}[2]{\draw[sea,line width=1.6pt] (23,#1)--(23,#2) (187,#1)--(187,#2);}
+\newcommand{\wire}[1]{\draw (23,#1)--(187,#1);}
+\newcommand{\ton}[4]{\filldraw[fill=mint,draw=sea,rounded corners=1mm] (#1-24,#2-10) rectangle (#1+24,#2+10);
+\midtxt{#1}{#2-6}{sea}{\bfseries TON · #3}
+\atxt{#1-22}{#2}{ink}{\mono IN}\atxt{#1+18}{#2}{ink}{\mono Q}
+\midtxt{#1}{#2+5}{ink}{\mono PT = #4}}
+\begin{document}
+\input{cover}
+\input{scan}
+\input{latch}
+\input{timer}
+\input{array}
+\input{heartbeat}
+\end{document}

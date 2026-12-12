@@ -1,0 +1,18 @@
+\lesson{PLC-02-001}{기본}{Basic Latching Circuit}{기본 자기유지 회로}{시작 버튼을 놓아도 왜 램프가 계속 켜져 있을까요?}{접점과 코일}{02}
+\para{17}{64}{176}{자기유지는 직전 스캔의 출력 명령을 다시 조건으로 쓰는 방법입니다. 처음에는 시작 버튼으로 위쪽 길을 열고, 다음 스캔부터는 켜진 출력이 아래쪽 길을 열어 줍니다.}
+\tagline{88}{LD}{StopOK는 정지 요청이 없을 때 1입니다. 두 경로가 이 조건을 함께 씁니다.}
+\rails{95}{131}\wire{106}
+\draw[sea,line width=1pt] (74,106)--(74,125)--(136,125)--(136,106);
+\foreach \x in {74,136}{\fill[sea] (\x,106) circle (1);}
+\contact{47}{106}{StopOK}\contact{105}{106}{StartPB}\contact{105}{125}{RunCmd}\coil{162}{106}{RunCmd}
+\midtxt{162}{125}{sea}{\sz{9.5}이전 값으로 유지}
+\band{138}{194}{mint}
+\foreach \x/\v in {44/버튼 조작,88/StopOK,117/StartPB,147/이전 값,176/RunCmd}{\midtxt{\x}{145}{sea}{\bfseries\v}}
+\fill[white,rounded corners=1mm] (20,160) rectangle (190,170);
+\foreach \y/\t/\a/\b/\c/\d in {155/시작 누름/1/1/0/1,165/시작 놓음/1/0/1/1,175/정지 누름/0/0/1/0,185/정지 놓음/1/0/0/0}{
+\midtxt{44}{\y}{ink}{\t}\midtxt{88}{\y}{ink}{\a}\midtxt{117}{\y}{ink}{\b}\midtxt{147}{\y}{ink}{\c}\midtxt{176}{\y}{sea}{\bfseries\d}}
+\codebox{201}{236}{세 변수 모두 BOOL입니다. RunCmd의 초기값은 0입니다.}
+\st{217}{\comment{정지 요청은 시작과 유지 경로를 동시에 끊습니다.}}
+\st{227}{RunCmd := StopOK \key{AND} (StartPB \key{OR} RunCmd);}
+\tryit{시작과 정지 버튼을 함께 누르면 RunCmd는 얼마일까요?}{StopOK가 0이므로 결과도 0입니다. 시작을 계속 누른 채 정지를 놓으면 다시 켜집니다.}
+\finish
