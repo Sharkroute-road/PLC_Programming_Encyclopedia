@@ -1,23 +1,32 @@
-\openpage
-\fill[paper] (0,0) rectangle (210,297);
-\atxt{17}{17}{sea}{\sz{10}\bfseries PLC PROGRAMMING \quad / \quad CONTENTS}
-\draw[rulec] (17,25)--(193,25);
-\atxt{17}{44}{ink}{\sz{25}\bfseries 목차}
-\atxt{17}{61}{muted}{기술명이나 현장 증상으로 항목을 찾고, 해당 행을 눌러 본문으로 이동합니다.}
-\band{75}{89}{mint}
-\atxt{21}{82}{sea}{\bfseries 기술번호}
-\atxt{55}{82}{sea}{\bfseries 기술명}
-\atxt{115}{82}{sea}{\bfseries 현장 증상·용도}
-\midtxt{182}{82}{sea}{\bfseries 본문 쪽}
-\newcommand{\entry}[6]{
-\atxt{21}{#1}{muted}{\mono\sz{10}#2}
-\atxt{55}{#1-4}{ink}{\bfseries\sz{11.5}#3}
-\atxt{55}{#1+5}{sea}{\sz{9.5}#4}
-\atxt{115}{#1}{ink}{\sz{10.5}#5}
-\midtxt{182}{#1}{sea}{\bfseries #6}
-\draw[rulec] (17,#1+16)--(193,#1+16);}
+\front{PART INDEX}{전체 목차}
+\atxt{20}{73}{muted}{파트를 선택하면 해당 파트의 요약과 세부 목차가 열린다.}
+\newcommand{\entry}[5]{
+\draw[rulec] (20,#1-15)--(190,#1-15);
+\atxt{20}{#1-3}{sea}{\sz{10}\bfseries PART #2}
+\atxt{46}{#1-3}{ink}{\bfseries\sz{13}#3}
+\atxt{46}{#1+7}{muted}{\sz{10.5}#4}
+\node[anchor=east,text=sea] at (190,#1-3){\bfseries #5};}
 \input{entries}
-\atxt{17}{265}{muted}{\sz{10}기술번호의 가운데 두 자리는 파트 번호, 마지막 세 자리는 해당 파트 안의 항목 번호입니다.}
-\draw[rulec] (17,278)--(193,278);
-\atxt{17}{285}{muted}{\sz{9}PLC 프로그래밍 기술 백과사전 \quad · \quad V2 견본}
+\draw[rulec] (20,262)--(190,262);
 \finish
+\newcommand{\sectionpage}[9]{\openpage
+\fill[paper] (0,0) rectangle (210,297);
+\fill[mint] (0,0) rectangle (210,97);
+\fill[sea] (0,0) rectangle (7,97);
+\atxt{20}{18}{sea}{\bfseries 전체 목차}
+\atxt{20}{41}{sea}{\sz{14}\bfseries PART #1}
+\atxt{20}{60}{ink}{\sz{21}\bfseries #2}
+\atxt{20}{79}{sea}{\sz{11}#3}
+\markplc{178}{39}{1.2}
+\atxt{20}{119}{sea}{\sz{15}\bfseries 내용 요약}
+\para{20}{132}{169}{#4}
+\atxt{20}{183}{ink}{\sz{22}\bfseries 세부 목차}
+\draw[sea,line width=1.5pt] (20,196)--(45,196);
+\atxt{20}{211}{sea}{\sz{11}\bfseries #5}
+\atxt{20}{227}{sea}{\bfseries #6}
+\atxt{40}{227}{ink}{\sz{12}\bfseries #7}
+\node[anchor=east,text=ink] at (190,227){\bfseries #8};
+\draw[rulec] (20,239)--(190,239);
+\atxt{20}{285}{muted}{\sz{9}PLC 프로그래밍 기술 백과사전 \quad · \quad V2 견본}
+\node[anchor=east,text=sea] at (190,285){\bfseries #9};
+\finish}

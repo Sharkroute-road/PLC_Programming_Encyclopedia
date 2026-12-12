@@ -32,8 +32,8 @@ def smoke(work):
 
     build(count)
     source = part / "README.md"
-    source.write_text(source.read_text().replace("## 이 파트에서 배우는 것",
-                                                "## 이 파트에서 배우는 것\n\n실습 안내입니다.", 1))
+    source.write_text(source.read_text().replace("## 내용 요약",
+                                                "## 내용 요약\n\n실습 안내입니다.", 1))
     build(0)
     with (part / "figures/ld-001.svg").open("a") as figure:
         figure.write("\n<!-- changed -->\n")

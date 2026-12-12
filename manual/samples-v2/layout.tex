@@ -33,7 +33,7 @@
 \end{scope}}
 \newcommand{\openpage}{\noindent\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,shift={(current page.north west)},inner sep=0,outer sep=0,text=ink,draw=ink,line width=.8pt,font=\sz{10.5}]}
 \newcommand{\finish}{\end{tikzpicture}\null\clearpage}
-\newcommand{\lesson}[7]{\openpage
+\newcommand{\lesson}[6]{\openpage
 \fill[paper] (0,0) rectangle (210,297);
 \fill[sea] (17,0) rectangle (32,5);
 \atxt{17}{13}{sea}{\sz{9}\bfseries PLC PROGRAMMING \quad / \quad REFERENCE}
@@ -45,7 +45,7 @@
 \markplc{182}{40}{.88}
 \draw[rulec] (17,278)--(193,278);
 \atxt{17}{285}{muted}{\sz{9}PLC 프로그래밍 기술 백과사전 \quad · \quad V2 견본 \quad / \quad #6}
-\node[anchor=east,text=sea] at (193,285){\sz{10}\bfseries #7};}
+\node[anchor=east,text=sea] at (193,285){\sz{10}\bfseries \ifnum\value{page}<10 0\fi\thepage};}
 \newcommand{\tagline}[3]{\atxt{17}{#1}{sea}{\sz{11}\bfseries #2}\atxt{40}{#1}{ink}{\sz{10.5}#3}}
 \newcommand{\lookup}[2]{\band{247}{272}{sand}
 \atxt{22}{254}{rust}{\bfseries 적용}\atxt{43}{254}{ink}{#1}
@@ -76,9 +76,5 @@
 \input{cover}
 \input{summary}
 \input{contents}
-\input{scan}
-\input{latch}
-\input{timer}
-\input{array}
-\input{heartbeat}
+\input{chapters}
 \end{document}

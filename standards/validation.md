@@ -1,6 +1,6 @@
 # 제작과 검증
 
-Python 3.10 이상, Pandoc, XeLaTeX, Inkscape, Fontconfig(fc-list), Noto Sans CJK KR와 Noto Sans Mono CJK KR 글꼴이 필요하다. 검증에 사용하는 PyMuPDF는 가상환경에서 `python3 -m pip install -r tools/requirements.txt`로 설치한다.
+Python 3.10 이상, Pandoc, XeLaTeX, Inkscape, Fontconfig(fc-list), Noto Sans CJK KR와 Noto Sans Mono CJK KR 글꼴이 필요하다. 빌드와 검증에 사용하는 PyMuPDF는 가상환경에서 `python3 -m pip install -r tools/requirements.txt`로 설치한다.
 
 ## 단독 파트
 

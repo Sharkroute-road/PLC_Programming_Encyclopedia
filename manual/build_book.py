@@ -48,7 +48,7 @@ class Part:
         match = re.fullmatch(rf"# PART {number}\. (.+)", heading)
         if not match:
             raise ValueError(f"{directory}: README heading must identify PART {number}.")
-        overview, sections = body.split("## 이 파트에서 배우는 것\n\n", 1)
+        overview, sections = re.split(r"^## (?:내용 요약|이 파트에서 배우는 것)\n\n", body, maxsplit=1, flags=re.M)
         content, references = sections.split("## 제조사 문서 확인 지점\n\n", 1)
         guide, *raw_groups = SECTION.split(content)
         groups = []
@@ -84,9 +84,7 @@ def format_lesson(part, lesson_id, title, lesson):
     def practice_heading(match):
         heading = tex(match[1])
         if match[0].startswith("<!--"):
-            if match[1] == "LD 회로":
-                return rf"\circuitheading{{{lesson_id}\quad {tex(title)}}}"
-            return rf"\carryheading{{{lesson_id} \quad {tex(title)}}}{{{heading}}}"
+            return rf"\carryheading{{{heading}}}"
         return rf"\practiceheading{{{heading}}}"
 
     lesson = re.sub(
@@ -109,7 +107,7 @@ def format_lesson(part, lesson_id, title, lesson):
     return lesson.strip()
 
 
-def contents_page(part, groups, subtitle, ordinal, last):
+def contents_page(part, groups, subtitle, ordinal, last, combined):
     counts = [len(lessons) for _, lessons in groups]
     cut = min(range(1, len(counts)), key=lambda i: abs(sum(counts[:i]) - sum(counts[i:])), default=1)
     rows = []
@@ -122,7 +120,7 @@ def contents_page(part, groups, subtitle, ordinal, last):
     dense = max(sum(counts[:cut]), sum(counts[cut:])) > 17
     return [
         r"\clearpage\pagestyle{empty}",
-        rf"\pdfbookmark[0]{{{subtitle}}}{{contents-{part.number}-{ordinal}}}",
+        rf"\phantomsection\label{{detail-{part.number}-{ordinal}}}\pdfbookmark[{int(combined)}]{{{subtitle}}}{{contents-{part.number}-{ordinal}}}",
         rf"\frontheading{{PART {part.number}}}{{{subtitle}}}",
         "\\begin{multicols}{2}\n\\raggedcolumns\\setlength{\\parskip}{"
         + ("2pt}\\setlength{\\tocrowspace}{1.1mm}" if dense else "5pt}") + "\n"
@@ -144,11 +142,82 @@ def contents(part, combined):
         groups = groups[cut:]
         count -= length
     chunks.append(groups)
-    title = f"목차 · PART {part.number}" if combined else "목차"
-    pages = []
+    title = "세부 목차"
+    pages, targets = [], {}
     for index, groups in enumerate(chunks, 1):
         subtitle = f"{title} ({index}/{len(chunks)})" if len(chunks) > 1 else title
-        pages.extend(contents_page(part, groups, subtitle, index, index == len(chunks)))
+        pages.extend(contents_page(part, groups, subtitle, index, index == len(chunks), combined))
+        for _, lessons in groups:
+            for ident, *_ in lessons:
+                targets[ident] = f"detail-{part.number}-{index}"
+    return pages, targets
+
+
+def overview(parts):
+    """Top-level directory. Keep the individual lesson lists with their chapters."""
+    pages = [
+        r"\pdfbookmark[0]{내용 요약}{summary}",
+        r"\frontheading{PLC PROGRAMMING REFERENCE}{내용 요약}",
+        "PLC 프로그램에서 신호를 읽고 판단을 내리는 과정부터 통신 이상을 진단하는 방법까지 다룬다. "
+        "각 항목에서 현장 조건과 동작 원리를 확인하고 래더 회로(LD)와 구조화 텍스트(ST)를 비교할 수 있다.",
+        r"\lessonlabel{수록 범위}",
+        "각 파트의 첫머리에 적용 전제와 세부 목차가 있다. "
+        "동일한 명령도 CPU, 태스크 주기, 입출력 갱신 방식에 따라 실제 동작 시점이 달라질 수 있다.",
+        r"\lessonlabel{예제의 범위}",
+        "스캔 표는 예제에 표시한 조건에서의 예상값이다. 제조사 도구 컴파일과 장비 시험 여부는 파트별 안내를 확인한다.",
+        r"\clearpage\pdfbookmark[0]{매뉴얼 활용 방법}{usage}",
+        r"\frontheading{REFERENCE GUIDE}{매뉴얼 활용 방법}",
+        r"\lessonlabel{기술명을 아는 경우}",
+        "PDF 검색에서 한글명, 영문명 또는 기술번호를 입력한다. PLC-01-001은 PART 1의 첫 번째 기술이다. "
+        "책 뒤의 한글·영문 기술명 색인에서도 항목을 선택할 수 있다.",
+        r"\lessonlabel{증상으로 찾는 경우}",
+        "전체 목차의 주요 내용을 보고 파트를 선택한다. 파트 요약에서 전제와 용어를 확인한 뒤 "
+        "세부 목차의 기술명을 누르면 해당 본문이 열린다. 상단의 PART 번호를 누르면 해당 기술이 실린 목차로 돌아간다.",
+        r"\lessonlabel{회로와 코드 읽기}",
+        "LD의 네트워크를 위에서 아래로 읽고 ST에서 같은 변수의 대입 순서를 확인한다. "
+        "한 스캔 동안만 켜지는 신호와 여러 스캔 동안 유지되는 신호를 구분한다.",
+    ]
+    for start in range(0, len(parts), 11):
+        pages.extend([
+            rf"\clearpage\phantomsection\label{{directory-{start//11}}}\pdfbookmark[0]{{전체 목차}}{{directory-{start//11}}}",
+            r"\frontheading{PART INDEX}{전체 목차}",
+        ])
+        rows = []
+        for part in parts[start:start+11]:
+            strap = PART_META.get(part.number, ("", "", None))[1]
+            size = sum(len(group) for _, group in part.groups)
+            rows.append(rf"\partrow{{{part.number}}}{{{tex(part.title)}}}{{{tex(strap)}}}{{{size}}}")
+        pages.append(r"\begingroup\setlength{\parskip}{0pt}" + "\n" + "\n".join(rows) + r"\endgroup")
+    pages.append(r"\lessonlabel{부록}")
+    pages.append(r"\hyperref[lookup-1]{한글 기술명 색인}\qquad\hyperref[lookup-2]{영문 기술명 색인}")
+    return pages
+
+
+def summary(part, combined):
+    level = int(combined)
+    return [
+        rf"\clearpage\pagestyle{{empty}}\pdfbookmark[{level}]{{내용 요약}}{{summary-{part.number}}}",
+        rf"\frontheading{{PART {part.number} · {tex(part.title)}}}{{내용 요약}}",
+        part.guide, r"\lessonlabel{예제의 범위}", part.overview,
+    ]
+
+
+def indexes(parts):
+    """One entry per technique, with Korean and English lookup orders."""
+    records = [(key, title, english) for part in parts
+               for _, group in part.groups for key, title, english, _ in group]
+    pages = []
+    for field, heading in [(1, "한글 기술명 색인"), (2, "영문 기술명 색인")]:
+        pages.extend([
+            rf"\clearpage\pagestyle{{bookindex}}\phantomsection\label{{lookup-{field}}}\pdfbookmark[0]{{{heading}}}{{index-{field}}}",
+            rf"\frontheading{{APPENDIX}}{{{heading}}}",
+        ])
+        rows = []
+        for record in sorted(records, key=lambda item: item[field].casefold()):
+            key = record[0]
+            rows.append(rf"\indexrow{{{key}}}{{{tex(record[field])}}}")
+        pages.append("\\begin{multicols}{2}\n\\small\\raggedcolumns\\setlength{\\parskip}{5pt}\n"
+                     + "\n".join(rows) + "\n\\end{multicols}")
     return pages
 
 
@@ -158,21 +227,11 @@ def manuscript(parts):
     pages = [
         rf"\hypersetup{{pdftitle={{PLC 프로그래밍 기술 백과사전 · {suffix}}}}}",
         r"\pagenumbering{roman}",
-        r"\maincover",
-        r"\pdfbookmark[0]{내용 안내}{guide}",
-        r"\frontheading{읽기 전에}{내용 안내}",
+        rf"\maincover{{{suffix}}}",
     ]
     if combined:
-        for part in parts:
-            pages.extend([rf"\lessonlabel{{PART {part.number}. {tex(part.title)}}}", part.guide.split("\n\n", 1)[0]])
-        pages.extend([
-            r"\lessonlabel{예제의 범위}",
-            "스캔 흐름과 논리식은 예제 모델에서 검토했다. 제조사 개발 도구에서의 컴파일과 실제 PLC 실행은 미실행이다. 제조사별 설정과 기기 동작은 해당 파트 끝의 참고자료에서 확인한다.",
-        ])
-    else:
-        pages.extend([parts[0].guide, r"\lessonlabel{예제의 범위}", parts[0].overview])
-    for part in parts:
-        pages.extend(contents(part, combined))
+        pages.extend(overview(parts))
+        pages.append(r"\clearpage\pagenumbering{arabic}")
 
     for index, part in enumerate(parts):
         english, strap, first_line = PART_META.get(part.number, ("", "", None))
@@ -180,21 +239,32 @@ def manuscript(parts):
         cover_title = title
         if first_line:
             cover_title = title.replace(tex(first_line) + " ", tex(first_line) + r"\par ", 1)
-        pages.append(rf"\partcover{{{part.number}}}{{{title}}}{{{tex(english)}}}{{{tex(strap)}}}{{{cover_title}}}")
-        if index == 0:
-            pages.append(r"\pagenumbering{arabic}")
+        divider = rf"\partcover{{{part.number}}}{{{title}}}{{{tex(english)}}}{{{tex(strap)}}}{{{cover_title}}}"
+        if combined:
+            pages.append(divider)
+        pages.extend(summary(part, combined))
+        sections, targets = contents(part, combined)
+        pages.extend(sections)
+        if not combined:
+            pages.extend([divider, r"\pagenumbering{arabic}"])
+        pages.append(r"\clearpage\pagestyle{bookbody}")
+        directory = rf"\hyperref[directory-{index//11}]{{전체 목차}}\quad /\quad " if combined else ""
         for name, lessons in part.groups:
             for lesson_id, title, english_title, lesson in lessons:
-                pages.append(rf"\lessonheading{{{lesson_id}}}{{{tex(title)}}}{{{tex(english_title)}}}{{{tex(name)}}}")
+                page = r"\quad 1 / 2" if "<!-- 다음 페이지 -->" in lesson else ""
+                pages.append(rf"\clearpage\setnav{{{targets[lesson_id]}}}{{{part.number}}}{{{directory}}}")
+                pages.append(rf"\lessonheading{{{lesson_id}}}{{{tex(title)}}}{{{tex(english_title)}}}{{{tex(name)}}}{{{page}}}")
                 pages.append(format_lesson(part, lesson_id, title, lesson))
         reference_heading = "제조사 문서 및 참고자료"
         pages.extend([
             r"\clearpage\markboth{참고자료}{}",
-            rf"\phantomsection\label{{{part.reference_id}}}"
+            rf"\phantomsection\label{{{part.reference_id}}}",
             rf"\pdfbookmark[1]{{{reference_heading}}}{{{part.reference_id}}}",
             rf"\frontheading{{PART {part.number}}}{{{reference_heading}}}",
             part.references,
         ])
+    if combined:
+        pages.extend(indexes(parts))
     return "\n\n".join(pages) + "\n"
 
 
@@ -273,7 +343,18 @@ def build(parts, output, cache=None):
             ],
             check=True, cwd=work, env=settings,
         )
-        output.write_bytes(candidate.read_bytes())
+        # The CJK font shares a glyph for nonbreaking and keyboard hyphens.
+        # Preserve typography while allowing exact searches for PLC-xx-xxx IDs.
+        import fitz
+        with fitz.open(candidate) as document:
+            for font in {f[0] for page in document for f in page.get_fonts()}:
+                kind, ref = document.xref_get_key(font, "ToUnicode")
+                if kind == "xref":
+                    cmap = int(ref.split()[0])
+                    data = document.xref_stream(cmap)
+                    if b" <2011>" in data:
+                        document.update_stream(cmap, data.replace(b" <2011>", b" <002D>"))
+            output.write_bytes(document.tobytes(garbage=3, deflate=True))
 
 
 def read_part(number):

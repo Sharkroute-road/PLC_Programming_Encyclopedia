@@ -6,12 +6,12 @@
 \usepackage{tcolorbox}
 \usepackage{multicol}
 \usepackage{microtype}
-\definecolor{BookInk}{HTML}{292B28}
+\definecolor{BookInk}{HTML}{183338}
 \definecolor{BookMuted}{HTML}{535A50}
-\definecolor{BookTeal}{HTML}{315D50}
-\definecolor{BookPaper}{HTML}{F5ECD9}
-\definecolor{BookRule}{HTML}{D4C7AF}
-\definecolor{PageIvory}{HTML}{FFFCF6}
+\definecolor{BookTeal}{HTML}{00695E}
+\definecolor{BookPaper}{HTML}{FCE9CD}
+\definecolor{BookRule}{HTML}{B4CDC4}
+\definecolor{PageIvory}{HTML}{FFFCF5}
 \definecolor{CoverDark}{HTML}{102B36}
 \definecolor{CoverLight}{HTML}{B6E5DB}
 
@@ -31,9 +31,12 @@
 \AtBeginDocument{\pagecolor{PageIvory}\color{BookInk}}
 \AtBeginDocument{\hypersetup{linkcolor=BookTeal,urlcolor=BookTeal,pdfdisplaydoctitle=true}}
 
+\newcommand{\navlinks}{}
+\newcommand{\setnav}[3]{%
+  \renewcommand{\navlinks}{#3\hyperref[#1]{PART #2 세부 목차}}}
 \fancypagestyle{bookbody}{%
   \fancyhf{}%
-  \fancyhead[L]{\small\color{BookTeal}\bfseries PLC PROGRAMMING ENCYCLOPEDIA}%
+  \fancyhead[L]{\small\bfseries\navlinks}%
   \fancyhead[R]{\small\color{BookMuted}\nouppercase{\leftmark}}%
   \fancyfoot[R]{\small\color{BookTeal}\bfseries\thepage}%
   \renewcommand{\headrulewidth}{0.3pt}%
@@ -50,34 +53,32 @@
   \Needspace{3\baselineskip}\vspace{4pt}%
   {\fontsize{13}{18}\selectfont\bfseries\color{BookTeal}#1\par}\nopagebreak%
 }
-\newcommand{\lessonheading}[4]{%
-  \clearpage\markboth{#1\enspace #4}{}%
+\newcommand{\lessonheading}[5]{%
+  \clearpage\markboth{#1}{}%
+  \def\currenttitle{#2}\def\currentenglish{#3}%
+  \begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,shift={(current page.north east)}]
+  \markplc{-31}{39}{.74}\end{tikzpicture}%
   \phantomsection\label{#1}\pdfbookmark[1]{#2}{bookmark-#1}%
-  \eyebrow{\texttt{#1}\enspace\textbar\enspace #4}%
-  {\fontsize{24}{29}\selectfont\bfseries #2\par}%
-  {\normalsize\color{BookMuted}#3\par}%
+  \eyebrow{#4\enspace /\enspace #3 #5}%
+  {\rightskip=18mm\fontsize{22}{27}\selectfont\bfseries #2\par}%
+
   {\color{BookRule}\rule{\linewidth}{0.8pt}}\par%
 }
 \newcommand{\practiceheading}[1]{\Needspace{7\baselineskip}\lessonlabel{#1}}
-\newcommand{\carryheading}[2]{%
-  \clearpage\eyebrow{#1}\vspace{2mm}%
-  {\fontsize{25}{33}\selectfont\bfseries #2\par}%
-  {\color{BookRule}\rule{\linewidth}{1pt}}\par\vspace{2mm}%
+\newcommand{\carryheading}[1]{%
+  \clearpage\eyebrow{\currentenglish\quad 2 / 2}%
+  {\fontsize{21}{25}\selectfont\bfseries \currenttitle\quad
+    {\small\color{BookTeal}#1}\par}%
+  {\color{BookRule}\rule{\linewidth}{.8pt}}\par%
 }
-\newcommand{\circuitheading}[1]{%
-  \clearpage
-  {\large\bfseries #1\quad\textcolor{BookTeal}{LD 회로}\par}%
-  {\color{BookRule}\rule{\linewidth}{0.8pt}}\par%
-}
-
 \newtcolorbox{booknote}{%
-  colback=BookPaper,colframe=BookTeal,boxrule=0pt,leftrule=1.2pt,arc=0mm,
+  colback=BookPaper,colframe=rust,boxrule=0pt,leftrule=1.2pt,arc=1mm,
   left=3mm,right=3mm,top=2mm,bottom=2mm,before skip=6pt,after skip=3pt%
 }
-\newcommand{\rememberpoint}[1]{\begin{booknote}\textbf{기억할 점}\quad #1\end{booknote}}
+\newcommand{\rememberpoint}[1]{\begin{booknote}\textbf{참고}\quad #1\end{booknote}}
 \newcommand{\bookpanel}[3]{%
   \par\noindent\begin{minipage}{\linewidth}%
-  \includegraphics[width=\linewidth]{#1}\par\vspace{3pt}%
+  \centering\includegraphics[width=\linewidth,height=200mm,keepaspectratio]{#1}\par\raggedright\vspace{3pt}%
   {\small\color{BookMuted}\textbf{#2.} #3\par}%
   \end{minipage}\par%
 }
@@ -93,35 +94,64 @@
   \vspace{1mm}%
 }
 
-\newcommand{\maincover}{%
+\definecolor{ink}{HTML}{183338}
+\definecolor{sea}{HTML}{00695E}
+\definecolor{mint}{HTML}{E4F2EB}
+\definecolor{muted}{HTML}{4E6564}
+\definecolor{rulec}{HTML}{B4CDC4}
+\definecolor{paper}{HTML}{FFFCF5}
+\definecolor{sand}{HTML}{FCE9CD}
+\definecolor{sun}{HTML}{FFBD63}
+\definecolor{rust}{HTML}{A43B10}
+\definecolor{kw}{HTML}{204D99}
+\definecolor{lit}{HTML}{7B3686}
+\newcommand{\sz}[1]{\fontsize{#1}{\fpeval{#1*1.48}}\selectfont}
+\newcommand{\atxt}[4]{\node[anchor=west,text=#3] at (#1,#2) {#4};}
+\newcommand{\midtxt}[4]{\node[text=#3] at (#1,#2) {#4};}
+\newcommand{\para}[4]{\node[anchor=north west,text width=#3mm,align=left,font=\sz{11.5}] at (#1,#2) {#4};}
+\newcommand{\band}[3]{\fill[#3,rounded corners=2mm] (17,#1) rectangle (193,#2);}
+\newcommand{\markplc}[3]{\begin{scope}[shift={(#1,#2)},scale=#3]
+\draw[ink,line width=1.2pt] (-7,1)--(-10,-2) (7,1)--(10,-3) (-3,5)--(-3,8) (3,5)--(3,8);
+\fill[ink] (-4.5,8) rectangle (-2,8.8) (2,8) rectangle (4.5,8.8);
+\filldraw[draw=ink,fill=sun,line width=1pt,rounded corners=1.5mm] (-7,-6) rectangle (7,6);
+\fill[ink,rounded corners=1mm] (-5.5,-4) rectangle (5.5,2);
+\fill[white] (-2,-1) circle (.8) (2,-1) circle (.8);
+\foreach \x in {-4,-2,0,2,4}{\fill[ink] (\x,4) circle (.5);}
+\end{scope}}
+
+\newcommand{\maincover}[1]{%
   \thispagestyle{empty}\pdfbookmark[0]{표지}{main-cover}%
-  \begin{tikzpicture}[remember picture,overlay]
-    \fill[CoverDark] (current page.south west) rectangle (current page.north east);
-    \draw[CoverLight,line width=1.1pt]
-      ([xshift=23mm,yshift=70mm]current page.south west)
-        -- ++(22mm,0) -- ++(0,20mm) -- ++(42mm,0)
-        -- ++(0,-20mm) -- ++(38mm,0) -- ++(0,29mm) -- ++(61mm,0);
-    \draw[CoverLight!45!CoverDark,line width=0.7pt]
-      ([xshift=23mm,yshift=56mm]current page.south west)
-        -- ++(33mm,0) -- ++(0,17mm) -- ++(54mm,0)
-        -- ++(0,-17mm) -- ++(76mm,0);
-    \foreach \x/\y in {23/70,87/90,125/70,186/99,23/56,110/73,186/56}
-      \fill[CoverLight] ([xshift=\x mm,yshift=\y mm]current page.south west) circle (1.3mm);
-    \node[anchor=south west,text=CoverLight,font=\small\bfseries]
-      at ([xshift=23mm,yshift=30mm]current page.south west)
-      {IEC 61131-3 \quad\textbar\quad LD \& ST};
-  \end{tikzpicture}\par
-  \vspace*{27mm}
-  {\large\bfseries\color{CoverLight}산업자동화 실무 매뉴얼\par}\vspace{10mm}
-  {\fontsize{42}{49}\selectfont\bfseries\color{white} PLC 프로그래밍\par 기술 백과사전\par}
-  \vspace{6mm}
-  {\large\color{CoverLight}PLC LD \& ST Programming Techniques Encyclopedia\par}
-  \clearpage
+  \begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,shift={(current page.north west)},inner sep=0,outer sep=0,text=ink,draw=ink,line width=.8pt]
+
+\fill[ink] (0,0) rectangle (210,297);
+
+\atxt{18}{18}{sun}{\sz{11}\bfseries PLC \quad / \quad REFERENCE}
+\node[anchor=east,text=white] at (192,18){\sz{10}#1};
+\draw[sea!55!white] (18,26)--(192,26);
+\atxt{17}{73}{white}{\sz{36}\bfseries PLC 프로그래밍}
+\atxt{17}{98}{white}{\sz{36}\bfseries 기술 백과사전}
+\atxt{18}{122}{sun}{\bfseries\sz{14}산업자동화 현장을 위한 LD·ST 실무 매뉴얼}
+\begin{scope}[shift={(0,83)}]
+\draw[white!55!sea,line width=1.3pt] (18,118)--(47,118)--(47,106)--(75,106)--(75,118)--(103,118)--(103,106)--(131,106)--(131,118)--(192,118);
+\foreach \x in {18,47,75,103,131,192}{\fill[sun] (\x,118) circle (1.1);}
+\fill[sea,rounded corners=5mm] (17,135) rectangle (193,147);
+\foreach \i in {0,...,15}{\draw[white,line width=.9pt] (25+10.6*\i,141) circle (3.7);\fill[white] (25+10.6*\i,141) circle (.75);}
+\foreach \x in {42,94}{\fill[sand] (\x,121) rectangle (\x+19,135);\fill[sun] (\x+7,121) rectangle (\x+12,127);}
+\markplc{159}{114}{2.4}
+\end{scope}
+\draw[sea!55!white] (18,257)--(192,257);
+\atxt{18}{271}{white}{\sz{11}\bfseries PLC PROGRAMMING TECHNIQUES ENCYCLOPEDIA}
+\atxt{18}{282}{sun}{\sz{10}Ladder Diagram \quad / \quad Structured Text}
+
+  \end{tikzpicture}\null\clearpage
 }
+\newcommand{\partrow}[4]{%
+  \noindent\hyperref[part-#1]{\makebox[22mm][l]{\bfseries PART #1}\textbf{#2}}\hfill\pageref*{part-#1}\par
+  {\small\color{BookMuted}\hspace*{22mm}#3\hfill #4개 항목\par}\vspace{2.5mm}}
 \newcommand{\partcover}[5]{%
-  \clearpage\thispagestyle{empty}\pdfbookmark[0]{PART #1. #2}{part-cover-#1}%
+  \clearpage\thispagestyle{empty}\phantomsection\label{part-#1}\pdfbookmark[0]{PART #1. #2}{part-cover-#1}%
   \begin{tikzpicture}[remember picture,overlay]
-    \fill[BookPaper] (current page.south west) rectangle (current page.north east);
+    \fill[mint] (current page.south west) rectangle (current page.north east);
     \fill[BookTeal] (current page.south west)
       rectangle ([xshift=9mm]current page.north west);
     \draw[BookRule,line width=1pt] ([xshift=22mm,yshift=60mm]current page.south west)
@@ -129,10 +159,26 @@
     \foreach \x in {22,77,132,188}
       \fill[BookTeal] ([xshift=\x mm,yshift=60mm]current page.south west) circle (1.2mm);
   \end{tikzpicture}\par
+  \begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,shift={(current page.north west)}]
+    \markplc{161}{214}{1.9}
+  \end{tikzpicture}\par
   \vspace*{28mm}
   {\fontsize{18}{23}\selectfont\color{BookTeal}\bfseries PART #1\par}\vspace{9mm}
   {\fontsize{36}{46}\selectfont\bfseries #5\par}\vspace{5mm}
   {\large\color{BookTeal}#3\par}\vspace{15mm}
   {\large #4\par}
   \clearpage\pagestyle{bookbody}
+}
+
+\fancypagestyle{bookindex}{%
+  \fancyhf{}%
+  \fancyfoot[L]{\small\hyperref[directory-0]{전체 목차}}%
+  \fancyfoot[R]{\small\color{BookTeal}\bfseries\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+\newcommand{\indexrow}[2]{%
+  \noindent\begin{minipage}{\linewidth}
+  \raggedright\hyperref[#1]{#2}\par
+  {\footnotesize\color{BookMuted}\texttt{#1}\hfill\pageref*{#1}}%
+  \end{minipage}\par
 }

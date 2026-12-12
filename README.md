@@ -27,30 +27,34 @@ IEC 61131-3의 LD(Ladder Diagram)와 ST(Structured Text)를 중심으로 다룹�
 - 스캔별 입력, 내부 상태, 출력을 표나 타이밍 차트로 보여줍니다. 필요한 경우 비정상 입력 순서, 전원 재투입, 통신 단절 등에서의 동작도 검토합니다.
 - IEC 표준, PLCopen 지침, 제조사 공식 매뉴얼을 근거로 표준 문법과 제조사별 구현을 구분합니다. 컴파일 여부, 실제 PLC에서의 실행 검증 여부, 제조사별 호환성 확인 상태를 각각 기록합니다. 실행 시간과 메모리 사용량은 실측값과 이론적 비교를 구분합니다.
 
-## 매뉴얼 및 진행 상황
+## 전체 목차
 
-매뉴얼은 `manual/part-XX/`에 파트별로 구성합니다. 각 폴더의 `README.md`에서 본문을 바로 읽을 수 있으며, 그림 원본은 `figures/`에 있습니다.
+파트를 선택한 뒤 단독 PDF의 세부 목차에서 기술명을 누르면 본문으로 이동합니다. 본문 상단의 **PART 세부 목차**를 누르면 해당 기술이 실린 목차 쪽으로 돌아갑니다. 기술번호로도 검색할 수 있습니다.
 
-- **PART 1. PLC 스캔 및 실행 구조** · [본문](manual/part-01/README.md) · [PDF](manual/part-01/part-01.pdf)
-- **PART 2. 래더 논리회로 및 접점 조합 테크닉** · [본문](manual/part-02/README.md) · [PDF](manual/part-02/part-02.pdf)
-- **PART 3. 에지 검출 및 신호 처리** · [본문](manual/part-03/README.md) · [PDF](manual/part-03/part-03.pdf)
-- **PART 4. 타이머 및 시간 제어 테크닉** · [본문](manual/part-04/README.md) · [PDF](manual/part-04/part-04.pdf)
-- **PART 5. 카운터 및 숫자 처리** · [본문](manual/part-05/README.md) · [PDF](manual/part-05/part-05.pdf)
-- **PART 6. 비트 연산 및 비트 조작** · [본문](manual/part-06/README.md) · [PDF](manual/part-06/part-06.pdf)
-- **PART 7. 수학 및 데이터 연산 최적화** · [본문](manual/part-07/README.md) · [PDF](manual/part-07/part-07.pdf)
-- **PART 8. 배열, 데이터 구조 및 메모리 관리** · [본문](manual/part-08/README.md) · [PDF](manual/part-08/part-08.pdf)
-- **PART 9. 검색 및 정렬 알고리즘** · [본문](manual/part-09/README.md) · [PDF](manual/part-09/part-09.pdf)
-- **PART 10. 순차제어 및 상태 머신** · [본문](manual/part-10/README.md) · [PDF](manual/part-10/part-10.pdf)
-- **PART 11. 인터록, 고장 및 상태 감시** · [본문](manual/part-11/README.md) · [PDF](manual/part-11/part-11.pdf)
-- [PART 1–9 통합 편집본 PDF](manual/plc-programming-encyclopedia.pdf)
+| PART | 분류 | 주요 내용 | 기술 수 | 파일 |
+|---|---|---|---:|---|
+| 01 | [PLC 스캔 및 실행 구조](manual/part-01/README.md) | 입력 읽기 → 로직 계산 → 출력 전달 | 30 | [PDF](manual/part-01/part-01.pdf) |
+| 02 | [래더 논리회로 및 접점 조합 테크닉](manual/part-02/README.md) | 상태 유지 → 접점 조합 → 논리 최적화 | 39 | [PDF](manual/part-02/part-02.pdf) |
+| 03 | [에지 검출 및 신호 처리](manual/part-03/README.md) | 에지 검출 → 펄스 처리 → 신호 진단 | 31 | [PDF](manual/part-03/part-03.pdf) |
+| 04 | [타이머 및 시간 제어 테크닉](manual/part-04/README.md) | 시간 측정 → 반복 파형 → 시간 감시 | 33 | [PDF](manual/part-04/part-04.pdf) |
+| 05 | [카운터 및 숫자 처리](manual/part-05/README.md) | 사건 계수 → 숫자 표현 → 생산 집계 | 28 | [PDF](manual/part-05/part-05.pdf) |
+| 06 | [비트 연산 및 비트 조작](manual/part-06/README.md) | 비트 마스크 → 상태 변화 → 데이터 변환 | 61 | [PDF](manual/part-06/part-06.pdf) |
+| 07 | [수학 및 데이터 연산 최적화](manual/part-07/README.md) | 범위 제한 → 반복 계산 → 누적 통계 | 38 | [PDF](manual/part-07/part-07.pdf) |
+| 08 | [배열, 데이터 구조 및 메모리 관리](manual/part-08/README.md) | 배열 주소 → 버퍼 순서 → 메모리 관리 | 44 | [PDF](manual/part-08/part-08.pdf) |
+| 09 | [검색 및 정렬 알고리즘](manual/part-09/README.md) | 키 검색 → 배열 정렬 → 스캔 분할 | 27 | [PDF](manual/part-09/part-09.pdf) |
+| 10 | [순차제어 및 상태 머신](manual/part-10/README.md) | 단계 전이 → 병렬 작업 → 중단과 복구 | 48 | [PDF](manual/part-10/part-10.pdf) |
+| 11 | [인터록, 고장 및 상태 감시](manual/part-11/README.md) | 운전 허가 → 고장 기록 → 진단과 복구 | 42 | [PDF](manual/part-11/part-11.pdf) |
+
+[기존 PART 1–9 통합 편집본](manual/plc-programming-encyclopedia.pdf)은 이전 판입니다. 최신 지면은 위 단독 PDF와 [파트별 목차 구성 견본](manual/samples-v2/samples-v2.pdf)에서 확인할 수 있습니다.
+
 - [Runbook](Runbook.md)에서 기술별 작성 진행 상황을 확인할 수 있습니다.
 - [사전 기획 문서](Pre_Planning.md)에는 전체 수록 범위와 항목별 작성 양식이 있습니다.
 
-PDF 빌드에는 Python, Pandoc, Inkscape, XeLaTeX, Noto Sans CJK KR 및 Noto Sans Mono CJK KR 글꼴이 필요합니다. 각 파트의 원고가 준비되면 저장소 루트에서 `python3 manual/build_book.py --part 10`처럼 번호를 지정해 단독 PDF를 만듭니다. 여러 파트의 결과를 합칠 때 `python3 manual/build_book.py --combined`로 통합 편집본을 갱신합니다. 여러 페이지가 필요한 기술은 Markdown의 `<!-- 다음 페이지 -->`로 PDF의 다음 페이지 시작 위치를 지정합니다.
+PDF 빌드에는 Python과 PyMuPDF, Pandoc, Inkscape, XeLaTeX, Noto Sans CJK KR 및 Noto Sans Mono CJK KR 글꼴이 필요합니다. 각 파트의 원고가 준비되면 저장소 루트에서 `python3 manual/build_book.py --part 10`처럼 번호를 지정해 단독 PDF를 만듭니다. 여러 파트의 결과를 합칠 때 `python3 manual/build_book.py --combined`로 통합 편집본을 갱신합니다. 여러 페이지가 필요한 기술은 Markdown의 `<!-- 다음 페이지 -->`로 PDF의 다음 페이지 시작 위치를 지정합니다.
 
 ## 편집 견본
 
-[매뉴얼 V2 견본 5개 · 9쪽](manual/samples-v2/samples-v2.pdf) · [기술별 PDF와 지면 원본](manual/samples-v2/README.md)
+[매뉴얼 V2 견본 5개 · 15쪽](manual/samples-v2/samples-v2.pdf) · [기술별 PDF와 지면 원본](manual/samples-v2/README.md)
 
 ## 제작 도구
 

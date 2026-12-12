@@ -12,7 +12,7 @@ def draft(number, runbook):
     if not match or not entries or len(set(k for k, _ in entries)) != len(entries):
         raise ValueError("Check Runbook part number and unique lesson IDs")
     parts = [f"# PART {number}. {match[1]}", "TODO 적용 전제와 검증 범위",
-             "## 이 파트에서 배우는 것", "TODO 수록 범위와 현장 증상별 참조 ID",
+             "## 내용 요약", "TODO 수록 범위와 현장 증상별 참조 ID",
              "ST 함수 블록은 예제별로 Demo 인스턴스를 선언하고 매 스캔 한 번 호출한다. "
              "호출 후 Demo의 출력 필드에서 결과를 확인한다."]
     for index, (key, title) in enumerate(entries):

@@ -73,7 +73,9 @@ def pdf_checks(doc, lessons):
     if len(toc) != len(lessons)+1 or not all(0 <= i < len(doc) for i in toc):
         yield "ERROR", "PDF bookmark count or page"
         return
-    if [link.get("page") for p in doc[:toc[0]] for link in p.get_links()] != toc:
+    entries = [(link.get("page"), p.number) for p in doc[:toc[0]] for link in p.get_links()]
+    directory = dict(entries)
+    if [target for target, _ in entries] != toc:
         yield "ERROR", "PDF contents links"
     for (key, _, _, body), start, end in zip(lessons, toc, toc[1:]):
         label = f"{key} p.{start+1}"
@@ -89,6 +91,12 @@ def pdf_checks(doc, lessons):
                 yield "WARN", f"{key} p.{end} ST split"
         for i in range(start, end):
             page = doc[i]
+            if directory.get(start) not in [link.get("page") for link in page.get_links()]:
+                yield "ERROR", f"{key} p.{i+1} missing return link to contents"
+            if not page.search_for(key):
+                yield "ERROR", f"{key} p.{i+1} unsearchable ID"
+            if end-start == 2 and f"{i-start+1} / 2" not in page.get_text():
+                yield "ERROR", f"{key} p.{i+1} continuation label"
             if any(w[0] < 0 or w[2] > page.rect.width or w[3] > page.rect.height
                    for w in page.get_text("words")):
                 yield "ERROR", f"{key} p.{i+1} outside page"
